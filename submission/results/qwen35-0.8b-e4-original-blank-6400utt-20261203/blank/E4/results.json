@@ -1,0 +1,58 @@
+{
+  "dev-clean": {
+    "reference_manifest": "/autodl-fs/data/18781-spectrogravlm/runs/server-e4-original-blank-6400-epoch5-20261203/blank/E4/evaluation/dev-clean/correct/reference.jsonl",
+    "predictions": "/autodl-fs/data/18781-spectrogravlm/runs/server-e4-original-blank-6400-epoch5-20261203/blank/E4/evaluation/dev-clean/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 100,
+    "substitutions": 1590,
+    "deletions": 487,
+    "insertions": 233,
+    "reference_words": 2224,
+    "wer": 1.0386690647482015,
+    "inference_seconds": 12.036795673891902,
+    "generation_limit_hits": 0,
+    "generated_tokens": 2822
+  },
+  "dev-other": {
+    "reference_manifest": "/autodl-fs/data/18781-spectrogravlm/runs/server-e4-original-blank-6400-epoch5-20261203/blank/E4/evaluation/dev-other/correct/reference.jsonl",
+    "predictions": "/autodl-fs/data/18781-spectrogravlm/runs/server-e4-original-blank-6400-epoch5-20261203/blank/E4/evaluation/dev-other/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 100,
+    "substitutions": 1596,
+    "deletions": 293,
+    "insertions": 337,
+    "reference_words": 1993,
+    "wer": 1.1169091821374812,
+    "inference_seconds": 10.705834414809942,
+    "generation_limit_hits": 0,
+    "generated_tokens": 2933
+  },
+  "dev-clean/mismatched": {
+    "reference_manifest": "/autodl-fs/data/18781-spectrogravlm/runs/server-e4-original-blank-6400-epoch5-20261203/blank/E4/controls/mismatched/reference.jsonl",
+    "predictions": "/autodl-fs/data/18781-spectrogravlm/runs/server-e4-original-blank-6400-epoch5-20261203/blank/E4/controls/mismatched/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 100,
+    "substitutions": 1581,
+    "deletions": 483,
+    "insertions": 262,
+    "reference_words": 2224,
+    "wer": 1.045863309352518,
+    "inference_seconds": 11.943045906722546,
+    "generation_limit_hits": 0,
+    "generated_tokens": 2866
+  },
+  "dev-clean/blank": {
+    "reference_manifest": "/autodl-fs/data/18781-spectrogravlm/runs/server-e4-original-blank-6400-epoch5-20261203/blank/E4/controls/blank/reference.jsonl",
+    "predictions": "/autodl-fs/data/18781-spectrogravlm/runs/server-e4-original-blank-6400-epoch5-20261203/blank/E4/controls/blank/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 100,
+    "substitutions": 1590,
+    "deletions": 484,
+    "insertions": 201,
+    "reference_words": 2224,
+    "wer": 1.022931654676259,
+    "inference_seconds": 8.908163642510772,
+    "generation_limit_hits": 0,
+    "generated_tokens": 2748
+  }
+}

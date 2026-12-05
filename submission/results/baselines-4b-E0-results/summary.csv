@@ -1,0 +1,5 @@
+experiment,condition,unit,error_rate,utterances,substitutions,deletions,insertions,generation_limit_hits,inference_seconds
+E0-4b-bfloat16-494d9490,dev-clean/correct,WER,1.289974086645498,2703,40002,12032,18654,7,19541.789692241
+E0-4b-bfloat16-494d9490,dev-other/correct,WER,1.3532836516068933,2864,37707,11117,20908,10,18777.405803595022
+E0-4b-bfloat16-494d9490,test-clean/correct,WER,1.2493635317856941,2620,39694,10448,16108,1,19426.947192453074
+E0-4b-bfloat16-494d9490,test-other/correct,WER,1.3347263719223932,2939,39286,10719,20578,6,19641.89002788201

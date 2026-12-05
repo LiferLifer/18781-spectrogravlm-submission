@@ -1,0 +1,44 @@
+{
+  "train-clean-100/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-connector-width4096-6400-bf16/connector-width4096/evaluation/step-800/train-clean-100/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-connector-width4096-6400-bf16/connector-width4096/evaluation/step-800/train-clean-100/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 2205,
+    "deletions": 2037,
+    "insertions": 10,
+    "reference_words": 4661,
+    "wer": 0.9122505900021455,
+    "inference_seconds": 57.82113682851195,
+    "generation_limit_hits": 0,
+    "generated_tokens": 3655
+  },
+  "dev-clean/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-connector-width4096-6400-bf16/connector-width4096/evaluation/step-800/dev-clean/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-connector-width4096-6400-bf16/connector-width4096/evaluation/step-800/dev-clean/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 5076,
+    "deletions": 5054,
+    "insertions": 258,
+    "reference_words": 11076,
+    "wer": 0.9378837125315999,
+    "inference_seconds": 130.26970987021923,
+    "generation_limit_hits": 0,
+    "generated_tokens": 8960
+  },
+  "dev-other/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-connector-width4096-6400-bf16/connector-width4096/evaluation/step-800/dev-other/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-connector-width4096-6400-bf16/connector-width4096/evaluation/step-800/dev-other/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 4864,
+    "deletions": 4209,
+    "insertions": 279,
+    "reference_words": 9780,
+    "wer": 0.9562372188139059,
+    "inference_seconds": 101.59287021309137,
+    "generation_limit_hits": 0,
+    "generated_tokens": 8349
+  }
+}

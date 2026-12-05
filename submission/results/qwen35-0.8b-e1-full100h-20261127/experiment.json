@@ -1,0 +1,53 @@
+{
+  "experiment": "E1",
+  "task": "asr",
+  "model": "Qwen/Qwen3.5-0.8B",
+  "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "manifest": "/root/autodl-tmp/18781-spectrogravlm/data/processed/ee12d89d60d84db04399/manifests/train-clean-100.asr.E1.jsonl",
+  "data": "69dced83486ff01b48a4031564117cee626275f264bbee3877afc54002d77a61",
+  "training_data": {
+    "utterances": 28539,
+    "seconds": 362127.16675,
+    "speakers": 251
+  },
+  "config": {
+    "audio": {
+      "sample_rate": 16000,
+      "n_fft": 512,
+      "win_length": 400,
+      "hop_length": 160,
+      "n_mels": 128,
+      "fmin": 0,
+      "fmax": 8000,
+      "db_min": -80,
+      "db_max": 20
+    },
+    "render": {
+      "height": 256,
+      "alignment": 32,
+      "padding_value": 0
+    },
+    "prompt": "Transcribe the English speech represented by these spectrogram images. The images are consecutive parts of one recording in chronological order. Return only the transcript, without explanations or timestamps.",
+    "representation": {
+      "tile_seconds": 10,
+      "width": 1024,
+      "representation": "E1"
+    }
+  },
+  "adaptation": "llm",
+  "training": {
+    "method": "full",
+    "epochs": 5.0,
+    "max_steps": -1,
+    "learning_rate": 1e-05,
+    "warmup_ratio": 0.03,
+    "weight_decay": 0.01,
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "max_length": 8192,
+    "seed": 2026,
+    "effective_batch_size": 16,
+    "compute_dtype": "bfloat16"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "utterances": 6400,
+  "normalizer": "Whisper EnglishTextNormalizer",
+  "openai_whisper_version": "20250625",
+  "total_normalized_words": 224528,
+  "distinct_normalized_words": 17714,
+  "top20_word_occurrences": 74291,
+  "top20": [
+    {
+      "word": "the",
+      "count": 13523
+    },
+    {
+      "word": "and",
+      "count": 7625
+    },
+    {
+      "word": "of",
+      "count": 6829
+    },
+    {
+      "word": "to",
+      "count": 6121
+    },
+    {
+      "word": "a",
+      "count": 4876
+    },
+    {
+      "word": "in",
+      "count": 3742
+    },
+    {
+      "word": "i",
+      "count": 3163
+    },
+    {
+      "word": "was",
+      "count": 2985
+    },
+    {
+      "word": "he",
+      "count": 2947
+    },
+    {
+      "word": "that",
+      "count": 2869
+    },
+    {
+      "word": "it",
+      "count": 2623
+    },
+    {
+      "word": "is",
+      "count": 2483
+    },
+    {
+      "word": "his",
+      "count": 2160
+    },
+    {
+      "word": "not",
+      "count": 1896
+    },
+    {
+      "word": "had",
+      "count": 1841
+    },
+    {
+      "word": "with",
+      "count": 1821
+    },
+    {
+      "word": "you",
+      "count": 1809
+    },
+    {
+      "word": "as",
+      "count": 1766
+    },
+    {
+      "word": "for",
+      "count": 1635
+    },
+    {
+      "word": "her",
+      "count": 1577
+    }
+  ]
+}

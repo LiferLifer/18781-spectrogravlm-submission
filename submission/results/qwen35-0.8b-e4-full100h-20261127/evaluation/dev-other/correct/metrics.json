@@ -1,0 +1,916 @@
+{
+  "reference_manifest": "/autodl-fs/data/18781-spectrogravlm/runs/server-e1-e4-full100h-epoch5-bf16-b8-ga2-real-20261127T031515Z-fs/E4-0.8b/evaluation/vllm/cbefde609ef5/dev-other/correct/reference.jsonl",
+  "predictions": "/autodl-fs/data/18781-spectrogravlm/runs/server-e1-e4-full100h-epoch5-bf16-b8-ga2-real-20261127T031515Z-fs/E4-0.8b/evaluation/vllm/cbefde609ef5/dev-other/correct/predictions.jsonl",
+  "normalizer": "whisper-en",
+  "utterances": 100,
+  "substitutions": 1384,
+  "deletions": 507,
+  "insertions": 251,
+  "reference_words": 1993,
+  "wer": 1.0747616658304064,
+  "per_utterance": [
+    {
+      "id": "116-288046-0009",
+      "reference": "i wish to tell you something",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 6
+    },
+    {
+      "id": "116-288047-0010",
+      "reference": "we fill the space about and over us with spirits fairies gods and other invisible and airy beings",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 11,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "116-288048-0009",
+      "reference": "if we are to have any mythology at all he seems to argue why object to adding to it the mythus of jesus",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 16,
+      "insertions": 0,
+      "reference_words": 23
+    },
+    {
+      "id": "1255-138279-0018",
+      "reference": "well i said that you might",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 6
+    },
+    {
+      "id": "1255-90407-0012",
+      "reference": "my father she burst out suddenly is always scolding me for my extravagance",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 6,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "1255-90413-0023",
+      "reference": "she had been the 1st arrival",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 6
+    },
+    {
+      "id": "1585-131718-0003",
+      "reference": "when the result is achieved the invention makes its appeal on the score of economy of material or of effort and then labor often awaits with crushing and tyrannical spirit to smash the apparatus or forbid its very use",
+      "prediction": "and the frost grows so fast that the snow is made to last for days if at all so it is only because the grave workman is a coward who knows what it is to drift a trail of his work under a cloud of freezing drift",
+      "substitutions": 36,
+      "deletions": 0,
+      "insertions": 8,
+      "reference_words": 39
+    },
+    {
+      "id": "1585-157660-0010",
+      "reference": "william to the great amazement of the dealer flung a guinea in the center pot which was immediately tapped by jack while the others looked on in silent expectation",
+      "prediction": "and the frost grows so fast that nothing can be done to save it i am not a man for counsel said the colonel i know the rules of the game and you nasty bully had not any knowledge of them",
+      "substitutions": 27,
+      "deletions": 0,
+      "insertions": 12,
+      "reference_words": 29
+    },
+    {
+      "id": "1585-157660-0016",
+      "reference": "james burbage gazed for a moment on the manly form of william and blurted out in his bluff manner what do you know",
+      "prediction": "and the 2 will pass off together as newly stamped churches and as the epoch of their reformation is over",
+      "substitutions": 19,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 23
+    },
+    {
+      "id": "1630-102884-0007",
+      "reference": "the great epic of the soul of our people the mahabharata gives us a wonderful vision of an overflowing life full of the freedom of inquiry and experiment",
+      "prediction": "and the frost grows so fast that nothing can be done to save it i am not a man for counsel if the life in the basket is what it is do not let the cold get to your heart i will be cold and nothing will save me",
+      "substitutions": 23,
+      "deletions": 0,
+      "insertions": 21,
+      "reference_words": 28
+    },
+    {
+      "id": "1630-73710-0016",
+      "reference": "i dare not now own how foolish i was",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "1630-96099-0012",
+      "reference": "excuse me one moment pray",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 5
+    },
+    {
+      "id": "1650-157641-0005",
+      "reference": "there were still plenty of active opponents and denouncers of tobacco",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "1650-167613-0013",
+      "reference": "so it has been with barclay",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 6
+    },
+    {
+      "id": "1650-173552-0007",
+      "reference": "i do not wish to utilize the fortunes of war to humiliate an honored monarch",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 8,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "1651-136854-0013",
+      "reference": "scholar is friendship like ladies",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 5
+    },
+    {
+      "id": "1651-136854-0020",
+      "reference": "with equals no authority every man his own opinion his own interest",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 12
+    },
+    {
+      "id": "1651-136854-0030",
+      "reference": "it must indeed be allowed that the structure of his sentences is expanded and often has somewhat of the inversion of latin and that he delighted to express familiar thoughts in philosophical language being in this the reverse of socrates who it was said reduced philosophy to the simplicity of common life",
+      "prediction": "and the freshmen in the hall were quarreling over what to say in respect to the offended feelings of the teachers it was a common opinion at the school house hall that the district attorney and the senate were in honor of the woman",
+      "substitutions": 40,
+      "deletions": 8,
+      "insertions": 0,
+      "reference_words": 52
+    },
+    {
+      "id": "1686-142278-0060",
+      "reference": "margaret did dislike it did shrink from it more than from anything she had ever had to do in her life before",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 15,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "1686-142278-0070",
+      "reference": "i can always decide better by myself and not influenced by those whom i love said he as a half apology for having arranged so much before he had told any one of his family of his intentions",
+      "prediction": "and the frost grows so fast that nothing can be done to save it i am not a man for counsel if the life in the basket is what it is do not let me save you i am going to die if i do not take the basket",
+      "substitutions": 36,
+      "deletions": 0,
+      "insertions": 11,
+      "reference_words": 38
+    },
+    {
+      "id": "1686-142278-0078",
+      "reference": "said margaret looking scornful what in the world do manufacturers want with the classics or literature or the accomplishments of a gentleman",
+      "prediction": "and the 2 were to part hundredday that same year he was to go to new york",
+      "substitutions": 16,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "1701-141759-0022",
+      "reference": "it is because she was in love with that fat one in spectacles that was how petya described his namesake the new count bezukhov and now she is in love with that singer he meant natasha is italian singing master that is why she is ashamed",
+      "prediction": "and the frost grows so fast that the snow is made to last for days if at all so i think i did the very opposite of what mister templeton said to you when you went to get your shirt sleeve that night you were in the most uncomfortable position that the blood could never carry you in the strength of your arm",
+      "substitutions": 43,
+      "deletions": 0,
+      "insertions": 17,
+      "reference_words": 46
+    },
+    {
+      "id": "1701-141760-0008",
+      "reference": "dear me how you have changed",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 6
+    },
+    {
+      "id": "1701-141760-0050",
+      "reference": "exclaimed prince andrew and with a bow to them both he went out",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 6,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "2506-11267-0014",
+      "reference": "yonder comes captain bull spick and span tight and trim who travels for 4 or 6 months every year of his life who does not commit himself by luxury of raiment or insolence of demeanor but i think is as great a snob as any man on board",
+      "prediction": "and the freshmen in the hall were quarreling over what to say in respect to the official letters the matter was awful the president had no choice but to acknowledge an unprofitable expenditure of his administration the action was so hateful to his senses",
+      "substitutions": 43,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 48
+    },
+    {
+      "id": "2506-11278-0000",
+      "reference": "when a gross instance of snobbishness happens why should not the indignant journalist call the public attention to that delinquency too",
+      "prediction": "and the 2 will pass off together as newly stamped churchwardens",
+      "substitutions": 10,
+      "deletions": 10,
+      "insertions": 0,
+      "reference_words": 21
+    },
+    {
+      "id": "2506-13150-0005",
+      "reference": "the wind chopp would about",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 5
+    },
+    {
+      "id": "2506-169427-0004",
+      "reference": "what inclined eugenius to the same opinion was as follows",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "3660-172182-0009",
+      "reference": "then she replied i know him not",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "3660-172183-0000",
+      "reference": "geraint as he had been used to do when he was at arthur is court frequented tournaments",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 10,
+      "insertions": 0,
+      "reference_words": 17
+    },
+    {
+      "id": "3660-6517-0011",
+      "reference": "the sacks containing this last added to the goods already mentioned make a really heavy deck cargo and one is naturally anxious concerning it but everything that can be done by lashing and securing has been done",
+      "prediction": "and the frost grows so fast that nothing can be done to save it i am not a man for wishing sorrow to be removed when the growing frost makes no more damage than i can wish for",
+      "substitutions": 36,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 37
+    },
+    {
+      "id": "3663-172005-0001",
+      "reference": "whenever the fawn caught up he was quite content to frisk about",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 12
+    },
+    {
+      "id": "3663-172528-0036",
+      "reference": "then after a short while the duke came by whereupon i had myself raised up before his excellency and he halted",
+      "prediction": "and the frost grows so fast that nothing can be done to save it i am not a man for counsel said my father i expect to be out of way in a few minutes",
+      "substitutions": 20,
+      "deletions": 0,
+      "insertions": 14,
+      "reference_words": 21
+    },
+    {
+      "id": "3663-172528-0045",
+      "reference": "messer francesco used also to say and swear by all his saints that if he could he would have robbed me of the dies for that medal",
+      "prediction": "and the frost grows so fast that nothing can be done to save it i am not a man for counsel said the colonel i know what i am saying and it is clear that i have lost my half of the king come sir",
+      "substitutions": 22,
+      "deletions": 1,
+      "insertions": 19,
+      "reference_words": 27
+    },
+    {
+      "id": "3915-57461-0003",
+      "reference": "here there is an arm of the sea which is crossed in ferry boats that start as soon as some 20 or 30 passengers are gathered together and in one of these boats the 2 travelers embarked",
+      "prediction": "and the frost grows so fast that nothing can be done to save what is too late the men were obliged to be prepared for anything and they were already divided into classes for labor",
+      "substitutions": 34,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 37
+    },
+    {
+      "id": "3915-98647-0015",
+      "reference": "now among the wealthier classes the long coffin has superseded the small square or round one but the smaller expense connected with burial in the old way makes the survival of the old type a necessity for the majority of japanese",
+      "prediction": "and the frost grows so fast that the snow is made to last for days if at all so i think i did the very opposite of what mister templeton said to you when you went to get your shirt sleeve that night you were in the most uncomfortable position that the blood could never wash upon you",
+      "substitutions": 38,
+      "deletions": 0,
+      "insertions": 17,
+      "reference_words": 41
+    },
+    {
+      "id": "3915-98647-0033",
+      "reference": "sometimes with the gift a man is sent to take part in the procession but if the giver feels too poor to hire a man this burden too falls upon the bereaved household for etiquette requires that all flowers sent be borne to the grave by uniformed coolies who march in the funeral train",
+      "prediction": "and the frost grows so fast that the snowballs begin to crack and break and the old roofs fall one by one the small branches that remain are lighted by the last flickering candleflies as the night approaches",
+      "substitutions": 32,
+      "deletions": 16,
+      "insertions": 0,
+      "reference_words": 54
+    },
+    {
+      "id": "4153-185072-0007",
+      "reference": "by running in the woods his clothing had become torn into rags so that he was in a suffering condition almost naked",
+      "prediction": "and the 2 will pass off together as newly stamped churches and as the epoch of their reformation is over",
+      "substitutions": 19,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "4153-186222-0005",
+      "reference": "surely 2 girls will have a better time in this lonely old place than one could have alone",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 11,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "4153-186223-0008",
+      "reference": "echoed the man quickly what is your name lad",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "4323-13259-0019",
+      "reference": "it happened that that afternoon a somewhat noted newspaper correspondent was passing through raymond on his way to an editorial convention in a neighboring city",
+      "prediction": "and the 2 will pass off together as newly stamped churches and as the epoch of their reformation is over",
+      "substitutions": 20,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 25
+    },
+    {
+      "id": "4323-18416-0033",
+      "reference": "for heaven is sake pickering cried his uncle darting in front of the chair and its restless occupant do not say that again",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 16,
+      "insertions": 0,
+      "reference_words": 23
+    },
+    {
+      "id": "4323-55228-0017",
+      "reference": "why of of course stammered billy i could not help thinking that maybe you had found out you did not want me",
+      "prediction": "and the 2 will pass off together as newly stamped churches and as the epoch of anti claude is over",
+      "substitutions": 20,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "4515-11057-0002",
+      "reference": "to shuffle out of this duty would make him too ignoble even in his own eyes",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 9,
+      "insertions": 0,
+      "reference_words": 16
+    },
+    {
+      "id": "4515-11057-0047",
+      "reference": "there are 2 of my companions fallen in the battle",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "4515-11057-0094",
+      "reference": "remember me as a man who disregarded priceless love such as yours to go and make himself a proud position among fools and knaves indeed that is what it comes to",
+      "prediction": "and the frost grows so fast that nothing can be done to save it i am not a man for wishing sorrow to be removed when the growing frost makes no more damage than i can wish for",
+      "substitutions": 30,
+      "deletions": 0,
+      "insertions": 7,
+      "reference_words": 31
+    },
+    {
+      "id": "4570-14911-0000",
+      "reference": "nevertheless in general appearance the harrier and the foxhound are very much alike the one obvious distinction being that of size",
+      "prediction": "and the 2 were to part hundredday that same month in june 1832",
+      "substitutions": 11,
+      "deletions": 8,
+      "insertions": 0,
+      "reference_words": 21
+    },
+    {
+      "id": "4570-24733-0004",
+      "reference": "we have now granted therefore thought not constituting the idea of god and accordingly the idea of god does not naturally follow from its nature in so far as it is absolute thought for it is conceived as constituting and also as not constituting the idea of god which is against our hypothesis",
+      "prediction": "and the frost grows so fast that the snowball sinks into the core of the tree and the fire grows so fast that it kills the snowball and the roots turn and began to struggle against the stiff jagged structure",
+      "substitutions": 33,
+      "deletions": 13,
+      "insertions": 0,
+      "reference_words": 53
+    },
+    {
+      "id": "4570-56594-0015",
+      "reference": "yes sir he seen the salt standin thar to this day",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "4572-112375-0000",
+      "reference": "he heard the prince is furious tread he saw his eyes glow fiercely red",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 7,
+      "insertions": 0,
+      "reference_words": 14
+    },
+    {
+      "id": "4572-112381-0015",
+      "reference": "our forfeit lives will surely pay for idle search and long delay and our fierce king will bid us die the favor of his friend to buy",
+      "prediction": "and the frost grows so fast that nothing can be done to save it i am not a man for wishing sorrow to be removed when the growing frost makes no more damage than i can wish for",
+      "substitutions": 26,
+      "deletions": 0,
+      "insertions": 11,
+      "reference_words": 27
+    },
+    {
+      "id": "4572-64670-0023",
+      "reference": "then calm and still absorbed in thought he drank the water lakshman brought and then obedient to his vows he fasted with his gentle spouse",
+      "prediction": "and the frost grows so fast that nothing can be done to save it i am not a man for counsel said my father though i wish you would take some care of yourself my boy",
+      "substitutions": 25,
+      "deletions": 0,
+      "insertions": 11,
+      "reference_words": 25
+    },
+    {
+      "id": "4831-18525-0012",
+      "reference": "dare said tom delighted to think that no terrible result had really ensued from his words that after they were out had scared him mightily",
+      "prediction": "and the 2 will pass off together as newly stamped churches and as the epoch of anti claude is over",
+      "substitutions": 20,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 25
+    },
+    {
+      "id": "4831-25894-0001",
+      "reference": "i must find some way to give the little ones a nice christmas",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 6,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "4831-29134-0016",
+      "reference": "that poor little boy that loved his sunday school became that man that man stands before you",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 10,
+      "insertions": 0,
+      "reference_words": 17
+    },
+    {
+      "id": "5543-27761-0014",
+      "reference": "serafima aleksandrovna drifted farther and farther away from him",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "5543-27761-0034",
+      "reference": "i do not insist it is your kingdom there",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "5543-27761-0105",
+      "reference": "serafima aleksandrovna stood up erect sighed in a lost way smiled and called loudly lelechka",
+      "prediction": "and the 2 will pass off together as newly stamped churches and as the epoch of their reformation is over",
+      "substitutions": 14,
+      "deletions": 0,
+      "insertions": 5,
+      "reference_words": 15
+    },
+    {
+      "id": "5849-50962-0017",
+      "reference": "but the half drowned man rubbed his eyes as if he could not believe them then the next minute he pressed his little daughter to his heart unable to speak a word",
+      "prediction": "and the 2 were to part hundredday the 7th of february 1832",
+      "substitutions": 10,
+      "deletions": 20,
+      "insertions": 0,
+      "reference_words": 32
+    },
+    {
+      "id": "5849-50963-0003",
+      "reference": "then we had to go back to work at the logs went on the captain and then one of our crew took a fever",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 17,
+      "insertions": 0,
+      "reference_words": 24
+    },
+    {
+      "id": "5849-50964-0013",
+      "reference": "and so our little friends had spent all their vacation",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "6123-59150-0037",
+      "reference": "the ultimate attitude of dostoevsky is as christian as the apostle peter is lord i believe help thou mine unbelief",
+      "prediction": "and the 2 will pass off together as newly stamped churches and as the epoch of their reformation is over",
+      "substitutions": 17,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 20
+    },
+    {
+      "id": "6123-59186-0001",
+      "reference": "his music is a still small voice unevenly matched against his consciousness of midnight and storm",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 9,
+      "insertions": 0,
+      "reference_words": 16
+    },
+    {
+      "id": "6123-59186-0035",
+      "reference": "his lovers like his soldiers rot in the grave defeated of their glory",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 6,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "6267-53049-0011",
+      "reference": "tell me dorrie does it argue a lack of proper respect for my ancestors that i can not feel very enthusiastic over this heirloom especially when grandmother hunter died years before i was born",
+      "prediction": "and the freshmen in the hall were quarreling over what to say in respect to the offended feelings of the teachers it was a painful situation and the school maids were obliged to remain seated in the hall with their fathers",
+      "substitutions": 33,
+      "deletions": 0,
+      "insertions": 7,
+      "reference_words": 34
+    },
+    {
+      "id": "6267-53049-0012",
+      "reference": "it was very kind of aunt adella to send it said doris dutifully",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 6,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "6267-65525-0058",
+      "reference": "this young man was certainly good at understanding",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "6455-66379-0017",
+      "reference": "wood taken in the caravan again took her place in the middle of the stream paddling on as usual day at length dawned",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 16,
+      "insertions": 0,
+      "reference_words": 23
+    },
+    {
+      "id": "6455-67803-0033",
+      "reference": "if you will say yes to that i think i can promise that you need never be afraid of her any more",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 15,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "6455-67804-0003",
+      "reference": "if i were sure this was the same man i would go myself",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 6,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "6467-56885-0000",
+      "reference": "his body was long and slender hard and agile his sight keen his aim unerring",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 8,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "6467-94831-0015",
+      "reference": "i i do not know sobbed tom",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "6467-97061-0003",
+      "reference": "then with his forehead disfigured by a fearful frown he continued to abuse the prince and having tied his hands behind him dragged him from the room",
+      "prediction": "and the frost grows so fast that nothing can be done to save what is too late the men were told to put their heads under the tree and catch anything that might fall",
+      "substitutions": 25,
+      "deletions": 0,
+      "insertions": 7,
+      "reference_words": 27
+    },
+    {
+      "id": "6599-38590-0000",
+      "reference": "whatever hand it was that shot down bourbon rome after his death was plundered devastated and ravaged by a brutal greedy licentious and fanatical soldiery",
+      "prediction": "and the frost grows so fast that nothing can be done to save what is too late the man who had been born at the foot of the tree at that time felt the cold death creep through his veins",
+      "substitutions": 24,
+      "deletions": 0,
+      "insertions": 15,
+      "reference_words": 25
+    },
+    {
+      "id": "6599-38591-0002",
+      "reference": "the ladies peace concluded at cambrai in 1529 lasted up to 1536 incessantly troubled however by far from pacific symptoms proceedings and preparations",
+      "prediction": "and the frost grows so fast that nothing can be done to save it i am not a man for counsel said my father i know when i am in deepest sorrow and the overtides are all too worthy to be merely complained about",
+      "substitutions": 20,
+      "deletions": 0,
+      "insertions": 21,
+      "reference_words": 23
+    },
+    {
+      "id": "6599-38591-0013",
+      "reference": "orders had been sent everywhere to receive him as kings of france are received on their joyous accession",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 11,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "6841-88291-0055",
+      "reference": "they had been doing a wrestler is heavy work all the morning but did not seem to be tired",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 12,
+      "insertions": 0,
+      "reference_words": 19
+    },
+    {
+      "id": "6841-88291-0056",
+      "reference": "i saw once in some crank physical culture periodical that a cowboy is life was physically ill balanced like an oarsman is in that it exercised only certain muscles of the body",
+      "prediction": "and the frost grows so fast that nothing can be done to save what is too late the men were obliged to be prepared for anything and they were already divided into classes for labor",
+      "substitutions": 31,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 32
+    },
+    {
+      "id": "6841-88294-0039",
+      "reference": "on the middle of his back knelt my one armed friend",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "700-122866-0016",
+      "reference": "0 diana look there is a rabbit",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "700-122867-0037",
+      "reference": "i do really want to be good marilla like you and missus allan and miss stacy and grow up to be a credit to you",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 18,
+      "insertions": 0,
+      "reference_words": 25
+    },
+    {
+      "id": "700-122868-0024",
+      "reference": "how on earth did you get there he exclaimed",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "7601-101622-0005",
+      "reference": "let beasts blood stain the infamous arena and no more homicides be there acted",
+      "prediction": "and the 2 will pass off together as newly stamped churches and as the epoch of their reformation is over",
+      "substitutions": 13,
+      "deletions": 0,
+      "insertions": 6,
+      "reference_words": 14
+    },
+    {
+      "id": "7601-175351-0012",
+      "reference": "the engineer followed by plover and warren went down to his post",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 12
+    },
+    {
+      "id": "7601-291468-0005",
+      "reference": "it was observed however that he seldom got into an argument without getting into a perplexity and then into a passion with his adversary for not being convinced gratis",
+      "prediction": "and the freshmen were not the least displeased with the news as they understood it the town was not in the least disappointed but every family was kindly informed",
+      "substitutions": 29,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 29
+    },
+    {
+      "id": "7641-96252-0018",
+      "reference": "weeping is accordingly sympathy with our own selves or sympathy directed back on its source",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 8,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "7641-96670-0018",
+      "reference": "she entered softly and she stood away from her father and the 4 who were speaking with him",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 5,
+      "deletions": 11,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "7641-96684-0009",
+      "reference": "admetus admetus he said it is for me to tell you that you may no more look on the blue sky nor walk upon the green earth",
+      "prediction": "and the 2 will pass off together as newly stamped churches and as the epoch of their reformation is over",
+      "substitutions": 19,
+      "deletions": 7,
+      "insertions": 0,
+      "reference_words": 27
+    },
+    {
+      "id": "7697-105815-0006",
+      "reference": "then he took him to a large room that was full of dust for it had not been swept and interpreter told his man to sweep it",
+      "prediction": "and the 2 will pass off together as newly stamped churchwardens",
+      "substitutions": 11,
+      "deletions": 16,
+      "insertions": 0,
+      "reference_words": 27
+    },
+    {
+      "id": "7697-245712-0017",
+      "reference": "objection one it would seem that in the state of innocence man would not have been master over man",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 12,
+      "insertions": 0,
+      "reference_words": 19
+    },
+    {
+      "id": "7697-245715-0003",
+      "reference": "therefore in the state of innocence there was no need for women to be born on the contrary nature is process in generation would have been in harmony with the manner in which it was established by god",
+      "prediction": "and the frost grows so fast that nothing can be done to save it i am not a man for counsel if the life in the basket is what it is do not let me save you i am going to flight",
+      "substitutions": 34,
+      "deletions": 1,
+      "insertions": 5,
+      "reference_words": 38
+    },
+    {
+      "id": "8173-294714-0047",
+      "reference": "i could offer to lend the scoundrel the money that he wanted at an hour is notice and he was the man to accept my proposal quite as easily as i could make it",
+      "prediction": "and the 2 will pass off together as newly stamped churches and as newly hearts",
+      "substitutions": 12,
+      "deletions": 19,
+      "insertions": 0,
+      "reference_words": 34
+    },
+    {
+      "id": "8173-294714-0056",
+      "reference": "i could honestly promise that",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 5
+    },
+    {
+      "id": "8173-294714-0059",
+      "reference": "kiss me she whispered before you go",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "8254-115543-0000",
+      "reference": "the next day everybody in the house began to make preparations for the journey",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 7,
+      "insertions": 0,
+      "reference_words": 14
+    },
+    {
+      "id": "8254-115543-0038",
+      "reference": "they are as bad as the beggars",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "8254-84205-0014",
+      "reference": "but we sha not my lad why not",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "8288-274150-0002",
+      "reference": "in this manner therefore without leaving her room and having no confidante she was able to return to her apartment thus removing by her appearance a little tardy perhaps the suspicions of the most determined skeptics",
+      "prediction": "and the frost grows so fast that nothing can be done to save it i am not a man for wishing sorrow to be removed when the growing frost makes no more damage than it has done before i am sure you are not in the least a man for wishing sorrow to be removed",
+      "substitutions": 34,
+      "deletions": 0,
+      "insertions": 19,
+      "reference_words": 36
+    },
+    {
+      "id": "8288-274150-0006",
+      "reference": "i knew but too well that you had not ceased to love me",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 6,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "8288-274162-0060",
+      "reference": "and in point of fact why should i play with you as a cat does with a poor mouse",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 12,
+      "insertions": 0,
+      "reference_words": 19
+    }
+  ],
+  "inference_seconds": 9.773729182779789,
+  "generation_limit_hits": 0,
+  "generated_tokens": 2426
+}

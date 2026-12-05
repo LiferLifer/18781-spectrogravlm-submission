@@ -1,0 +1,12 @@
+{
+  "method": "full",
+  "adaptation": "llm",
+  "trainable_parameters": 752393024,
+  "vision_trainable_parameters": 0,
+  "trainable_components": {
+    "language": 752393024,
+    "vision": 0,
+    "merger": 0
+  },
+  "vision_block_indices": []
+}

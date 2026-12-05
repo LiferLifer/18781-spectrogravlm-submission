@@ -1,0 +1,17 @@
+{
+  "status": "completed",
+  "finished_at": "2026-11-27T22:57:54.279227+00:00",
+  "global_step": 1600,
+  "planned_steps": 1600,
+  "seconds": 2430.7047400176525,
+  "metrics": {
+    "train_runtime": 2421.6329,
+    "train_samples_per_second": 5.286,
+    "train_steps_per_second": 0.661,
+    "total_flos": 2.002964019094272e+16,
+    "train_loss": 1.2818970966339112,
+    "epoch": 2.0
+  },
+  "peak_cuda_allocated_bytes": 15586788864,
+  "peak_cuda_reserved_bytes": 17955815424
+}

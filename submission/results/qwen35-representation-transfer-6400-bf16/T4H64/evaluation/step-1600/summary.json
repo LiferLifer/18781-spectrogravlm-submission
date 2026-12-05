@@ -1,0 +1,50 @@
+{
+  "train-clean-100": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-representation-transfer-6400-bf16/T4H64/evaluation/step-1600/train-clean-100/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-representation-transfer-6400-bf16/T4H64/evaluation/step-1600/train-clean-100/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 176,
+    "deletions": 27,
+    "insertions": 23,
+    "reference_words": 4661,
+    "wer": 0.048487449045269256,
+    "inference_seconds": 34.07163319736719,
+    "generation_limit_hits": 0,
+    "generated_tokens": 7302,
+    "teacher_feature_mse": 0.2243217920185998,
+    "teacher_feature_cosine": 0.8793769790790975
+  },
+  "dev-clean": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-representation-transfer-6400-bf16/T4H64/evaluation/step-1600/dev-clean/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-representation-transfer-6400-bf16/T4H64/evaluation/step-1600/dev-clean/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 2181,
+    "deletions": 786,
+    "insertions": 321,
+    "reference_words": 11076,
+    "wer": 0.29685807150595883,
+    "inference_seconds": 83.67635818943381,
+    "generation_limit_hits": 0,
+    "generated_tokens": 17414,
+    "teacher_feature_mse": 0.2378671524822712,
+    "teacher_feature_cosine": 0.8713288824558258
+  },
+  "dev-other": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-representation-transfer-6400-bf16/T4H64/evaluation/step-1600/dev-other/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-representation-transfer-6400-bf16/T4H64/evaluation/step-1600/dev-other/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 3670,
+    "deletions": 790,
+    "insertions": 647,
+    "reference_words": 9780,
+    "wer": 0.5221881390593047,
+    "inference_seconds": 85.35128432512283,
+    "generation_limit_hits": 2,
+    "generated_tokens": 15980,
+    "teacher_feature_mse": 0.2842730492353439,
+    "teacher_feature_cosine": 0.8440024200677871
+  }
+}

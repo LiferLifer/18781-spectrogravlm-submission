@@ -1,0 +1,14 @@
+{
+  "packages": {
+    "torch": "2.10.0+cu128",
+    "transformers": "5.6.0",
+    "accelerate": "1.12.0",
+    "fla-core": "0.6.0",
+    "causal-conv1d": "1.7.0"
+  },
+  "device": "cuda:0",
+  "cuda": "12.8",
+  "gpu": "NVIDIA A800 80GB PCIe",
+  "cudnn": 91002,
+  "tf32": false
+}

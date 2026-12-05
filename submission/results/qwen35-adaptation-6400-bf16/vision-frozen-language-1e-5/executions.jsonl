@@ -1,0 +1,2 @@
+{"time": "2026-11-27T21:34:38.001295+00:00", "resume": null, "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}
+{"time": "2026-11-27T22:17:23.574459+00:00", "resume": "/root/autodl-tmp/asr-data/runs/qwen35-adaptation-6400-bf16/vision-frozen-language-1e-5/checkpoints/checkpoint-800", "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}

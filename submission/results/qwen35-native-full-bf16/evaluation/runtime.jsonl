@@ -1,0 +1,1 @@
+{"time": "2026-11-29T23:00:58.892712+00:00", "action": "evaluate", "device": "cuda", "gpu": "NVIDIA A800 80GB PCIe", "gpu_memory_bytes": 85094825984, "cuda_visible_devices": null, "torch": "2.10.0+cu128", "cuda": "12.8", "dtype": "bfloat16"}

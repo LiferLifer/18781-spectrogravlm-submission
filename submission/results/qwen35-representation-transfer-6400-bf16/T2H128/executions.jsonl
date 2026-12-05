@@ -1,0 +1,4 @@
+{"time": "2026-11-29T19:24:35.620464+00:00", "resume": null, "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}
+{"time": "2026-11-29T20:18:21.698470+00:00", "resume": "/root/autodl-tmp/asr-data/runs/qwen35-representation-transfer-6400-bf16/T2H128/checkpoints/checkpoint-800", "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}
+{"time": "2026-11-29T22:34:33.965953+00:00", "resume": "/root/autodl-tmp/asr-data/runs/qwen35-representation-transfer-6400-bf16/T2H128/checkpoints/checkpoint-800", "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}
+{"time": "2026-11-29T23:13:45.222258+00:00", "resume": "/root/autodl-tmp/asr-data/runs/qwen35-representation-transfer-6400-bf16/T2H128/checkpoints/checkpoint-1600", "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}

@@ -1,0 +1,26 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "prompt": "Transcribe the English speech represented by these spectrogram images. The images are consecutive parts of one recording in chronological order. Return only the transcript, without explanations or timestamps.",
+  "audio": {
+    "sample_rate": 16000,
+    "n_fft": 512,
+    "win_length": 400,
+    "hop_length": 160,
+    "n_mels": 128,
+    "fmin": 0,
+    "fmax": 8000,
+    "db_min": -80,
+    "db_max": 20
+  },
+  "render": {
+    "height": 256,
+    "alignment": 32,
+    "padding_value": 0
+  },
+  "experiments": {
+    "E1": {
+      "tile_seconds": 10,
+      "width": 1024
+    }
+  }
+}

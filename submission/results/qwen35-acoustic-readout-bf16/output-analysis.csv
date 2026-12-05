@@ -1,0 +1,10 @@
+group,step,panel,condition,utterances,exact_transcripts,unique_normalized_texts,most_common_normalized_text,most_common_text_count,mean_output_words,top20_reference_words,top20_correct_reference_words,outside_top20_reference_words,outside_top20_correct_reference_words
+teacher-raw-10s,1600,dev-clean,correct,500,93,500,comfortable dear,1,19.388,3683,3015,7393,5126
+teacher-raw-10s,1600,dev-other,correct,500,66,500,yes,1,17.516,3215,2591,6565,4229
+teacher-raw-10s,1600,train-clean-100,correct,128,4,128,a wise old crawfish came along walking sideways,1,32.984375,1489,1067,3172,1988
+teacher-targets,1600,dev-clean,correct,500,94,500,comfortable dear,1,19.544,3683,3009,7393,5121
+teacher-targets,1600,dev-other,correct,500,63,500,yes,1,17.478,3215,2582,6565,4210
+teacher-targets,1600,train-clean-100,correct,128,4,128,a wise old crawfish came along walking sideways,1,29.9375,1489,1049,3172,1951
+visual-predictions,1600,dev-clean,correct,500,0,500,solution to the hour,1,20.912,3683,1128,7393,176
+visual-predictions,1600,dev-other,correct,500,1,500,yes,1,18.844,3215,851,6565,119
+visual-predictions,1600,train-clean-100,correct,128,0,128,and ways all practices fan along wothe the sickness,1,29.484375,1489,405,3172,39

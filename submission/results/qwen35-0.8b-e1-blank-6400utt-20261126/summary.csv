@@ -1,0 +1,4 @@
+experiment,model,scope,split,utterances,substitutions,deletions,insertions,reference_words,error_rate,audio_seconds,inference_seconds,generated_tokens,generation_limit_hits
+E1,Qwen3.5-0.8B,train-6400-epoch5,train-clean-100,6400,173522,37192,13943,224528,1.0005745385876148,81593.44993750025,845.5720739066601,306427,2
+E1,Qwen3.5-0.8B,train-6400-epoch5,dev-clean,100,1327,738,159,2224,1.0,792.8000625000001,10.807845942676067,2606,0
+E1,Qwen3.5-0.8B,train-6400-epoch5,dev-other,100,1285,600,173,1993,1.0326141495233316,734.98,9.80330028384924,2516,0

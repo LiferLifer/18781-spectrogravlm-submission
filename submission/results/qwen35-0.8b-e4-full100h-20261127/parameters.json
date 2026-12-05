@@ -1,0 +1,6 @@
+{
+  "method": "full",
+  "adaptation": "llm+vision",
+  "trainable_parameters": 852985920,
+  "vision_trainable_parameters": 100592896
+}

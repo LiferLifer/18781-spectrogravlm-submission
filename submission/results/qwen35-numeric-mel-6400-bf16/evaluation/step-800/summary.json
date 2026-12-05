@@ -1,0 +1,44 @@
+{
+  "train-clean-100/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-numeric-mel-6400-bf16/evaluation/step-800/train-clean-100/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-numeric-mel-6400-bf16/evaluation/step-800/train-clean-100/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 3822,
+    "deletions": 462,
+    "insertions": 9579,
+    "reference_words": 4661,
+    "wer": 2.97425445183437,
+    "inference_seconds": 84.03715158626437,
+    "generation_limit_hits": 76,
+    "generated_tokens": 16423
+  },
+  "dev-clean/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-numeric-mel-6400-bf16/evaluation/step-800/dev-clean/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-numeric-mel-6400-bf16/evaluation/step-800/dev-clean/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 8852,
+    "deletions": 1350,
+    "insertions": 25414,
+    "reference_words": 11076,
+    "wer": 3.2156013001083426,
+    "inference_seconds": 307.21355912834406,
+    "generation_limit_hits": 205,
+    "generated_tokens": 44986
+  },
+  "dev-other/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-numeric-mel-6400-bf16/evaluation/step-800/dev-other/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-numeric-mel-6400-bf16/evaluation/step-800/dev-other/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 7646,
+    "deletions": 1408,
+    "insertions": 21791,
+    "reference_words": 9780,
+    "wer": 3.153885480572597,
+    "inference_seconds": 316.3125941604376,
+    "generation_limit_hits": 185,
+    "generated_tokens": 40879
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "train-clean-100/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-connector-width4096-6400-bf16/connector-width4096/evaluation/step-1600/train-clean-100/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-connector-width4096-6400-bf16/connector-width4096/evaluation/step-1600/train-clean-100/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 4056,
+    "deletions": 239,
+    "insertions": 481,
+    "reference_words": 4661,
+    "wer": 1.0246728169920618,
+    "inference_seconds": 42.16959695518017,
+    "generation_limit_hits": 0,
+    "generated_tokens": 6825
+  },
+  "dev-clean/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-connector-width4096-6400-bf16/connector-width4096/evaluation/step-1600/dev-clean/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-connector-width4096-6400-bf16/connector-width4096/evaluation/step-1600/dev-clean/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 9053,
+    "deletions": 1192,
+    "insertions": 1566,
+    "reference_words": 11076,
+    "wer": 1.0663596966413869,
+    "inference_seconds": 101.683275192976,
+    "generation_limit_hits": 0,
+    "generated_tokens": 16201
+  },
+  "dev-other/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-connector-width4096-6400-bf16/connector-width4096/evaluation/step-1600/dev-other/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-connector-width4096-6400-bf16/connector-width4096/evaluation/step-1600/dev-other/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 8109,
+    "deletions": 971,
+    "insertions": 1902,
+    "reference_words": 9780,
+    "wer": 1.1229038854805726,
+    "inference_seconds": 95.05846854671836,
+    "generation_limit_hits": 0,
+    "generated_tokens": 15143
+  }
+}

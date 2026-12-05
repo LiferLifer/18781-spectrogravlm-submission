@@ -1,0 +1,3 @@
+{"time": "2026-11-28T21:43:03.884654+00:00", "resume": null, "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}
+{"time": "2026-11-28T22:00:40.320968+00:00", "resume": "/root/autodl-tmp/asr-data/runs/qwen35-whole-h128-mel80-6400-bf16/whole-h128-mel80/checkpoints/checkpoint-200", "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}
+{"time": "2026-11-28T22:23:11.317746+00:00", "resume": "/root/autodl-tmp/asr-data/runs/qwen35-whole-h128-mel80-6400-bf16/whole-h128-mel80/checkpoints/checkpoint-800", "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}

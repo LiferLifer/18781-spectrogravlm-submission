@@ -1,0 +1,44 @@
+{
+  "train-clean-100/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-audio-staged-6400-bf16/audio-staged/evaluation/step-800/train-clean-100/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-audio-staged-6400-bf16/audio-staged/evaluation/step-800/train-clean-100/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 3047,
+    "deletions": 424,
+    "insertions": 3291,
+    "reference_words": 4661,
+    "wer": 1.4507616391332332,
+    "inference_seconds": 84.84071639925241,
+    "generation_limit_hits": 32,
+    "generated_tokens": 10959
+  },
+  "dev-clean/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-audio-staged-6400-bf16/audio-staged/evaluation/step-800/dev-clean/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-audio-staged-6400-bf16/audio-staged/evaluation/step-800/dev-clean/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 6680,
+    "deletions": 960,
+    "insertions": 5034,
+    "reference_words": 11076,
+    "wer": 1.1442759118815458,
+    "inference_seconds": 172.70890264585614,
+    "generation_limit_hits": 59,
+    "generated_tokens": 24302
+  },
+  "dev-other/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-audio-staged-6400-bf16/audio-staged/evaluation/step-800/dev-other/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-audio-staged-6400-bf16/audio-staged/evaluation/step-800/dev-other/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 5815,
+    "deletions": 1071,
+    "insertions": 4181,
+    "reference_words": 9780,
+    "wer": 1.13159509202454,
+    "inference_seconds": 169.53786147013307,
+    "generation_limit_hits": 41,
+    "generated_tokens": 20182
+  }
+}

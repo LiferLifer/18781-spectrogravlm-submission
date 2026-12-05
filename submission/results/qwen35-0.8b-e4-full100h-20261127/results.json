@@ -1,0 +1,72 @@
+{
+  "dev-clean/correct": {
+    "reference_manifest": "/autodl-fs/data/18781-spectrogravlm/runs/server-e1-e4-full100h-epoch5-bf16-b8-ga2-real-20261127T031515Z-fs/E4-0.8b/evaluation/vllm/cbefde609ef5/dev-clean/correct/reference.jsonl",
+    "predictions": "/autodl-fs/data/18781-spectrogravlm/runs/server-e1-e4-full100h-epoch5-bf16-b8-ga2-real-20261127T031515Z-fs/E4-0.8b/evaluation/vllm/cbefde609ef5/dev-clean/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 100,
+    "substitutions": 1510,
+    "deletions": 583,
+    "insertions": 129,
+    "reference_words": 2224,
+    "wer": 0.9991007194244604,
+    "inference_seconds": 20.420251116156578,
+    "generation_limit_hits": 0,
+    "generated_tokens": 2488
+  },
+  "controls/correct": {
+    "reference_manifest": "/autodl-fs/data/18781-spectrogravlm/runs/server-e1-e4-full100h-epoch5-bf16-b8-ga2-real-20261127T031515Z-fs/E4-0.8b/evaluation/vllm/cbefde609ef5/controls/dev-clean/reference.jsonl",
+    "predictions": "/autodl-fs/data/18781-spectrogravlm/runs/server-e1-e4-full100h-epoch5-bf16-b8-ga2-real-20261127T031515Z-fs/E4-0.8b/evaluation/vllm/cbefde609ef5/controls/dev-clean/correct.predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 100,
+    "substitutions": 1510,
+    "deletions": 583,
+    "insertions": 129,
+    "reference_words": 2224,
+    "wer": 0.9991007194244604,
+    "inference_seconds": 20.420251116156578,
+    "generation_limit_hits": 0,
+    "generated_tokens": 2488
+  },
+  "controls/blank": {
+    "reference_manifest": "/autodl-fs/data/18781-spectrogravlm/runs/server-e1-e4-full100h-epoch5-bf16-b8-ga2-real-20261127T031515Z-fs/E4-0.8b/evaluation/vllm/cbefde609ef5/controls/dev-clean/blank/reference.jsonl",
+    "predictions": "/autodl-fs/data/18781-spectrogravlm/runs/server-e1-e4-full100h-epoch5-bf16-b8-ga2-real-20261127T031515Z-fs/E4-0.8b/evaluation/vllm/cbefde609ef5/controls/dev-clean/blank/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 100,
+    "substitutions": 1548,
+    "deletions": 560,
+    "insertions": 141,
+    "reference_words": 2224,
+    "wer": 1.0112410071942446,
+    "inference_seconds": 8.005611568689346,
+    "generation_limit_hits": 0,
+    "generated_tokens": 2398
+  },
+  "controls/mismatched": {
+    "reference_manifest": "/autodl-fs/data/18781-spectrogravlm/runs/server-e1-e4-full100h-epoch5-bf16-b8-ga2-real-20261127T031515Z-fs/E4-0.8b/evaluation/vllm/cbefde609ef5/controls/dev-clean/mismatched/reference.jsonl",
+    "predictions": "/autodl-fs/data/18781-spectrogravlm/runs/server-e1-e4-full100h-epoch5-bf16-b8-ga2-real-20261127T031515Z-fs/E4-0.8b/evaluation/vllm/cbefde609ef5/controls/dev-clean/mismatched/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 100,
+    "substitutions": 1522,
+    "deletions": 583,
+    "insertions": 146,
+    "reference_words": 2224,
+    "wer": 1.0121402877697843,
+    "inference_seconds": 10.275926180183887,
+    "generation_limit_hits": 0,
+    "generated_tokens": 2494
+  },
+  "dev-other/correct": {
+    "reference_manifest": "/autodl-fs/data/18781-spectrogravlm/runs/server-e1-e4-full100h-epoch5-bf16-b8-ga2-real-20261127T031515Z-fs/E4-0.8b/evaluation/vllm/cbefde609ef5/dev-other/correct/reference.jsonl",
+    "predictions": "/autodl-fs/data/18781-spectrogravlm/runs/server-e1-e4-full100h-epoch5-bf16-b8-ga2-real-20261127T031515Z-fs/E4-0.8b/evaluation/vllm/cbefde609ef5/dev-other/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 100,
+    "substitutions": 1384,
+    "deletions": 507,
+    "insertions": 251,
+    "reference_words": 1993,
+    "wer": 1.0747616658304064,
+    "inference_seconds": 9.773729182779789,
+    "generation_limit_hits": 0,
+    "generated_tokens": 2426
+  }
+}

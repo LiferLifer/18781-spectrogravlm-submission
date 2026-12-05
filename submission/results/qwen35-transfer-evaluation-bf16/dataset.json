@@ -1,0 +1,30 @@
+{
+  "dev-clean": {
+    "manifest": "/root/autodl-tmp/asr-data/data/manifests/100h/dev-clean.asr.jsonl",
+    "utterances": 2703,
+    "seconds": 19396.12075,
+    "speakers": 40,
+    "fingerprint": "16434f02d49cf558451eef7160bd50ab4f662e3f755304a8b3dfc2282235b81f"
+  },
+  "dev-other": {
+    "manifest": "/root/autodl-tmp/asr-data/data/manifests/100h/dev-other.asr.jsonl",
+    "utterances": 2864,
+    "seconds": 18436.265375,
+    "speakers": 33,
+    "fingerprint": "2c8f1c138ae8ae754c3a14486fd707464db54ee7fcc95be6817f33ccd805ed1b"
+  },
+  "test-clean": {
+    "manifest": "/root/autodl-tmp/asr-data/data/manifests/100h/test-clean.asr.jsonl",
+    "utterances": 2620,
+    "seconds": 19452.480625,
+    "speakers": 40,
+    "fingerprint": "88bff14f3b3905240019a80f8917e7b2b492f9e5fed000c165c66afa83b8c6f5"
+  },
+  "test-other": {
+    "manifest": "/root/autodl-tmp/asr-data/data/manifests/100h/test-other.asr.jsonl",
+    "utterances": 2939,
+    "seconds": 19229.570125,
+    "speakers": 33,
+    "fingerprint": "50f39f068e11e6d476a52fb045005494a0350ec9aaf0c200aebd22ab13f16e18"
+  }
+}

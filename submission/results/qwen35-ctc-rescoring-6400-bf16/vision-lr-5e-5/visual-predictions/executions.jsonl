@@ -1,0 +1,1 @@
+{"time": "2026-11-29T18:48:44.727802+00:00", "resume": null, "batch_size": 16, "gradient_accumulation": 1, "device": "cuda", "dtype": "bfloat16"}

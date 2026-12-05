@@ -1,0 +1,39 @@
+{
+  "stage": "100h",
+  "model_size": "0.8b",
+  "seed": 2026,
+  "train_subset_seed": 2026,
+  "training": {
+    "method": "full",
+    "epochs": 1,
+    "max_steps": -1,
+    "batch_size": 2,
+    "gradient_accumulation": 4,
+    "learning_rate": 1e-05,
+    "warmup_ratio": 0.03,
+    "weight_decay": 0.01,
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "max_length": 8192,
+    "save_strategy": "steps",
+    "save_total_limit": 1,
+    "save_steps": 1000,
+    "logging_steps": 25,
+    "gradient_checkpointing": true,
+    "workers": 2,
+    "device": "cuda",
+    "dtype": "bfloat16",
+    "seed": 2026
+  },
+  "eval_batch_size": 8,
+  "control_utterances": 0,
+  "control_conditions": [
+    "blank",
+    "mismatched"
+  ],
+  "backend": "transformers",
+  "inference_dtype": "bfloat16",
+  "train_utterances": null,
+  "eval_utterances": null
+}

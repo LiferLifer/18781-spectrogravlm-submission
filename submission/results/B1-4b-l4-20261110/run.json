@@ -1,0 +1,121 @@
+{
+  "model": "OpenMOSS-Team/MOSS-Audio-4B-Instruct",
+  "experiment_id": "B1-4b-bfloat16-85cde5f2",
+  "experiment": {
+    "experiment": "B1",
+    "revision": "3d06de33e750be89cf13630274d90fcee81d128f",
+    "model_size": "4b",
+    "max_new_tokens": 512
+  },
+  "evaluation": {
+    "control": "correct",
+    "prompt": "Transcribe the English speech. Return only the transcript without timestamps.",
+    "decode": {
+      "engine": "moss",
+      "device": "cuda",
+      "dtype": "torch.bfloat16",
+      "do_sample": false,
+      "max_new_tokens": 512
+    }
+  },
+  "metrics": {
+    "dev-clean": {
+      "normalizer": "whisper-en",
+      "utterances": 2703,
+      "substitutions": 1092,
+      "deletions": 208,
+      "insertions": 138,
+      "reference_words": 54798,
+      "wer": 0.026241833643563632,
+      "inference_seconds": 3776.308413792989,
+      "generation_limit_hits": 0,
+      "generated_tokens": 69181
+    },
+    "dev-other": {
+      "normalizer": "whisper-en",
+      "utterances": 2864,
+      "substitutions": 2175,
+      "deletions": 274,
+      "insertions": 314,
+      "reference_words": 51528,
+      "wer": 0.05362133209129017,
+      "inference_seconds": 3638.9487979250134,
+      "generation_limit_hits": 0,
+      "generated_tokens": 66034
+    },
+    "test-clean": {
+      "normalizer": "whisper-en",
+      "utterances": 2620,
+      "substitutions": 973,
+      "deletions": 176,
+      "insertions": 119,
+      "reference_words": 53027,
+      "wer": 0.02391234654044166,
+      "inference_seconds": 3674.0693175750293,
+      "generation_limit_hits": 0,
+      "generated_tokens": 66807
+    },
+    "test-other": {
+      "normalizer": "whisper-en",
+      "utterances": 2939,
+      "substitutions": 2414,
+      "deletions": 318,
+      "insertions": 367,
+      "reference_words": 52882,
+      "wer": 0.058602170870995805,
+      "inference_seconds": 3761.0962890139926,
+      "generation_limit_hits": 0,
+      "generated_tokens": 67930
+    }
+  },
+  "export": {
+    "exported_at": "2026-11-11T03:52:47.716634+00:00",
+    "model_size": "4b",
+    "complete": true,
+    "coverage": [
+      {
+        "experiment": "B1",
+        "split": "dev-clean",
+        "scored_utterances": 2703,
+        "expected_utterances": 2703,
+        "complete": true
+      },
+      {
+        "experiment": "B1",
+        "split": "dev-other",
+        "scored_utterances": 2864,
+        "expected_utterances": 2864,
+        "complete": true
+      },
+      {
+        "experiment": "B1",
+        "split": "test-clean",
+        "scored_utterances": 2620,
+        "expected_utterances": 2620,
+        "complete": true
+      },
+      {
+        "experiment": "B1",
+        "split": "test-other",
+        "scored_utterances": 2939,
+        "expected_utterances": 2939,
+        "complete": true
+      }
+    ],
+    "export_environment": {
+      "python": "3.13.16",
+      "packages": {
+        "torch": "2.9.1+cu128",
+        "transformers": "4.57.1",
+        "peft": "0.17.1",
+        "openai-whisper": "20250625"
+      },
+      "cuda": "12.8",
+      "gpu": "NVIDIA L4"
+    }
+  },
+  "source_archive": {
+    "name": "baselines-4b-results.zip",
+    "sha256": "3b62d6ac64b3e08125f0507f2fe6dabd13cc11202054b76832584e850d436aef"
+  }
+}

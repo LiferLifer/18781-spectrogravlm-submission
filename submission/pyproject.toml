@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spectrogram-asr"
+version = "1.0.0"
+description = "Speech recognition from log-Mel spectrogram images with Qwen3.5-0.8B"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "librosa", "soundfile", "Pillow", "requests", "tqdm", "threadpoolctl", "torch", "torchvision", "torchaudio", "transformers", "accelerate", "safetensors", "huggingface-hub", "openai-whisper"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["spectrogram_asr*"]

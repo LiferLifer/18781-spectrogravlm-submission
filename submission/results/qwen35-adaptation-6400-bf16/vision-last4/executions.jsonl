@@ -1,0 +1,2 @@
+{"time": "2026-11-27T20:58:37.702050+00:00", "resume": null, "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}
+{"time": "2026-11-27T22:28:59.336405+00:00", "resume": "/root/autodl-tmp/asr-data/runs/qwen35-adaptation-6400-bf16/vision-last4/checkpoints/checkpoint-800", "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}

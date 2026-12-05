@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "finished_at": "2026-11-27T09:34:55.108124+00:00",
+  "global_step": 8920,
+  "seconds": 12218.317339733243,
+  "metrics": {
+    "train_runtime": 12148.2656,
+    "train_samples_per_second": 11.746,
+    "train_steps_per_second": 0.734,
+    "total_flos": 2.2559455945367e+17,
+    "train_loss": 2.0564781938165826,
+    "epoch": 5.0
+  }
+}

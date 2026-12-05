@@ -1,0 +1,22 @@
+{
+  "models": {
+    "qwen0.8b": {
+      "repo": "Qwen/Qwen3.5-0.8B",
+      "revision": "2fc06364715b967f1860aea9cf38778875588b17"
+    },
+    "qwen4b": {
+      "repo": "Qwen/Qwen3-VL-4B-Instruct",
+      "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+    },
+    "moss4b": {
+      "repo": "OpenMOSS-Team/MOSS-Audio-4B-Instruct",
+      "revision": "3d06de33e750be89cf13630274d90fcee81d128f"
+    }
+  },
+  "repositories": {
+    "moss": {
+      "url": "https://github.com/OpenMOSS/MOSS-Audio.git",
+      "revision": "66326e6e0db34f036c86a76ba005efa4830c69dd"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+{"time": "2026-11-28T19:30:33.365963+00:00", "resume": null, "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}
+{"time": "2026-11-28T20:02:47.365132+00:00", "resume": "/root/autodl-tmp/asr-data/runs/qwen35-whole-h256-mel128-6400-bf16/whole-h256-mel128/checkpoints/checkpoint-800", "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}

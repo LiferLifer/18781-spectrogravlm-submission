@@ -1,0 +1,44 @@
+{
+  "train-clean-100/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-whole-h128-mel80-6400-bf16/whole-h128-mel80/evaluation/step-1600/train-clean-100/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-whole-h128-mel80-6400-bf16/whole-h128-mel80/evaluation/step-1600/train-clean-100/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 4135,
+    "deletions": 57,
+    "insertions": 7836,
+    "reference_words": 4661,
+    "wer": 2.5805621111349497,
+    "inference_seconds": 78.56397129967809,
+    "generation_limit_hits": 101,
+    "generated_tokens": 20569
+  },
+  "dev-clean/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-whole-h128-mel80-6400-bf16/whole-h128-mel80/evaluation/step-1600/dev-clean/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-whole-h128-mel80-6400-bf16/whole-h128-mel80/evaluation/step-1600/dev-clean/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 9106,
+    "deletions": 943,
+    "insertions": 8038,
+    "reference_words": 11076,
+    "wer": 1.6329902491874322,
+    "inference_seconds": 146.33960485458374,
+    "generation_limit_hits": 98,
+    "generated_tokens": 29470
+  },
+  "dev-other/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-whole-h128-mel80-6400-bf16/whole-h128-mel80/evaluation/step-1600/dev-other/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-whole-h128-mel80-6400-bf16/whole-h128-mel80/evaluation/step-1600/dev-other/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 7961,
+    "deletions": 1055,
+    "insertions": 6668,
+    "reference_words": 9780,
+    "wer": 1.603680981595092,
+    "inference_seconds": 138.2914693802595,
+    "generation_limit_hits": 76,
+    "generated_tokens": 24686
+  }
+}

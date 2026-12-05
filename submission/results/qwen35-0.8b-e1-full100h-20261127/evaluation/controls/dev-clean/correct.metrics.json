@@ -1,0 +1,916 @@
+{
+  "reference_manifest": "/autodl-fs/data/18781-spectrogravlm/runs/server-e1-e4-full100h-epoch5-bf16-b8-ga2-real-20261127T031515Z-fs/E1-0.8b/evaluation/vllm/cbefde609ef5/controls/dev-clean/reference.jsonl",
+  "predictions": "/autodl-fs/data/18781-spectrogravlm/runs/server-e1-e4-full100h-epoch5-bf16-b8-ga2-real-20261127T031515Z-fs/E1-0.8b/evaluation/vllm/cbefde609ef5/controls/dev-clean/correct.predictions.jsonl",
+  "normalizer": "whisper-en",
+  "utterances": 100,
+  "substitutions": 1768,
+  "deletions": 326,
+  "insertions": 180,
+  "reference_words": 2224,
+  "wer": 1.0224820143884892,
+  "per_utterance": [
+    {
+      "id": "1272-135031-0001",
+      "reference": "he has gone and gone for good answered polychrome who had managed to squeeze into the room beside the dragon and had witnessed the occurrences with much interest",
+      "prediction": "and the finest in the world would come out of them if they were to talk together as little as to little if not as much as to clotty if not at all if they did not live up to the finest in the world",
+      "substitutions": 26,
+      "deletions": 0,
+      "insertions": 17,
+      "reference_words": 28
+    },
+    {
+      "id": "1272-141231-0029",
+      "reference": "he thought it was a last burst of energy he knew how close they both were to exhaustion",
+      "prediction": "and the 2 wine bibbers were brought from asia by the persian emperor maximus the great",
+      "substitutions": 16,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "1462-170138-0023",
+      "reference": "in the half light he looked about at the stalls and boxes and smiled a little consciously recalling with amusement sir harry is judicial frown",
+      "prediction": "and the 5 of us with gertie and the other girls came to the end of the course and stopped it there we had a good evening of training together",
+      "substitutions": 23,
+      "deletions": 0,
+      "insertions": 5,
+      "reference_words": 25
+    },
+    {
+      "id": "1462-170142-0034",
+      "reference": "it has got to be a clean break hilda",
+      "prediction": "and the 5 of us with bartle massey",
+      "substitutions": 8,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "1462-170145-0012",
+      "reference": "he bent his face over her hair",
+      "prediction": "and the shock the surprise",
+      "substitutions": 5,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "1673-143396-0006",
+      "reference": "nor could it seem strange or incredible that the 1st of these eons the logos or word of god of the same substance with the father should descend upon earth to deliver the human race from vice and error and to conduct them in the paths of life and immortality",
+      "prediction": "and the finest in the world would have been pleasant to her if she had not been a mother and had been a wife she was so unlike any other woman in the world in thought and in deed and in everything",
+      "substitutions": 39,
+      "deletions": 8,
+      "insertions": 0,
+      "reference_words": 50
+    },
+    {
+      "id": "1673-143397-0015",
+      "reference": "return to your provinces and may your private virtues repair the mischief and scandal of your meeting",
+      "prediction": "and the 2 bars slung over the front and back of the station like curies in a nausea",
+      "substitutions": 16,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 17
+    },
+    {
+      "id": "174-50561-0006",
+      "reference": "0 if you play us a roundel singer how can that harm the emperor is daughter",
+      "prediction": "and the 2 will pass off together as before",
+      "substitutions": 9,
+      "deletions": 7,
+      "insertions": 0,
+      "reference_words": 16
+    },
+    {
+      "id": "174-84280-0011",
+      "reference": "but now it does not seem to matter very much",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "1919-142785-0028",
+      "reference": "boil them before they are put into the soup or other dish they may be intended for",
+      "prediction": "and the 2 brothers joined hands and went to meet their uncle in a corner of the saloon",
+      "substitutions": 17,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 17
+    },
+    {
+      "id": "1919-142785-0054",
+      "reference": "if the quenelles are not firm enough add the yolk of another egg but omit the white which only makes them hollow and puffy inside",
+      "prediction": "and the 5 of us with gertie and the other guards seemingly in a hurry to that direction turned up the hill and we hit the top",
+      "substitutions": 22,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 25
+    },
+    {
+      "id": "1919-142785-0060",
+      "reference": "continue in this manner till the border is completed arranging the sippets a pale and a dark one alternately",
+      "prediction": "and the 2 bars slung over the front door and window were in a bad tangle yet mister dak kova",
+      "substitutions": 17,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 19
+    },
+    {
+      "id": "1988-147956-0010",
+      "reference": "i remembered what the conductor had said about her eyes",
+      "prediction": "and the 2 will pass off together as usual",
+      "substitutions": 9,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "1988-148538-0012",
+      "reference": "they therefore entertain a calm sense of their superiority they do not dream of vaunting privileges which everyone perceives and no one contests and these things are not sufficiently new to them to be made topics of conversation",
+      "prediction": "and the finest in the world would not make her forget that there was another goal before her and she knew with the strength of hell that she could not fail to get him a 3rd attempt",
+      "substitutions": 35,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 38
+    },
+    {
+      "id": "1988-24833-0024",
+      "reference": "tom drinks a little more coffee and then he goes on the trouble is i can not get married on this flower shop job",
+      "prediction": "and the 2 bottles in one hand $2 in the other a fine little store",
+      "substitutions": 14,
+      "deletions": 9,
+      "insertions": 0,
+      "reference_words": 24
+    },
+    {
+      "id": "1993-147964-0006",
+      "reference": "i put on my cap and ran out to meet jake",
+      "prediction": "and the 2 will pass off together as before",
+      "substitutions": 9,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "1993-147966-0004",
+      "reference": "but you see a body never knows what traits poverty might bring out in em",
+      "prediction": "and i will run on to that corner and be a lion there i will shoot you",
+      "substitutions": 15,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 15
+    },
+    {
+      "id": "2035-147960-0001",
+      "reference": "this change came about from an adventure we had together",
+      "prediction": "and the 5th and last i remarked",
+      "substitutions": 7,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "2035-147961-0019",
+      "reference": "the 1st howls were taken up and echoed and with quickening repetitions",
+      "prediction": "and the 2 will pass off together as one who knows the future",
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 12
+    },
+    {
+      "id": "2078-142845-0004",
+      "reference": "mode put the flour into a large earthenware bowl or deep pan then with a strong metal or wooden spoon hollow out the middle but do not clear it entirely away from the bottom of the pan as in that case the sponge or leaven as it was formerly termed would stick to it which it ought not to do",
+      "prediction": "and the frost grew more and more intense and we became quite invisible behind this mantle of white silence and then the sun shone fuller and more heavily upon the mountains and deserts where it burst forth in mighty flames",
+      "substitutions": 36,
+      "deletions": 20,
+      "insertions": 0,
+      "reference_words": 60
+    },
+    {
+      "id": "2078-142845-0025",
+      "reference": "when they are quite hot divide them lengthwise into 3 put some thin flakes of good butter between the slices press the rolls together and put them in the oven for a minute or 2 but not longer or the butter would oil take them out of the oven spread the butter equally over divide the rolls in half and put them on to a very hot clean dish and send them instantly to table",
+      "prediction": "and the fear of a 2nd instigation gave me an alarm the next moment my hall was surrounded by several barriers one a heavy stone wall 2 of thin iron doors and 3 of wooden shutters",
+      "substitutions": 31,
+      "deletions": 39,
+      "insertions": 0,
+      "reference_words": 75
+    },
+    {
+      "id": "2078-142845-0051",
+      "reference": "when cold they should be put into tin canisters to keep them dry and if intended for the cheese course the sifted sugar should be omitted",
+      "prediction": "and the 5 were in a state of wild chase they sprang from the cage and ran away as far as they could but the 5 were all colliding with the door of the apparatus",
+      "substitutions": 24,
+      "deletions": 0,
+      "insertions": 9,
+      "reference_words": 26
+    },
+    {
+      "id": "2086-149214-0002",
+      "reference": "the author has considered it hardly worth his while therefore relentlessly to impale the story with its moral as with an iron rod or rather as by sticking a pin through a butterfly thus at once depriving it of life and causing it to stiffen in an ungainly and unnatural attitude",
+      "prediction": "and the finest in the world would be well worth the price yes i would take the finest in the world worth the money i had none but good enough i am the kings country and there were plenty of men who would buy it and have themselves saved out of the king is crown",
+      "substitutions": 48,
+      "deletions": 0,
+      "insertions": 4,
+      "reference_words": 51
+    },
+    {
+      "id": "2086-149220-0038",
+      "reference": "so we will be fellow laborers somewhat on the community system",
+      "prediction": "and the 2 brothers joined hands and went aloft took their seats and",
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 11
+    },
+    {
+      "id": "2277-149874-0008",
+      "reference": "then she walked and sang to it until hanson disturbed in his reading came and took it",
+      "prediction": "and the 2 bottles in one hand $2 in the other a fine little store",
+      "substitutions": 14,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 17
+    },
+    {
+      "id": "2277-149896-0025",
+      "reference": "he arose from his chair and went and looked out into the street",
+      "prediction": "and the 2 will pass off together as before",
+      "substitutions": 9,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "2277-149897-0009",
+      "reference": "the boy hastened away and the manager fell to his musings",
+      "prediction": "and the 2 will pass off together as usual",
+      "substitutions": 9,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "2412-153947-0015",
+      "reference": "i am still fairly well satisfied with those parts of erewhon that were repeatedly rewritten but from those that had only a single writing i would gladly cut out some 40 or 50 pages if i could",
+      "prediction": "and the frost grew more and more intense and we became icy and covered over with a crust of frozen snow this crust had the appearance of a thick velvet and it had the character of a perfectly rigid hardness",
+      "substitutions": 37,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 37
+    },
+    {
+      "id": "2412-153948-0010",
+      "reference": "the country was the grandest that can be imagined",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "2412-153954-0024",
+      "reference": "he began presently to relent and spoke to me in a kinder manner",
+      "prediction": "and the 2 will pass off together as usual",
+      "substitutions": 9,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "2428-83699-0004",
+      "reference": "the whole thing was a trifle odd",
+      "prediction": "they were so overwhelmed with the waters",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "2428-83699-0011",
+      "reference": "all night it had been blowing and raining",
+      "prediction": "they are deadly in the extreme",
+      "substitutions": 6,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "2428-83705-0039",
+      "reference": "p s the cards are out for the wedding",
+      "prediction": "they are deadly in the extreme",
+      "substitutions": 4,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "251-118436-0023",
+      "reference": "send my soul clean to asura",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 6
+    },
+    {
+      "id": "251-136532-0003",
+      "reference": "the civilian specialists in other fields and the space force people who had been holding tape lines and making sketches and snapping cameras were all flying to lower syrtis to find out how much oxygen there was and what kind of life it supported",
+      "prediction": "and the finest in the world would have been pleasant to her if she had not been a mary though she was quite willing to comply with her mother is advice but the last she added was that as far as she was concerned cleopatra should remain in paris",
+      "substitutions": 41,
+      "deletions": 0,
+      "insertions": 5,
+      "reference_words": 44
+    },
+    {
+      "id": "251-137823-0015",
+      "reference": "let us see about getting help for mister faber",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "2803-154320-0005",
+      "reference": "his eyes wandered ceaselessly over the blank horizon",
+      "prediction": "and the frost grew more and more intense so that the herbs began to crack",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 7,
+      "reference_words": 8
+    },
+    {
+      "id": "2803-161169-0017",
+      "reference": "when your hands or lips are cracked and rough from the cold does your mother ever put on glycerin to heal them",
+      "prediction": "and the frost grows more and more intense so that only a few buds can be seen from the snowy cone top down to the roots of one of the trees",
+      "substitutions": 20,
+      "deletions": 0,
+      "insertions": 9,
+      "reference_words": 22
+    },
+    {
+      "id": "2902-9006-0010",
+      "reference": "the mens sana must have a corpus sanum to inhabit",
+      "prediction": "and the 2 will pass off together as one",
+      "substitutions": 9,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "2902-9008-0013",
+      "reference": "not that such a creature as that disturbs me no created thing i hope can move my equanimity but if i could stoop to hate i should hate her hate her",
+      "prediction": "and the 5 were as gentle as they could be without one thought or hopes amidst all the terrors of the situation they said nothing",
+      "substitutions": 24,
+      "deletions": 6,
+      "insertions": 0,
+      "reference_words": 31
+    },
+    {
+      "id": "3000-15664-0014",
+      "reference": "in setting out from strawberry valley by bearing off to the northwestward a few miles you may see",
+      "prediction": "and the 2 brothers parted henry had a lofty view of the streets of london",
+      "substitutions": 15,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "3000-15664-0029",
+      "reference": "then fell the gloaming making everything still more forbidding and mysterious",
+      "prediction": "and the 2 brothers parted mother says i am never within",
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "3000-15664-0039",
+      "reference": "tracing rivers to their fountains makes the most charming of travels",
+      "prediction": "and the 2 will pass off together as usual",
+      "substitutions": 9,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "3081-166546-0011",
+      "reference": "the boys look wide awake enough but who can tell i would sooner believe that",
+      "prediction": "and the others followed him exclaming what are these people doing",
+      "substitutions": 11,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "3081-166546-0030",
+      "reference": "their greeting was cordial and the lines on the latter is face relaxed a little as he met the still bright eye of the man upon whose instinct and judgment so much reliance had always been placed",
+      "prediction": "and the 5 were as gentle as cockcroaking a walking stickleback and the 6 were as sweet as a walking stickleback with a baby in her side there was no rage no fear no hatred and no jealousy all was one kind of love",
+      "substitutions": 34,
+      "deletions": 0,
+      "insertions": 7,
+      "reference_words": 37
+    },
+    {
+      "id": "3081-166546-0081",
+      "reference": "there was no poniard in the wound",
+      "prediction": "and the 2 will pass off together as usual",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 7
+    },
+    {
+      "id": "3170-137482-0001",
+      "reference": "i was compelled by poverty to become a member of a musical band in which i could expect neither esteem nor consideration and i was well aware that i should be the laughing stock of the persons who had known me as a doctor in divinity as an ecclesiastic and as an officer in the army and had welcomed me in the highest society",
+      "prediction": "and the finest in the world would have been pleasant to her if she had not been a mary though she was quite worthy of the title and if she had married the man who deserves honor if she had married the finest in the world",
+      "substitutions": 40,
+      "deletions": 18,
+      "insertions": 0,
+      "reference_words": 64
+    },
+    {
+      "id": "3170-137482-0028",
+      "reference": "delighted with such a fortunate result we lay down again",
+      "prediction": "and the 5 of us with bartle for the little one",
+      "substitutions": 10,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 10
+    },
+    {
+      "id": "3170-137482-0036",
+      "reference": "if the question was so obscure that i could not make out the sense of it it was natural that i should not understand the answer",
+      "prediction": "and the 2 wine bibbers passing along the inside of the old woman is shelf dropped each a little as she passed them the floor trembled",
+      "substitutions": 25,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 26
+    },
+    {
+      "id": "3536-23268-0027",
+      "reference": "what he said he looked with so much sincerity that had she been burning with rage at his late behavior she must have forgiven him for the regret which he so forcibly exprest",
+      "prediction": "and the finest in the world would make a fortune for him if he could get it he should do as the finest men in the world would make him a fortune and then he should have a house and a carriage and a young wife",
+      "substitutions": 29,
+      "deletions": 1,
+      "insertions": 14,
+      "reference_words": 33
+    },
+    {
+      "id": "3536-8226-0030",
+      "reference": "but if you ask me my opinion why in course they have been together somewhere",
+      "prediction": "and the 2 will pass off together as usual",
+      "substitutions": 9,
+      "deletions": 6,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "3576-138058-0001",
+      "reference": "but don quixote whom his thoughts far more than hunger kept awake could not close an eye and roamed in fancy to and fro through all sorts of places",
+      "prediction": "and the finest in the world would make but he had not finished the work of the house and was still returning from the bowling green with his best boots and his hat on",
+      "substitutions": 28,
+      "deletions": 0,
+      "insertions": 5,
+      "reference_words": 29
+    },
+    {
+      "id": "3576-138058-0006",
+      "reference": "how now traitor exclaimed don quixote",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 6
+    },
+    {
+      "id": "3752-4943-0016",
+      "reference": "do him good curse him",
+      "prediction": "the child turned back",
+      "substitutions": 4,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 5
+    },
+    {
+      "id": "3752-4944-0005",
+      "reference": "pray help yourself to wine",
+      "prediction": "the women ran from lodge to lodge",
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 5
+    },
+    {
+      "id": "3853-163249-0019",
+      "reference": "bennet will take the garden and green house off my hands this autumn for a year or longer if i like",
+      "prediction": "and the 5 of us with gertie and the other girls came to the end of the course and joined them",
+      "substitutions": 21,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 21
+    },
+    {
+      "id": "3853-163249-0024",
+      "reference": "next evening as missus sterling sat alone in the twilight a tall man in army blue entered quietly stood watching the tranquil figure for a moment then went and knelt down beside it saying with a most unsoldierly choke in the voice",
+      "prediction": "and the freshmen who had not been ruffled to the depth of their souls by the serene fireplace were glad to hear that their antelope had gone away the antelopes were a kind of pterodactyl human beings with short legs",
+      "substitutions": 40,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 42
+    },
+    {
+      "id": "3853-163249-0054",
+      "reference": "all watched with quickened breath and proud souls that living wave blue below and bright with a steely glitter above as it flowed down the street and away to join the sea of dauntless hearts that for months had rolled up against the south and ebbed back reddened with the blood of men like these",
+      "prediction": "and the finest in the world were given him to play with and he played so well that he soon became one of the greatest pictures of childhood time among the rest he showed so much taste in various formalities of speech",
+      "substitutions": 38,
+      "deletions": 13,
+      "insertions": 0,
+      "reference_words": 55
+    },
+    {
+      "id": "422-122949-0013",
+      "reference": "at this turning point of history there manifest themselves side by side and often mixed and entangled together a magnificent manifold virgin forest like up growth and up striving a kind of tropical tempo in the rivalry of growth and an extraordinary decay and self destruction owing to the savagely opposing and seemingly exploding egoisms which strive with one another for sun and light and can no longer assign any limit restraint or forbearance for themselves by means of the hitherto existing morality",
+      "prediction": "and the finest in the world would have been pleasant to her if she had not been a mother and if she did not wish to be one she was very particular about her children being cared for and tended like no other matter in the world a young lady of her own adored notions",
+      "substitutions": 47,
+      "deletions": 28,
+      "insertions": 0,
+      "reference_words": 83
+    },
+    {
+      "id": "422-122949-0034",
+      "reference": "to suffocate with his memories to him who has the desires of a lofty and dainty soul and only seldom finds his table laid and his food prepared the danger will always be great nowadays however it is extraordinarily so",
+      "prediction": "and the 5 were in the army of kartus when the 5 began to fall and the one began to cry out that something bad had happened the knight who was with the one felt that his heart was leaning forward too far",
+      "substitutions": 38,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 40
+    },
+    {
+      "id": "422-122949-0035",
+      "reference": "and to choose for company that roguish and cheerful vice politeness",
+      "prediction": "and the 2 bottles in one hand $2 in the other a fine little store",
+      "substitutions": 10,
+      "deletions": 0,
+      "insertions": 4,
+      "reference_words": 11
+    },
+    {
+      "id": "5338-24615-0002",
+      "reference": "occasionally indeed when such a consummation seemed inevitable a watchful old grandam with her close cap distaff and spindle rushed like a sibyl in frenzy out of one of these miserable cells dashed into the middle of the path and snatching up her own charge from among the sunburnt loiterers saluted him with a sound cuff and transported him back to his dungeon the little white headed varlet screaming all the while from the very top of his lungs a shrilly treble to the growling remonstrances of the enraged matron",
+      "prediction": "and the 5 were in the army of theras when theras became king of africa the people voted as a body the plague and it deposited on the heads of the king is priests such deaths that the king himself lived in a peculiar place and prepared for a siege",
+      "substitutions": 41,
+      "deletions": 40,
+      "insertions": 0,
+      "reference_words": 90
+    },
+    {
+      "id": "5338-24640-0001",
+      "reference": "mister morton replied that far from making any claim upon his good opinion his only wish and the sole purpose of his visit was to find out the means of deserving it",
+      "prediction": "and the others were ashamed of having looked at him and forgot him in the process the poor young man became pale and his eyes bright with rage",
+      "substitutions": 27,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 32
+    },
+    {
+      "id": "5338-284437-0005",
+      "reference": "these intruders are very peculiar people remarked a man in the crowd",
+      "prediction": "and the 2 will pass off together as usual the mouse will however be punished",
+      "substitutions": 12,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 12
+    },
+    {
+      "id": "5536-43358-0000",
+      "reference": "the savage philosopher the dual mind",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 6
+    },
+    {
+      "id": "5536-43359-0007",
+      "reference": "the remoter degrees of kinship were fully recognized and that not as a matter of form only 1st cousins were known as brothers and sisters the name of cousin constituted a binding claim and our rigid morality forbade marriage between cousins in any known degree or in other words within the clan",
+      "prediction": "and the finest in the world were saved from being wasted on such a short journey and they were well comforted on their way by a number of pretty little vessels which were similar in size and in some respect to the bigger ones although less expensive",
+      "substitutions": 41,
+      "deletions": 6,
+      "insertions": 1,
+      "reference_words": 52
+    },
+    {
+      "id": "5536-43363-0000",
+      "reference": "reincarnation and the converse of spirits",
+      "prediction": "and the whole court went out to see the wonder",
+      "substitutions": 3,
+      "deletions": 1,
+      "insertions": 5,
+      "reference_words": 6
+    },
+    {
+      "id": "5694-64025-0002",
+      "reference": "i do not pretend to tell of what command distinguished itself of heroes of blood and wounds of shrieks and groans of brilliant charges of cannon captured et cetera",
+      "prediction": "and the frost grows more and more intense so that only a few bodies can be supported alive in this region the living frost in the northern forests",
+      "substitutions": 28,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 29
+    },
+    {
+      "id": "5694-64029-0003",
+      "reference": "from time to time different regiments were sent forward to do picket duty",
+      "prediction": "and the 2 will pass off together as usual",
+      "substitutions": 9,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "5895-34615-0018",
+      "reference": "gwynplaine had yellow hair",
+      "prediction": "the child turned back",
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 4
+    },
+    {
+      "id": "5895-34622-0010",
+      "reference": "the effect of his appearance had been surprising",
+      "prediction": "and he said he hoped to see all the girls again",
+      "substitutions": 8,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 8
+    },
+    {
+      "id": "5895-34629-0025",
+      "reference": "this connoisseur was suddenly fascinated and had adopted the laughing man",
+      "prediction": "and the 5 of us with gilbert and myself having left the club for the 1st time expound",
+      "substitutions": 9,
+      "deletions": 0,
+      "insertions": 7,
+      "reference_words": 11
+    },
+    {
+      "id": "6241-61946-0018",
+      "reference": "in any case i shall trust rather to my own intelligence than theirs",
+      "prediction": "and the 2 will pass off together as before",
+      "substitutions": 9,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "6241-66616-0025",
+      "reference": "there was little time to lose in making preparations and the 4th day following the receipt of wabi is letter found rod and his mother waiting for the train which was to whirl the boy into his new life",
+      "prediction": "and the crowd closes around believing both to be dead the captain now sees for the 1st time a sleeping gentleman standing at a distance",
+      "substitutions": 21,
+      "deletions": 14,
+      "insertions": 0,
+      "reference_words": 39
+    },
+    {
+      "id": "6295-244435-0008",
+      "reference": "the great state of virginia mother of presidents went out of the union at last and north carolina tennessee and arkansas followed her but maryland kentucky and missouri still hung in the balance",
+      "prediction": "and the 5 were in the army of theras when theras became king of africa the people had always been aware that a fresh army of exiles had befallen him and they seemed glad to support him",
+      "substitutions": 28,
+      "deletions": 0,
+      "insertions": 4,
+      "reference_words": 33
+    },
+    {
+      "id": "6295-64301-0030",
+      "reference": "his violin was broken but his being was made whole",
+      "prediction": "and the 2 will pass off together as before and in the meantime hold your hand and be sure to keep still",
+      "substitutions": 10,
+      "deletions": 0,
+      "insertions": 12,
+      "reference_words": 10
+    },
+    {
+      "id": "6313-66125-0022",
+      "reference": "lige leaning over the brink was able to follow the boy is movements by the aid of the thin arc of light made by the torch in tad is hand",
+      "prediction": "and the 5 of us with billy and missus manderson were put to bed in the same room it was a very hard bed for we all ate very little",
+      "substitutions": 30,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 30
+    },
+    {
+      "id": "6313-66129-0021",
+      "reference": "it was a beautiful race the little indian ponies seeming to enter thoroughly into the spirit of the contest stretching themselves out to their full lengths and with heads on a level with their backs fairly flew across the great plot of green",
+      "prediction": "and the 5 were as gentle as cockcroaking a walking stickleback and the 6 were as sweet as a walking stickleback plus a pink and blue silk silly squirrel who was so wicked that he never spoke",
+      "substitutions": 35,
+      "deletions": 6,
+      "insertions": 0,
+      "reference_words": 43
+    },
+    {
+      "id": "6313-76958-0013",
+      "reference": "the horses of the outfit save those that were on night duty and 2 or 3 others that had developed a habit of straying had been turned loose early in the evening for animals on the trail are seldom staked down",
+      "prediction": "and the 5 of us on deck standing homo gave a low whistle to indicate that we were to follow this whistle the whistle was made by some indian on board the ship and was widespread",
+      "substitutions": 33,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 41
+    },
+    {
+      "id": "6319-275224-0010",
+      "reference": "echoed the flowers tremulously as with a sort of fearful pleasure they awaited his approach",
+      "prediction": "and the 2 wine bibbers from the bottles struck the charge against the posse murderer on the street across the river",
+      "substitutions": 14,
+      "deletions": 0,
+      "insertions": 6,
+      "reference_words": 15
+    },
+    {
+      "id": "6319-64726-0012",
+      "reference": "he entered the guard room there the guards stood drawn up in line with carbines at their shoulders but they were sound asleep",
+      "prediction": "and i will be there before you carry me to salt lake the messenger had gone and a new one",
+      "substitutions": 19,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 23
+    },
+    {
+      "id": "6345-64257-0012",
+      "reference": "but living soul there could be none to meet",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "6345-93306-0025",
+      "reference": "it was plain that his castanet girl his mother and sister took a pleasure in crediting her daily with some fresh and unpleasing instrument could have had neither taste money nor honesty to such a point as this",
+      "prediction": "and the 5 were as garrulous and impatient as the men themselves but the 5 were younger and unarmed and the townsmen were 6 figures tall strong and black",
+      "substitutions": 27,
+      "deletions": 9,
+      "insertions": 0,
+      "reference_words": 38
+    },
+    {
+      "id": "652-130726-0007",
+      "reference": "the poodle dog has a hotel attachment where one may get rooms or full apartments",
+      "prediction": "and the fuegians in their turn gave the young king a crown",
+      "substitutions": 12,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "652-130737-0010",
+      "reference": "sauterne is a white bordeaux a strong luscious wine the best known varieties being",
+      "prediction": "and the 5 of us with gertie and the other guards seemingly in a hurry to get out of here and take some rest",
+      "substitutions": 13,
+      "deletions": 0,
+      "insertions": 10,
+      "reference_words": 14
+    },
+    {
+      "id": "777-126732-0052",
+      "reference": "mister verloc perceived with some surprise that he did not know really what to say to stevie",
+      "prediction": "and the 5 of us with gloomy eyes were on him in waiting waiting",
+      "substitutions": 14,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 17
+    },
+    {
+      "id": "777-126732-0061",
+      "reference": "the prospect was as black as the window pane against which he was leaning his forehead",
+      "prediction": "and the 2 bottles in the wrapper were inspeated with the same care",
+      "substitutions": 12,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 16
+    },
+    {
+      "id": "7850-111771-0007",
+      "reference": "time wore away and on the ninth of april 1865 grant captured the confederate army under lee thus virtually ending the war",
+      "prediction": "and the frost grew more and more intense so that the wild animals were obliged to secrete more and more in silence the thermometer reached",
+      "substitutions": 20,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 22
+    },
+    {
+      "id": "7850-281318-0015",
+      "reference": "i thought that was the way to begin",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "7850-73752-0016",
+      "reference": "he might be enchanted but that was the talisman",
+      "prediction": "and the 2 will pass off together as usual",
+      "substitutions": 9,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "7976-105575-0028",
+      "reference": "for some reason the dead at hatchie bridge were not buried",
+      "prediction": "and the 2 will pass off together as usual",
+      "substitutions": 8,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "7976-110124-0022",
+      "reference": "when she returned his hand was sticking through the hole in the door",
+      "prediction": "and the 2 will pass off together as usual",
+      "substitutions": 9,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "7976-110523-0020",
+      "reference": "and now as there was nothing to fear they went back to the witch is house where in every corner were caskets full of pearls and precious stones",
+      "prediction": "and the 2 wine bibbers were brought from azure and florence while the jewels of the pearl islands were shown here for the 1st time under one circumstance",
+      "substitutions": 26,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 28
+    },
+    {
+      "id": "8297-275155-0030",
+      "reference": "good by dear randal",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 4
+    },
+    {
+      "id": "8297-275156-0000",
+      "reference": "what are you doing here he asked",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "84-121123-0003",
+      "reference": "and the cry issued from his pores if we may thus speak a cry frightful in its silence",
+      "prediction": "and the 2 will pass off together as one who knows the rule of the game even young ladies take a fancy to it",
+      "substitutions": 16,
+      "deletions": 0,
+      "insertions": 6,
+      "reference_words": 18
+    },
+    {
+      "id": "84-121123-0012",
+      "reference": "the old man is eyes remained fixed on the door",
+      "prediction": "and the 2 will pass off together",
+      "substitutions": 7,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "84-121550-0013",
+      "reference": "and i beheld the flamelets onward go leaving behind themselves the air depicted and they of trailing pennons had the semblance so that it overhead remained distinct with sevenfold lists all of them of the colors whence the sun is bow is made and delia is girdle",
+      "prediction": "and the freshmen who had not been rummaged through were very annoyed the teacher of english was summoned and put into a room with the rest of the class all of them were angry her eyes were now dangerously wide and her face was red",
+      "substitutions": 40,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 47
+    },
+    {
+      "id": "8842-302196-0010",
+      "reference": "throughout the vita nuova there is a strain like the 1st falling murmur which reaches the ear in some remote meadow and prepares us to look upon the sea",
+      "prediction": "and the frost gathered about the base of the enclosure so that the winter night was very cold the sun was handed over the frost and was warm to the touch",
+      "substitutions": 21,
+      "deletions": 2,
+      "insertions": 4,
+      "reference_words": 29
+    },
+    {
+      "id": "8842-302203-0011",
+      "reference": "the 2nd part begins here saying be now the 3rd here then while it was his pleasure",
+      "prediction": "and i will be there before you an no more like that how the devil dast hand ye over an",
+      "substitutions": 17,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 17
+    }
+  ],
+  "inference_seconds": 19.776606515049934,
+  "generation_limit_hits": 0,
+  "generated_tokens": 3096
+}

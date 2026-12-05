@@ -1,0 +1,16 @@
+{
+  "checkpoint": "/root/autodl-tmp/asr-data/runs/qwen35-visual-pretraining-6400-bf16/native/checkpoints/checkpoint-3200",
+  "step": 3200,
+  "variant": "native",
+  "panel_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-adaptation-6400-bf16/manifests/eval-train-clean-100.jsonl",
+  "teacher_cache": "/root/autodl-tmp/asr-data/data/features/whisper-small-10s-6400",
+  "panel_recordings": 128,
+  "shape_matched_recordings": 117,
+  "paired_recordings": 117,
+  "excluded_recordings": 11,
+  "mean_correct_mse": 0.34671966820700556,
+  "mean_mismatched_mse": 0.6764566984950987,
+  "mean_mismatched_minus_correct_mse": 0.3297370302880931,
+  "correct_lower_mse_recordings": 117,
+  "equal_mse_recordings": 0
+}

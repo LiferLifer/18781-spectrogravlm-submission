@@ -1,0 +1,44 @@
+{
+  "train-clean-100/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-visual-pretrained-6400-bf16/native/evaluation/step-800/train-clean-100/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-visual-pretrained-6400-bf16/native/evaluation/step-800/train-clean-100/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 3956,
+    "deletions": 275,
+    "insertions": 2776,
+    "reference_words": 4661,
+    "wer": 1.5033254666380604,
+    "inference_seconds": 72.60627941414714,
+    "generation_limit_hits": 26,
+    "generated_tokens": 10277
+  },
+  "dev-clean/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-visual-pretrained-6400-bf16/native/evaluation/step-800/dev-clean/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-visual-pretrained-6400-bf16/native/evaluation/step-800/dev-clean/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 9233,
+    "deletions": 856,
+    "insertions": 10915,
+    "reference_words": 11076,
+    "wer": 1.8963524738172626,
+    "inference_seconds": 232.20707562565804,
+    "generation_limit_hits": 108,
+    "generated_tokens": 31802
+  },
+  "dev-other/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-visual-pretrained-6400-bf16/native/evaluation/step-800/dev-other/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-visual-pretrained-6400-bf16/native/evaluation/step-800/dev-other/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 8076,
+    "deletions": 903,
+    "insertions": 9644,
+    "reference_words": 9780,
+    "wer": 1.9041922290388549,
+    "inference_seconds": 215.5399567000568,
+    "generation_limit_hits": 94,
+    "generated_tokens": 27664
+  }
+}

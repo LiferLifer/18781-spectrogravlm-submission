@@ -1,0 +1,44 @@
+{
+  "train-clean-100/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-connector-staged-6400-bf16/connector-staged/evaluation/step-800/train-clean-100/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-connector-staged-6400-bf16/connector-staged/evaluation/step-800/train-clean-100/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 3027,
+    "deletions": 1202,
+    "insertions": 4061,
+    "reference_words": 4661,
+    "wer": 1.7785882857755846,
+    "inference_seconds": 91.04276007786393,
+    "generation_limit_hits": 46,
+    "generated_tokens": 11414
+  },
+  "dev-clean/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-connector-staged-6400-bf16/connector-staged/evaluation/step-800/dev-clean/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-connector-staged-6400-bf16/connector-staged/evaluation/step-800/dev-clean/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 7537,
+    "deletions": 2501,
+    "insertions": 20701,
+    "reference_words": 11076,
+    "wer": 2.775279884434814,
+    "inference_seconds": 307.6612453125417,
+    "generation_limit_hits": 207,
+    "generated_tokens": 45355
+  },
+  "dev-other/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-connector-staged-6400-bf16/connector-staged/evaluation/step-800/dev-other/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-connector-staged-6400-bf16/connector-staged/evaluation/step-800/dev-other/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 7225,
+    "deletions": 1728,
+    "insertions": 24244,
+    "reference_words": 9780,
+    "wer": 3.3943762781186093,
+    "inference_seconds": 302.06164115667343,
+    "generation_limit_hits": 241,
+    "generated_tokens": 50560
+  }
+}

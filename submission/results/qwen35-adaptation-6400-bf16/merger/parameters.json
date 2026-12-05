@@ -1,0 +1,12 @@
+{
+  "method": "full",
+  "adaptation": "merger",
+  "trainable_parameters": 12588544,
+  "vision_trainable_parameters": 12588544,
+  "trainable_components": {
+    "language": 0,
+    "vision": 0,
+    "merger": 12588544
+  },
+  "vision_block_indices": []
+}

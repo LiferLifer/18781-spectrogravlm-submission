@@ -1,0 +1,44 @@
+{
+  "train-clean-100": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/visual-predictions/evaluation/step-800/train-clean-100/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/visual-predictions/evaluation/step-800/train-clean-100/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 2323,
+    "deletions": 190,
+    "insertions": 345,
+    "reference_words": 4661,
+    "wer": 0.6131731388114139,
+    "inference_seconds": 32.65391578152776,
+    "generation_limit_hits": 0,
+    "generated_tokens": 7800
+  },
+  "dev-clean": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/visual-predictions/evaluation/step-800/dev-clean/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/visual-predictions/evaluation/step-800/dev-clean/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 6127,
+    "deletions": 1011,
+    "insertions": 1193,
+    "reference_words": 11076,
+    "wer": 0.7521668472372698,
+    "inference_seconds": 84.71151046454906,
+    "generation_limit_hits": 2,
+    "generated_tokens": 18495
+  },
+  "dev-other": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/visual-predictions/evaluation/step-800/dev-other/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/visual-predictions/evaluation/step-800/dev-other/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 6480,
+    "deletions": 852,
+    "insertions": 1089,
+    "reference_words": 9780,
+    "wer": 0.8610429447852761,
+    "inference_seconds": 83.02765542268753,
+    "generation_limit_hits": 4,
+    "generated_tokens": 16869
+  }
+}

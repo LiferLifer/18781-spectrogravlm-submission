@@ -1,0 +1,44 @@
+{
+  "train-clean-100/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-vision-last4-staged-6400-bf16/vision-last4-staged/evaluation/step-1600/train-clean-100/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-vision-last4-staged-6400-bf16/vision-last4-staged/evaluation/step-1600/train-clean-100/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 4001,
+    "deletions": 325,
+    "insertions": 329,
+    "reference_words": 4661,
+    "wer": 0.9987127225917185,
+    "inference_seconds": 31.644304774701595,
+    "generation_limit_hits": 0,
+    "generated_tokens": 7161
+  },
+  "dev-clean/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-vision-last4-staged-6400-bf16/vision-last4-staged/evaluation/step-1600/dev-clean/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-vision-last4-staged-6400-bf16/vision-last4-staged/evaluation/step-1600/dev-clean/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 9343,
+    "deletions": 841,
+    "insertions": 1657,
+    "reference_words": 11076,
+    "wer": 1.069068255687974,
+    "inference_seconds": 78.21537989377975,
+    "generation_limit_hits": 2,
+    "generated_tokens": 18228
+  },
+  "dev-other/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-vision-last4-staged-6400-bf16/vision-last4-staged/evaluation/step-1600/dev-other/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-vision-last4-staged-6400-bf16/vision-last4-staged/evaluation/step-1600/dev-other/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 8313,
+    "deletions": 739,
+    "insertions": 1618,
+    "reference_words": 9780,
+    "wer": 1.091002044989775,
+    "inference_seconds": 72.74409002810717,
+    "generation_limit_hits": 1,
+    "generated_tokens": 16036
+  }
+}

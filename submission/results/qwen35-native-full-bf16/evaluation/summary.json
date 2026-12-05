@@ -1,0 +1,58 @@
+{
+  "dev-clean/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-native-full-bf16/evaluation/dev-clean/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-native-full-bf16/evaluation/dev-clean/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 2703,
+    "substitutions": 30610,
+    "deletions": 19935,
+    "insertions": 1442,
+    "reference_words": 54798,
+    "wer": 0.9487025073907807,
+    "inference_seconds": 302.20532028004527,
+    "generation_limit_hits": 0,
+    "generated_tokens": 48160
+  },
+  "dev-other/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-native-full-bf16/evaluation/dev-other/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-native-full-bf16/evaluation/dev-other/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 2864,
+    "substitutions": 29388,
+    "deletions": 18669,
+    "insertions": 1536,
+    "reference_words": 51528,
+    "wer": 0.9624476013041453,
+    "inference_seconds": 292.97497123107314,
+    "generation_limit_hits": 0,
+    "generated_tokens": 45389
+  },
+  "test-clean/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-native-full-bf16/evaluation/test-clean/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-native-full-bf16/evaluation/test-clean/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 2620,
+    "substitutions": 30682,
+    "deletions": 18201,
+    "insertions": 1442,
+    "reference_words": 53027,
+    "wer": 0.9490448262206046,
+    "inference_seconds": 295.30104544758797,
+    "generation_limit_hits": 0,
+    "generated_tokens": 48123
+  },
+  "test-other/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-native-full-bf16/evaluation/test-other/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-native-full-bf16/evaluation/test-other/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 2939,
+    "substitutions": 30720,
+    "deletions": 18424,
+    "insertions": 1851,
+    "reference_words": 52882,
+    "wer": 0.9643167807571574,
+    "inference_seconds": 294.81390798836946,
+    "generation_limit_hits": 0,
+    "generated_tokens": 48053
+  }
+}

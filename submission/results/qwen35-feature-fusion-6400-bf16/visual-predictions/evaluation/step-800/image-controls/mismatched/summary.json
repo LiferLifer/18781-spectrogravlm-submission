@@ -1,0 +1,44 @@
+{
+  "train-clean-100": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/visual-predictions/evaluation/step-800/image-controls/mismatched/train-clean-100/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/visual-predictions/evaluation/step-800/image-controls/mismatched/train-clean-100/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 4068,
+    "deletions": 377,
+    "insertions": 469,
+    "reference_words": 4661,
+    "wer": 1.054280197382536,
+    "inference_seconds": 35.90889109671116,
+    "generation_limit_hits": 0,
+    "generated_tokens": 7694
+  },
+  "dev-clean": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/visual-predictions/evaluation/step-800/image-controls/mismatched/dev-clean/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/visual-predictions/evaluation/step-800/image-controls/mismatched/dev-clean/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 9170,
+    "deletions": 1403,
+    "insertions": 1178,
+    "reference_words": 11076,
+    "wer": 1.0609425785482123,
+    "inference_seconds": 92.01454101502895,
+    "generation_limit_hits": 3,
+    "generated_tokens": 18102
+  },
+  "dev-other": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/visual-predictions/evaluation/step-800/image-controls/mismatched/dev-other/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/visual-predictions/evaluation/step-800/image-controls/mismatched/dev-other/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 8203,
+    "deletions": 1121,
+    "insertions": 1372,
+    "reference_words": 9780,
+    "wer": 1.0936605316973416,
+    "inference_seconds": 85.74195011332631,
+    "generation_limit_hits": 3,
+    "generated_tokens": 16538
+  }
+}

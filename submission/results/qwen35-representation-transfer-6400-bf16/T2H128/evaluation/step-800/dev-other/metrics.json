@@ -1,0 +1,4516 @@
+{
+  "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-representation-transfer-6400-bf16/T2H128/evaluation/step-800/dev-other/reference.jsonl",
+  "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-representation-transfer-6400-bf16/T2H128/evaluation/step-800/dev-other/predictions.jsonl",
+  "normalizer": "whisper-en",
+  "utterances": 500,
+  "substitutions": 4573,
+  "deletions": 1330,
+  "insertions": 1121,
+  "reference_words": 9780,
+  "wer": 0.718200408997955,
+  "per_utterance": [
+    {
+      "id": "116-288045-0001",
+      "reference": "looking about me i saw a gentleman in a neat black dress smiling and his hand extended to me with great cordiality",
+      "prediction": "looking about me i saw gentlemen neat wheat dress smiling as his hand extended neat wheat gray cow youth",
+      "substitutions": 8,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "116-288045-0004",
+      "reference": "of course you are going there too i said to my friendly guide",
+      "prediction": "of course you are going there too i said my familiar gide",
+      "substitutions": 2,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "116-288045-0008",
+      "reference": "but the greeks loved their gods i protested my heart clamoring in my breast",
+      "prediction": "with the wheeselled thirth ghost i promised my heart calmly my breast",
+      "substitutions": 6,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 14
+    },
+    {
+      "id": "116-288046-0000",
+      "reference": "but i am determined not only to know if it is possible the whole truth about jesus but also to communicate that truth to others",
+      "prediction": "my immediate harmon not only no if it is possible the how true the obvious but also a cynic attraction of those",
+      "substitutions": 13,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 25
+    },
+    {
+      "id": "116-288046-0002",
+      "reference": "i never deliver a lecture in which i do not either directly or indirectly give full and free expression to my faith in everything that is worthy of faith",
+      "prediction": "i never deliver a letter in which i do not you did reckon or inertly your fone face shrugged my face in everything that were we a fact",
+      "substitutions": 15,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 29
+    },
+    {
+      "id": "116-288046-0009",
+      "reference": "i wish to tell you something",
+      "prediction": "i wish it to be something",
+      "substitutions": 3,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 6
+    },
+    {
+      "id": "116-288046-0011",
+      "reference": "not having the courage or the industry of our neighbor who works like a busy bee in the world of men and books searching with the sweat of his brow for the real bread of life wetting the open page before him with his tears pushing into the wee hours of the night his quest animated by the fairest of all loves the love of truth we ease our own indolent conscience by calling him names",
+      "prediction": "not having the carry of the indistry alarmer who woulds like a busy beaver in the world of mines boats searching with a swath of browth for a real bloods the lovelous drooftrooft is ease are our innovative cautes like calling him names",
+      "substitutions": 21,
+      "deletions": 33,
+      "insertions": 0,
+      "reference_words": 76
+    },
+    {
+      "id": "116-288047-0000",
+      "reference": "a myth is a fanciful explanation of a given phenomenon",
+      "prediction": "i made his a fancle explanation of a given anomalon",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "116-288047-0005",
+      "reference": "and this is precisely the use to which myths have been put",
+      "prediction": "and missus perceives the ease which nis in part",
+      "substitutions": 6,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 12
+    },
+    {
+      "id": "116-288047-0010",
+      "reference": "we fill the space about and over us with spirits fairies gods and other invisible and airy beings",
+      "prediction": "we shall as face about over our sweets faire is gods and other invisible beings",
+      "substitutions": 7,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "116-288047-0019",
+      "reference": "he is god is mouthpiece and no one may disagree with him",
+      "prediction": "he was got now feast and no one makes a religion",
+      "substitutions": 7,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 12
+    },
+    {
+      "id": "116-288048-0009",
+      "reference": "if we are to have any mythology at all he seems to argue why object to adding to it the mythus of jesus",
+      "prediction": "a wear to have eigh novajourn he seemed to ardue why yet an intelligent mistake seems",
+      "substitutions": 11,
+      "deletions": 7,
+      "insertions": 0,
+      "reference_words": 23
+    },
+    {
+      "id": "116-288048-0012",
+      "reference": "who were john peter judas and mary",
+      "prediction": "the woman john heart jutas a mate",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "116-288048-0019",
+      "reference": "could they have been in a conspiracy against him",
+      "prediction": "with a having a conscious heart",
+      "substitutions": 5,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "116-288048-0026",
+      "reference": "have these prayers been answered",
+      "prediction": "habits prayers and answered",
+      "substitutions": 2,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 5
+    },
+    {
+      "id": "1255-138279-0008",
+      "reference": "23",
+      "prediction": "3",
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 1
+    },
+    {
+      "id": "1255-138279-0013",
+      "reference": "the river would have been seen by day to be of that deep smooth sort which races middle and sides with the same gliding precision any irregularities of speed being immediately corrected by a small whirlpool",
+      "prediction": "the revival would have been seen by day to be of that deep smooth sort which races bitlum sizes with the same delighting precision and a regularity of speed they immediately corrected abashful welcome",
+      "substitutions": 9,
+      "deletions": 3,
+      "insertions": 1,
+      "reference_words": 36
+    },
+    {
+      "id": "1255-138279-0018",
+      "reference": "well i said that you might",
+      "prediction": "while i saw the choose might",
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 6
+    },
+    {
+      "id": "1255-138279-0023",
+      "reference": "the fact is i forgot to ask",
+      "prediction": "affects his eye fugat lasc",
+      "substitutions": 5,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "1255-74899-0011",
+      "reference": "at present i think that the sense of the country is in favor of an aristocracy of birth",
+      "prediction": "appeasant i think of the sense of the comes and fate of an hastil discovery of though",
+      "substitutions": 7,
+      "deletions": 2,
+      "insertions": 1,
+      "reference_words": 18
+    },
+    {
+      "id": "1255-74899-0016",
+      "reference": "with her there was a real wish that the poles might be joined together by her future husband",
+      "prediction": "with a real wish of the pulls left preferred together by each a choosement",
+      "substitutions": 7,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "1255-74899-0022",
+      "reference": "and now i will sit down and write a letter to my lord",
+      "prediction": "now i will sit on a right leather mouse hold",
+      "substitutions": 5,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "1255-90407-0004",
+      "reference": "0 but you know me about me at least",
+      "prediction": "0 which you know me about neighbors",
+      "substitutions": 2,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "1255-90407-0012",
+      "reference": "my father she burst out suddenly is always scolding me for my extravagance",
+      "prediction": "my father she bust out something is always coting me for mysthomics",
+      "substitutions": 4,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "1255-90407-0015",
+      "reference": "jocelyn thought it strange that he should be thrown by fate into a position to play the son of the montagues to this daughter of the capulets",
+      "prediction": "joshua and felt his chance the cheese befrome by fate and obsession to play the summer old guess to this dolcher of the captives",
+      "substitutions": 15,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 27
+    },
+    {
+      "id": "1255-90407-0016",
+      "reference": "no i shall go on and get a lodging in budmouth town if ever i reach it",
+      "prediction": "now i shall give on an eloquent bubbant thought of a reachet",
+      "substitutions": 9,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 17
+    },
+    {
+      "id": "1255-90413-0011",
+      "reference": "she thawed a little and then they went on to talk about her house which had been newly painted and decorated with greenish blue satin up to the height of a person is head an arrangement that somewhat improved her slightly faded though still pretty face and was helped by the awnings over the windows",
+      "prediction": "she fold uttered another would not tell about his which to be neutralized had deterated the genese prospect in the height of the psunts and an array from the summer in proof as light failed as still pretty face i must have by the olings of the windows",
+      "substitutions": 34,
+      "deletions": 8,
+      "insertions": 1,
+      "reference_words": 55
+    },
+    {
+      "id": "1255-90413-0016",
+      "reference": "as a punishment she did not ring the bell but left him to find his way out as he could",
+      "prediction": "as a punishment she did not remember the threat of finess worth as he could",
+      "substitutions": 5,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 20
+    },
+    {
+      "id": "1255-90413-0022",
+      "reference": "lady iris had left the drawing room for a moment to see that all was right in the dining room and when he was shown in there stood alone in the lamplight nichola pine avon",
+      "prediction": "the air is of left the glimpse from me at to see that owls rite a ludicrous a one you see in last the lion in the lamb light nifl aponaven",
+      "substitutions": 22,
+      "deletions": 5,
+      "insertions": 1,
+      "reference_words": 35
+    },
+    {
+      "id": "1255-90413-0023",
+      "reference": "she had been the 1st arrival",
+      "prediction": "she had been the fust arover",
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 6
+    },
+    {
+      "id": "1585-131718-0003",
+      "reference": "when the result is achieved the invention makes its appeal on the score of economy of material or of effort and then labor often awaits with crushing and tyrannical spirit to smash the apparatus or forbid its very use",
+      "prediction": "when there was sound as a chief the emancipation is appeal on the score of the canine a maturity of a father and then lame rough and wade is with crushing and rankless viewt the smashed the appouages of forbes is arms",
+      "substitutions": 25,
+      "deletions": 1,
+      "insertions": 4,
+      "reference_words": 39
+    },
+    {
+      "id": "1585-131718-0007",
+      "reference": "yet the very vogue of the electric arc light made harder the arrival of the incandescent",
+      "prediction": "yet a very bow go of the luther archlight made hurry the rival of the inconsistent",
+      "substitutions": 7,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 16
+    },
+    {
+      "id": "1585-131718-0014",
+      "reference": "there also the most bitter feeling was shown",
+      "prediction": "there also the most beautiful was shown",
+      "substitutions": 1,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "1585-131718-0027",
+      "reference": "i then made another machine which did the work nicely",
+      "prediction": "of them made another mishange which knew the world nicely",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "1585-131718-0028",
+      "reference": "incidentally it may be noted as illustrative of the problems brought to edison that while he had the factory at harrison an importer in the chinese trade went to him and wanted a dynamo to be run by hand power",
+      "prediction": "essentially in anybody know it asked miss trade of the crown brought a little miss that ah he had the fact reit at hardshon and empearing the chises reader went so hangment one it i dine would be on my hind part",
+      "substitutions": 30,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 40
+    },
+    {
+      "id": "1585-131718-0030",
+      "reference": "to sigmund bergmann who had worked previously with edison on telephone apparatus and phonographs and was already making edison specialties in a small way in a loft on wooster street new york was assigned the task of constructing sockets fixtures meters safety fuses and numerous other details",
+      "prediction": "to see monk bird man who had wore privilege with absence and tell them a pavage and fone at night asked of phoenoments says she of us nowwards our theaters",
+      "substitutions": 21,
+      "deletions": 19,
+      "insertions": 2,
+      "reference_words": 47
+    },
+    {
+      "id": "1585-131718-0044",
+      "reference": "he would talk with me but i never asked him to bring his violin",
+      "prediction": "who had hoped meet it i never asked him a wine is own lean",
+      "substitutions": 9,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 14
+    },
+    {
+      "id": "1585-157660-0003",
+      "reference": "glorious london",
+      "prediction": "glorious land",
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 2
+    },
+    {
+      "id": "1585-157660-0005",
+      "reference": "the devil is tavern was a resort for actors authors bohemians lords and ladies who did not retire early to their downy couches",
+      "prediction": "the devil is heaven was the result of actors achors achors of heaven is thoughts and laidges who did no retire or leave the downing countess",
+      "substitutions": 14,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 23
+    },
+    {
+      "id": "1585-157660-0006",
+      "reference": "william and myself soon found rest in deep slumber and wafted away into a dreamless realm our tired bodies lay in the enfolding arms of morpheus until the porter knocked at our door the next morning as the clock of the tower struck the hour of 9",
+      "prediction": "william and my son so fun rassed in deep slumbered a wathed awayed woodrame is wrim our tide bodies lay in the flowing arms a morphus into the pot and knocked at our door next morning as the clock of the tower stroked the hour of night",
+      "substitutions": 19,
+      "deletions": 2,
+      "insertions": 2,
+      "reference_words": 47
+    },
+    {
+      "id": "1585-157660-0007",
+      "reference": "our 1st sight of sunrise in london gave us great expectations of fame and fortune for surely all we had was glowing expectations",
+      "prediction": "a ferce sun of southwissen and a gift is green accipitations a fame of vortion a surely all we hands glowing exclamations",
+      "substitutions": 16,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 23
+    },
+    {
+      "id": "1585-157660-0010",
+      "reference": "william to the great amazement of the dealer flung a guinea in the center pot which was immediately tapped by jack while the others looked on in silent expectation",
+      "prediction": "william to the great amazement of the door flong a genuine that sensitive which swears neatly half a jacket wildly uttered luck on in solemn acceptation",
+      "substitutions": 15,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 29
+    },
+    {
+      "id": "1585-157660-0012",
+      "reference": "i have set my life upon a cast and will stand the hazard of the die",
+      "prediction": "i have since my life upon the cast how standing the hazard of the die",
+      "substitutions": 4,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 16
+    },
+    {
+      "id": "1585-157660-0013",
+      "reference": "i immediately followed in his footsteps and found him joking with the landlady about a couple of infant bull pups she was fondling in her capacious lap",
+      "prediction": "i need you a fellow in your house apes and fanned children with a lance lady of a couple infinite bow appewed she was fanning her capacious lap",
+      "substitutions": 15,
+      "deletions": 2,
+      "insertions": 3,
+      "reference_words": 27
+    },
+    {
+      "id": "1585-157660-0016",
+      "reference": "james burbage gazed for a moment on the manly form of william and blurted out in his bluff manner what do you know",
+      "prediction": "james were bachelor is guests for months on the malefonnett and blerat a history blahen a deuton",
+      "substitutions": 12,
+      "deletions": 7,
+      "insertions": 1,
+      "reference_words": 23
+    },
+    {
+      "id": "1630-102884-0003",
+      "reference": "thus it has become more and more evident to me that the ideal of freedom has grown tenuous in the atmosphere of the west",
+      "prediction": "as it has become more and more abundant to me that i due a fredom of gratitude as grown tangers in that misfeel of the best",
+      "substitutions": 10,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 24
+    },
+    {
+      "id": "1630-102884-0006",
+      "reference": "have they acquired a true love of freedom",
+      "prediction": "and they quied a true laugh of fleeton",
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "1630-102884-0007",
+      "reference": "the great epic of the soul of our people the mahabharata gives us a wonderful vision of an overflowing life full of the freedom of inquiry and experiment",
+      "prediction": "the great epiketic of the sound of peep to the my humphid though giffs is abrind thinnation of an eaven with leaning life for an effection of inquiety and exagomine",
+      "substitutions": 18,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 28
+    },
+    {
+      "id": "1630-102884-0008",
+      "reference": "when the age of the buddha came humanity was stirred in our country to its uttermost depth",
+      "prediction": "in the age of the boudoir came the monkey was told in out clemente i am a monkey stap",
+      "substitutions": 10,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 17
+    },
+    {
+      "id": "1630-141772-0008",
+      "reference": "i commanded a squadron replied repnin",
+      "prediction": "i come on it is cold in it lie darken",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 4,
+      "reference_words": 6
+    },
+    {
+      "id": "1630-141772-0009",
+      "reference": "prince repnin named lieutenant sukhtelen",
+      "prediction": "gentherapnean named l anthem often",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 5
+    },
+    {
+      "id": "1630-141772-0014",
+      "reference": "his face shone with self satisfaction and pleasure",
+      "prediction": "he faved shown with fenfatation and nagy",
+      "substitutions": 5,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "1630-73710-0010",
+      "reference": "write only one word to your own henrietta",
+      "prediction": "right i will keep one wot 2 year n and rejit",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 8
+    },
+    {
+      "id": "1630-73710-0015",
+      "reference": "and yet i ought to be grateful that he was uninjured last night",
+      "prediction": "and yet i am deeateful that he was uning judged light",
+      "substitutions": 5,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "1630-73710-0016",
+      "reference": "i dare not now own how foolish i was",
+      "prediction": "i did not know and how foolish i was",
+      "substitutions": 3,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "1630-73710-0019",
+      "reference": "but come back my own as soon as you can and write to me at the post office as you settled",
+      "prediction": "it come at my own a thought as he gan and right to me at the those shaves as his fellow",
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 21
+    },
+    {
+      "id": "1630-96099-0000",
+      "reference": "that too sir you will of course undertake",
+      "prediction": "that 2 though you were of good end to take",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 8
+    },
+    {
+      "id": "1630-96099-0008",
+      "reference": "well at any rate for my sins i accepted",
+      "prediction": "but at any rate from my sense sected",
+      "substitutions": 4,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "1630-96099-0010",
+      "reference": "i had no fear of him not till the very last when he played me this evil turn",
+      "prediction": "i had no feed of him not in the vaguet knows when he gave me the evening tone",
+      "substitutions": 8,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "1630-96099-0012",
+      "reference": "excuse me one moment pray",
+      "prediction": "excites be one movement drake",
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 5
+    },
+    {
+      "id": "1650-157641-0004",
+      "reference": "but quilp and brass were not in society",
+      "prediction": "of queen blasphemous livid",
+      "substitutions": 4,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "1650-157641-0005",
+      "reference": "there were still plenty of active opponents and denouncers of tobacco",
+      "prediction": "you was stewed winey old baked a bone asked a nose of a baked",
+      "substitutions": 10,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 11
+    },
+    {
+      "id": "1650-157641-0007",
+      "reference": "the ladies had a keen scent for the abominable odor of tobacco and distrusted the men who smoked",
+      "prediction": "the ladies hatter kneesing were about alone the walls were of black honeel and these chast of the man was mock",
+      "substitutions": 12,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 18
+    },
+    {
+      "id": "1650-157641-0009",
+      "reference": "i believe in my heart that women are jealous of it as of a rival",
+      "prediction": "i believe in my heart the woman a gallust of it alof a whimb",
+      "substitutions": 6,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "1650-167613-0013",
+      "reference": "so it has been with barclay",
+      "prediction": "solinaskin with march",
+      "substitutions": 2,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 6
+    },
+    {
+      "id": "1650-167613-0036",
+      "reference": "since they are my foes they cannot be my friends whatever may have been said at tilsit",
+      "prediction": "sussed the army fols they cannot know being my friends why arrogance have these sad at a cuesses",
+      "substitutions": 10,
+      "deletions": 1,
+      "insertions": 2,
+      "reference_words": 17
+    },
+    {
+      "id": "1650-167613-0051",
+      "reference": "go go before a battle one must have one is sleep out repeated prince andrew",
+      "prediction": "god before that one must have a wisely count which can brisage you",
+      "substitutions": 9,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "1650-167613-0053",
+      "reference": "and i know that this is our last meeting",
+      "prediction": "and i know of a vision our last meeting",
+      "substitutions": 3,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "1650-173551-0002",
+      "reference": "the hall porter was standing at the front door",
+      "prediction": "the hull quater was 9 at the frambourg",
+      "substitutions": 4,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "1650-173551-0003",
+      "reference": "from the landing where pierre stood there was a 2nd staircase leading to the back entrance",
+      "prediction": "from the landy were hearts too bear was a sicken the sire is cast little of the dark chains",
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 16
+    },
+    {
+      "id": "1650-173551-0007",
+      "reference": "this was the authentic scotch acts with bazdeev is notes and explanations",
+      "prediction": "biswas the opaque snow skate with bavard is nose and sneeks",
+      "substitutions": 7,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 12
+    },
+    {
+      "id": "1650-173552-0000",
+      "reference": "at that very time at 10 in the morning of the 2nd of september napoleon was standing among his troops on the poklonny hill looking at the panorama spread out before him",
+      "prediction": "of thou berytide tend the moon up the sight enough of temper the polyte was nanning a moan his chose of a punctilious looking of the penner romance read out before him",
+      "substitutions": 24,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 32
+    },
+    {
+      "id": "1650-173552-0002",
+      "reference": "but my clemency is always ready to descend upon the vanquished",
+      "prediction": "for the my clanseys always read in to use an apology",
+      "substitutions": 10,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "1650-173552-0003",
+      "reference": "yet here she is lying at my feet with her golden domes and crosses scintillating and twinkling in the sunshine",
+      "prediction": "yet hear shews lyre of my feet with a rosen gnome is anarchous slaughting and 20 gallan of the silence",
+      "substitutions": 13,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 20
+    },
+    {
+      "id": "1650-173552-0007",
+      "reference": "i do not wish to utilize the fortunes of war to humiliate an honored monarch",
+      "prediction": "at now reached a newer lire the fortune is offer to habitate in an unanimac",
+      "substitutions": 13,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "1651-136854-0000",
+      "reference": "in 1750 he came forth in the character for which he was eminently qualified a majestick teacher of moral and religious wisdom",
+      "prediction": "in 1750 he came forward in the carriage for which he was 10 in a loft a legisted chair of war and religious wisdom",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 22
+    },
+    {
+      "id": "1651-136854-0001",
+      "reference": "the vehicle which he chose was that of a periodical paper which he knew had been upon former occasions employed with great success",
+      "prediction": "the vital which he chose was that of a carriageable paper which she knew had been upon farmer is cations intouch with grincess",
+      "substitutions": 9,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 23
+    },
+    {
+      "id": "1651-136854-0005",
+      "reference": "whereas johnson is abbreviations are all distinct and applicable to each subject of which the head is mentioned",
+      "prediction": "with gals and the reveaisoner of all this thing and a plenty of these subjects of which the hetza is mention",
+      "substitutions": 12,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 18
+    },
+    {
+      "id": "1651-136854-0006",
+      "reference": "for instance there is the following specimen",
+      "prediction": "poincesses there is the fallen is ghost",
+      "substitutions": 3,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 7
+    },
+    {
+      "id": "1651-136854-0007",
+      "reference": "publick calamities no sense of the prevalence of bad habits negligent of time ready to undertake careless to pursue all changed by time",
+      "prediction": "a mock animaties no sent of a provenance of that habits indulge into time ready ontoak a callous to pursue all gained by my time",
+      "substitutions": 12,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 23
+    },
+    {
+      "id": "1651-136854-0013",
+      "reference": "scholar is friendship like ladies",
+      "prediction": "salutary friendship like nature",
+      "substitutions": 2,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 5
+    },
+    {
+      "id": "1651-136854-0014",
+      "reference": "drawn to man by words repelled by passions",
+      "prediction": "grown man by woods removed my pattent",
+      "substitutions": 5,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "1651-136854-0016",
+      "reference": "equality hinders compliance",
+      "prediction": "gallantity induces conscience",
+      "substitutions": 3,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 3
+    },
+    {
+      "id": "1651-136854-0018",
+      "reference": "too much regard in each to private interest too little",
+      "prediction": "2 lots of god in each to privilege interest to it",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 10
+    },
+    {
+      "id": "1651-136854-0020",
+      "reference": "with equals no authority every man his own opinion his own interest",
+      "prediction": "the emblis no thoughty ever man zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 niphon zhen 0 nip",
+      "substitutions": 10,
+      "deletions": 0,
+      "insertions": 72,
+      "reference_words": 12
+    },
+    {
+      "id": "1651-136854-0022",
+      "reference": "computation if 2 to one against 2 how many against 5",
+      "prediction": "computation you tell me against 2 how let you do that fight",
+      "substitutions": 6,
+      "deletions": 1,
+      "insertions": 2,
+      "reference_words": 11
+    },
+    {
+      "id": "1651-136854-0024",
+      "reference": "i hope we shall be some time nearer to each other and have a more ready way of pouring out our hearts",
+      "prediction": "i hope you shall be some time youth rejoined ah a more ready war poor unknocked heart",
+      "substitutions": 8,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "1651-136854-0025",
+      "reference": "the greatest benefit which one friend can confer upon another is to guard and excite and elevate his virtues",
+      "prediction": "wraith is benefit which one friend to cankin fare long enough each god a decide and evident his victims",
+      "substitutions": 13,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 19
+    },
+    {
+      "id": "1651-136854-0028",
+      "reference": "if you write down minutely what you remember of her from your earliest years you will read it with great pleasure and receive from it many hints of soothing recollection when time shall remove her yet farther from you and your grief shall be matured to veneration",
+      "prediction": "if you were down mindfuly what were your nourishments your arities you were ready with great dutch and received from it matience of soothing bachelor went time shall remove her and father from you your weasel shall be received to the nurture",
+      "substitutions": 18,
+      "deletions": 6,
+      "insertions": 1,
+      "reference_words": 47
+    },
+    {
+      "id": "1651-136854-0030",
+      "reference": "it must indeed be allowed that the structure of his sentences is expanded and often has somewhat of the inversion of latin and that he delighted to express familiar thoughts in philosophical language being in this the reverse of socrates who it was said reduced philosophy to the simplicity of common life",
+      "prediction": "he must need be allowed that the starch of his senses is extracted and often has some one of the inversion of land and that he delighted to express the mutilated and if a sufferer of aliment being in this the remarks of sowerteach who it was said were used for the suffering of the sensitivity of common life",
+      "substitutions": 18,
+      "deletions": 0,
+      "insertions": 7,
+      "reference_words": 52
+    },
+    {
+      "id": "1686-142278-0003",
+      "reference": "here was she disturbed and unhappy because her instinct had made anything but a refusal impossible while he not many minutes after he had met with a rejection of what ought to have been the deepest holiest proposal of his life could speak as if briefs success and all its superficial consequences of a good house clever and agreeable society were the sole avowed objects of his desires 0 dear",
+      "prediction": "hard wishing to stupor in an happy you know as a resulting of his life his feet as if its fleet succeeds and on his separate consequences of a good husband having in great liberty with a sought about object of uses seins no dear",
+      "substitutions": 31,
+      "deletions": 26,
+      "insertions": 1,
+      "reference_words": 70
+    },
+    {
+      "id": "1686-142278-0010",
+      "reference": "very serious to us all",
+      "prediction": "harry searles soul",
+      "substitutions": 3,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 5
+    },
+    {
+      "id": "1686-142278-0019",
+      "reference": "why can you no longer be a clergyman",
+      "prediction": "what can you know long of the exagomine",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "1686-142278-0028",
+      "reference": "margaret could not tell what to say it seemed to her as terribly mysterious as if her father were about to turn mahometan",
+      "prediction": "mother can not tell what to say asseemed her as tare beautistic as if a fal the world about him and a dean",
+      "substitutions": 11,
+      "deletions": 2,
+      "insertions": 2,
+      "reference_words": 23
+    },
+    {
+      "id": "1686-142278-0029",
+      "reference": "the one staid foundation of her home of her idea of her beloved father seemed reeling and rocking",
+      "prediction": "the one state analysis of her own a phi dieath of the levitate thought in reason of looking",
+      "substitutions": 13,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "1686-142278-0041",
+      "reference": "yes",
+      "prediction": "yes",
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 1
+    },
+    {
+      "id": "1686-142278-0043",
+      "reference": "they are but what i have tried upon myself without avail",
+      "prediction": "gallout but one i have cried upon myself the bond wane",
+      "substitutions": 5,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 11
+    },
+    {
+      "id": "1686-142278-0051",
+      "reference": "she will she must be shocked as the force of the blow returned upon herself in trying to realize how another would take it",
+      "prediction": "she well she must be shoulds as a force of the grow retentive upon us and kinder a life how now that would take us",
+      "substitutions": 12,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 24
+    },
+    {
+      "id": "1686-142278-0060",
+      "reference": "margaret did dislike it did shrink from it more than from anything she had ever had to do in her life before",
+      "prediction": "morpho dictates life and jicting from it nobody is anne eighteenage or hattough is dinner night puffle",
+      "substitutions": 15,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "1686-142278-0066",
+      "reference": "he must have some pay for serving with the spanish army",
+      "prediction": "most have some painful soavings with a sashaling",
+      "substitutions": 5,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "1686-142278-0070",
+      "reference": "i can always decide better by myself and not influenced by those whom i love said he as a half apology for having arranged so much before he had told any one of his family of his intentions",
+      "prediction": "i can know that this light better upon myself and not embessed by those wine though my love said he as a half bloody for having reigned so light before yet till any one is floury of his encannings",
+      "substitutions": 14,
+      "deletions": 2,
+      "insertions": 3,
+      "reference_words": 38
+    },
+    {
+      "id": "1686-142278-0077",
+      "reference": "a private tutor",
+      "prediction": "a kind at 7",
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 3
+    },
+    {
+      "id": "1686-142278-0078",
+      "reference": "said margaret looking scornful what in the world do manufacturers want with the classics or literature or the accomplishments of a gentleman",
+      "prediction": "said mabel looking is cold one in the while in an annufaces one with a casts a merchant a little anxious of against him",
+      "substitutions": 16,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 22
+    },
+    {
+      "id": "1686-142278-0081",
+      "reference": "and in milton margaret i shall find a busy life if not a happy one and people and scenes so different that i shall never be reminded of helstone",
+      "prediction": "and in milton marrows i shall find the busy life no a happy one and deep and saved so diffant that i shall never be in mind of held out",
+      "substitutions": 8,
+      "deletions": 1,
+      "insertions": 2,
+      "reference_words": 29
+    },
+    {
+      "id": "1686-142278-0082",
+      "reference": "discordant as it was with almost a detestation for all she had ever heard of the north of england the manufacturers the people the wild and bleak country there was this one recommendation it would be different from helstone and could never remind them of that beloved place",
+      "prediction": "the scottish as it was the almost a deceitish fervorship of the noble rengland and manufactures the keepalv the wild and licketing there was this were the recommendation have we been different from husband and can never mind the malt that belongs to the keepalv",
+      "substitutions": 21,
+      "deletions": 7,
+      "insertions": 4,
+      "reference_words": 48
+    },
+    {
+      "id": "1686-142278-0098",
+      "reference": "they were startled by hearing missus hale inquiring for her daughter",
+      "prediction": "they was stolen by hanging with his hand in quarreled for hadodah",
+      "substitutions": 9,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 11
+    },
+    {
+      "id": "1701-141759-0005",
+      "reference": "no on my true word of honor said natasha crossing herself i will not tell anyone",
+      "prediction": "no on my true word of honor said the tacit crossed herself i would tell any one",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 16
+    },
+    {
+      "id": "1701-141759-0008",
+      "reference": "it is true that all you women are crybabies remarked petya pacing the room with large resolute strides",
+      "prediction": "as though all you were in a cry beauty among patchea pasting the room with lash rizzel is stides",
+      "substitutions": 15,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 18
+    },
+    {
+      "id": "1701-141759-0022",
+      "reference": "it is because she was in love with that fat one in spectacles that was how petya described his namesake the new count bezukhov and now she is in love with that singer he meant natasha is italian singing master that is why she is ashamed",
+      "prediction": "as to conscience of love without fat one is not spectacles that was a patient disguied his name sick in new taboo cult of niches and lofts without a sage he met notations of thyosine mast of that worth she is a sheed",
+      "substitutions": 30,
+      "deletions": 5,
+      "insertions": 2,
+      "reference_words": 46
+    },
+    {
+      "id": "1701-141759-0027",
+      "reference": "at 1st he heard the sound of indifferent voices then anna mikhaylovna is voice alone in a long speech then a cry then silence then both voices together with glad intonations and then footsteps",
+      "prediction": "at 1st he had decided of a different voices then anne recognized his voice a long speech then a cry then silence then both voices together with gloud insanations and then footsteps",
+      "substitutions": 10,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 34
+    },
+    {
+      "id": "1701-141759-0028",
+      "reference": "anna mikhaylovna opened the door",
+      "prediction": "i never allowed an open door",
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 5
+    },
+    {
+      "id": "1701-141759-0029",
+      "reference": "when she heard this sonya blushed so that tears came into her eyes and unable to bear the looks turned upon her ran away into the dancing hall whirled round it at full speed with her dress puffed out like a balloon and flushed and smiling plumped down on the floor",
+      "prediction": "while she heard us so new blushed so its hears kills of her eyes and unable to beavilized tongued upon her ran away into the dancing hull were our dragons at full speed with our dress puffed out a cobold and flushed and smile pumped dive on the floor",
+      "substitutions": 18,
+      "deletions": 3,
+      "insertions": 1,
+      "reference_words": 51
+    },
+    {
+      "id": "1701-141759-0032",
+      "reference": "how charmingly he describes said she reading the descriptive part of the letter and what a soul",
+      "prediction": "hit charmyly he descried said she leading the sketch of pot of the lesser and what a soul",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 17
+    },
+    {
+      "id": "1701-141760-0001",
+      "reference": "the guards had made their whole march as if on a pleasure trip parading their cleanliness and discipline",
+      "prediction": "the ghost made their whole march is if one of plague tooth harriet is mightiliness and disappointment",
+      "substitutions": 10,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "1701-141760-0003",
+      "reference": "boris had been quartered and had marched all the way with berg who was already in command of a company",
+      "prediction": "boser sebendicence had march ulwy with barth was already the ink of a compaty",
+      "substitutions": 8,
+      "deletions": 6,
+      "insertions": 0,
+      "reference_words": 20
+    },
+    {
+      "id": "1701-141760-0008",
+      "reference": "dear me how you have changed",
+      "prediction": "dear me i have changed",
+      "substitutions": 1,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 6
+    },
+    {
+      "id": "1701-141760-0028",
+      "reference": "he looked intently and inquiringly into his friend is eyes evidently trying in vain to find the answer to some question",
+      "prediction": "he looked intently and quirely at his friend is eyes evinutely fine the unsatisfactory",
+      "substitutions": 5,
+      "deletions": 7,
+      "insertions": 0,
+      "reference_words": 21
+    },
+    {
+      "id": "1701-141760-0037",
+      "reference": "yes that was fine said rostov smiling",
+      "prediction": "yas suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh suh",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 89,
+      "reference_words": 7
+    },
+    {
+      "id": "1701-141760-0038",
+      "reference": "rostov was a truthful young man and would on no account have told a deliberate lie",
+      "prediction": "glutton with a cheeseful young man and would have no account of told of the libertine life",
+      "substitutions": 8,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 16
+    },
+    {
+      "id": "1701-141760-0049",
+      "reference": "however he added rising you know my name and where to find me but do not forget that i do not regard either myself or you as having been at all insulted and as a man older than you my advice is to let the matter drop",
+      "prediction": "however he added glissy you know my name and witch of fire me the doctor fighted i do not want god i then myself or you a favorite soul and self is a man old and you my ideas of a matter dropped",
+      "substitutions": 21,
+      "deletions": 6,
+      "insertions": 2,
+      "reference_words": 47
+    },
+    {
+      "id": "1701-141760-0050",
+      "reference": "exclaimed prince andrew and with a bow to them both he went out",
+      "prediction": "exclaimed pintan is agree and was a bit sick of them both he went sight",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 13
+    },
+    {
+      "id": "2506-11267-0002",
+      "reference": "i went to day to see our excellent friend snooks on board the queen of the french many scores of snobs were there on the deck of that fine ship marching forth in their pride and bravery",
+      "prediction": "i went to day to see eric is little snocks a boat a clean as a friend a mince coats a smock was a a a clean southwinter a marching foothold in that pride and rather",
+      "substitutions": 26,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 37
+    },
+    {
+      "id": "2506-11267-0014",
+      "reference": "yonder comes captain bull spick and span tight and trim who travels for 4 or 6 months every year of his life who does not commit himself by luxury of raiment or insolence of demeanor but i think is as great a snob as any man on board",
+      "prediction": "young then comes kept a boughs sicken span tightened them but grabbles a fool sicken span severe of the sight which is not committence by luthery of ramean dogs and senses of demean a design as says quaitess obesannah mamma god",
+      "substitutions": 33,
+      "deletions": 8,
+      "insertions": 1,
+      "reference_words": 48
+    },
+    {
+      "id": "2506-11267-0015",
+      "reference": "bull passes the season in london sponging for dinners and sleeping in a garret near his club",
+      "prediction": "both powers of season and mutton stomaching for thine is and seeing in a gouty neighhood is cow",
+      "substitutions": 12,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 17
+    },
+    {
+      "id": "2506-11267-0018",
+      "reference": "the next person is but hark",
+      "prediction": "the next asking is you were talked",
+      "substitutions": 3,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 6
+    },
+    {
+      "id": "2506-11278-0000",
+      "reference": "when a gross instance of snobbishness happens why should not the indignant journalist call the public attention to that delinquency too",
+      "prediction": "one of grace instances of smoothness happens i should not the indian janess call the copietention deaths of deling was seated",
+      "substitutions": 14,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 21
+    },
+    {
+      "id": "2506-11278-0017",
+      "reference": "we are 3 sisters from 17 to 22",
+      "prediction": "we afre sustens were 17 to trend it",
+      "substitutions": 4,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 8
+    },
+    {
+      "id": "2506-11278-0020",
+      "reference": "excuse this scrawl but i always write headlong",
+      "prediction": "exceeds his growl that alise were to hand",
+      "substitutions": 8,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "2506-11278-0027",
+      "reference": "no no and that pretty roguish demure middle one",
+      "prediction": "nani that fricer rogier is mean meditament",
+      "substitutions": 6,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "2506-13150-0002",
+      "reference": "sick sick",
+      "prediction": "since since",
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 2
+    },
+    {
+      "id": "2506-13150-0005",
+      "reference": "the wind chopp would about",
+      "prediction": "the wind chopped about",
+      "substitutions": 1,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 5
+    },
+    {
+      "id": "2506-13150-0007",
+      "reference": "captain quoth she for heaven is sake let us get ashore",
+      "prediction": "captain kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti kosti",
+      "substitutions": 10,
+      "deletions": 0,
+      "insertions": 53,
+      "reference_words": 11
+    },
+    {
+      "id": "2506-13150-0009",
+      "reference": "nay if you do not believe me you may read the chapter for your pains",
+      "prediction": "nay if you do not believe me you may read the chapter of old man is",
+      "substitutions": 3,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 15
+    },
+    {
+      "id": "2506-169427-0001",
+      "reference": "as the reader for i hate your ifs has a thorough knowledge of human nature i need not say more to satisfy him that my hero could not go on at this rate without some slight experience of these incidental mementos",
+      "prediction": "as a redoubt for i hated you rives has a sorrence of human nature i need nothing more to sustain for him since my hearer a cudgelittle gown at this rate as out some flight experience of season to mentache",
+      "substitutions": 18,
+      "deletions": 3,
+      "insertions": 2,
+      "reference_words": 41
+    },
+    {
+      "id": "2506-169427-0003",
+      "reference": "eugenius would never admit this and would often tell him that one day or other he would certainly be reckoned with and he would often add in an accent of sorrowful apprehension to the uttermost mite",
+      "prediction": "187 effort lift this i would doubtless have done off tell him to do one day or else he would sat the bearke of those i will do though of an aid in acts of serious apprehension does an ethemized light",
+      "substitutions": 23,
+      "deletions": 1,
+      "insertions": 6,
+      "reference_words": 36
+    },
+    {
+      "id": "2506-169427-0004",
+      "reference": "what inclined eugenius to the same opinion was as follows",
+      "prediction": "within kind usage his assassinion was as fullenish",
+      "substitutions": 6,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "2506-169427-0006",
+      "reference": "alas poor yorick",
+      "prediction": "alas poor earth",
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 3
+    },
+    {
+      "id": "3660-172182-0002",
+      "reference": "then they sounded the death horn for slaying and they all gathered round",
+      "prediction": "then they sound of the depth of the sleep and they all gathered out",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 13
+    },
+    {
+      "id": "3660-172182-0004",
+      "reference": "and after midday they beheld an unshapely little man upon a horse and after him a dame or a damsel also on horseback and after her a knight of large stature bowed down and hanging his head low and sorrowfully and clad in broken and worthless armor",
+      "prediction": "and after midnight they held an uncheap little man upon his husband and after him a day more damsells almost back and after her a night of ludicrous bowed down an hangyard said low a sorrowful and glad and broken and worthless amer",
+      "substitutions": 20,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 47
+    },
+    {
+      "id": "3660-172182-0009",
+      "reference": "then she replied i know him not",
+      "prediction": "then she replied i know in thought",
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "3660-172182-0031",
+      "reference": "what discourse said guenever do i hear between you",
+      "prediction": "what disgust said one of her why have you",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "3660-172182-0039",
+      "reference": "so he received the homage of such as were there",
+      "prediction": "so he received the omague of such as weather",
+      "substitutions": 2,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "3660-172183-0000",
+      "reference": "geraint as he had been used to do when he was at arthur is court frequented tournaments",
+      "prediction": "draint as he been used to when you was a child is coat for good durnament",
+      "substitutions": 7,
+      "deletions": 2,
+      "insertions": 1,
+      "reference_words": 17
+    },
+    {
+      "id": "3660-172183-0002",
+      "reference": "these tidings came to erbin",
+      "prediction": "these tired is came dearborn",
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 5
+    },
+    {
+      "id": "3660-172183-0007",
+      "reference": "sir said he i am going upon a quest and i am not certain when i may come back",
+      "prediction": "sir said he and going upon a quest in i am not sure when i make a mack",
+      "substitutions": 6,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 19
+    },
+    {
+      "id": "3660-172183-0018",
+      "reference": "and when she saw the dawn of day appear she looked around her to see if he were waking and thereupon he woke",
+      "prediction": "which asked all the daughter pierre she looked round her as if he were waking and near on you walk",
+      "substitutions": 10,
+      "deletions": 4,
+      "insertions": 1,
+      "reference_words": 23
+    },
+    {
+      "id": "3660-172183-0025",
+      "reference": "i will do lord said she as thou sayest",
+      "prediction": "i will do lord said she as now says",
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "3660-6517-0008",
+      "reference": "immediately behind the forecastle bulkhead is the small booby hatch the only entrance to the men is mess deck in bad weather",
+      "prediction": "neatly behind the 4 castle bowelcasts a small beach the only anchorst of the men is mestake and that weather",
+      "substitutions": 11,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "3660-6517-0011",
+      "reference": "the sacks containing this last added to the goods already mentioned make a really heavy deck cargo and one is naturally anxious concerning it but everything that can be done by lashing and securing has been done",
+      "prediction": "the sacks contenting this last at this the good is ardent mentioning naked rival heavy dark crow and one has nathgal ages concerning but erathe lucky be done by lashings carrying has been done",
+      "substitutions": 18,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 37
+    },
+    {
+      "id": "3660-6517-0016",
+      "reference": "telegram to say terra nova had arrived sunday night",
+      "prediction": "told rimbed say there nobody had arise some night",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "3660-6517-0018",
+      "reference": "the quantity is 2.5 tons and the space occupied considerable",
+      "prediction": "the quarlesies to an hour is time in the space of an hour is situation",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 5,
+      "reference_words": 10
+    },
+    {
+      "id": "3660-6517-0027",
+      "reference": "from this moment about 4 a m the engine room became the center of interest",
+      "prediction": "from this moment about 40 clock the engineer became the centrevist",
+      "substitutions": 4,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "3663-172005-0000",
+      "reference": "the fawn had taken his morning meal and now lay curled up on a bed of moss",
+      "prediction": "the fond hate of these morning near and now may crowd at on a bad old morse",
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 17
+    },
+    {
+      "id": "3663-172005-0001",
+      "reference": "whenever the fawn caught up he was quite content to frisk about",
+      "prediction": "then none of the fond companion was quite inch a few sweet about",
+      "substitutions": 9,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 12
+    },
+    {
+      "id": "3663-172005-0002",
+      "reference": "the danger was certain now it was near",
+      "prediction": "the page is certain now it was near",
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "3663-172005-0003",
+      "reference": "the hounds had struck her trail where she turned and the fawn was safe",
+      "prediction": "a how has drunk a tree which she tied and the fallen tree",
+      "substitutions": 10,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 14
+    },
+    {
+      "id": "3663-172005-0004",
+      "reference": "one was rowing the other had a gun in his hand what should she do",
+      "prediction": "willow is morality he had that of gun anything what should she do",
+      "substitutions": 8,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "3663-172005-0005",
+      "reference": "her tired legs could not propel the tired body rapidly",
+      "prediction": "a tired lace could not come out the chiavetta rapptime",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "3663-172005-0006",
+      "reference": "the doe saw the boat nearing her",
+      "prediction": "the gill is song of blood narring her",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 7
+    },
+    {
+      "id": "3663-172005-0007",
+      "reference": "in a moment more the boat was on her and the man at the oars had leaned over and caught her",
+      "prediction": "in a moment more a bottle was on her and the man at the ears had a knel over and catherine",
+      "substitutions": 5,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 21
+    },
+    {
+      "id": "3663-172528-0013",
+      "reference": "afterwards he turned to me and asked if i could have drunk more water",
+      "prediction": "afterwards he told to me and as he bicredited dronto is mullutough",
+      "substitutions": 7,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 14
+    },
+    {
+      "id": "3663-172528-0031",
+      "reference": "as fiercely as i could not being able to leave my seat i asked giorgio if it was true that he had accused me",
+      "prediction": "as he is ye will see i will see it let me feed my feed i will jordan i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me feed i will let me fe",
+      "substitutions": 19,
+      "deletions": 0,
+      "insertions": 114,
+      "reference_words": 24
+    },
+    {
+      "id": "3663-172528-0036",
+      "reference": "then after a short while the duke came by whereupon i had myself raised up before his excellency and he halted",
+      "prediction": "then after thy short wine the duek came thy lord born i hath myself raised thou awful as thine soothing soothing and he although it",
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 4,
+      "reference_words": 21
+    },
+    {
+      "id": "3663-172528-0039",
+      "reference": "i answered that i had done nothing to displease him but that he had injured me and told him all the affair about the mint",
+      "prediction": "i answered that i had done nothing to displease but that he had engot me and told me all the offer of the minks",
+      "substitutions": 5,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 25
+    },
+    {
+      "id": "3663-172528-0041",
+      "reference": "i the best attention to my health gave pietro pagolo advice about stamping the coins and then went off upon my way to rome without saying a word to the duke or anybody else",
+      "prediction": "i the bastification to my heaven is give pierreter a battle at bish auban bending the knees and they went off upon my wage dullm we thou saint award to the dutch a battle by eels",
+      "substitutions": 20,
+      "deletions": 2,
+      "insertions": 4,
+      "reference_words": 34
+    },
+    {
+      "id": "3663-172528-0043",
+      "reference": "you have never made anything so exquisite which proves you our inveterate foe and their devoted friend and yet the pope and he have had it twice in mind to hang you without any fault of yours",
+      "prediction": "you had never made anything silk is leaves leaves come silk is you will be vaster at flood and baggage fold it frag and yet a pulp and a hat had had it quite eminent to hang you without any foul of eels",
+      "substitutions": 21,
+      "deletions": 0,
+      "insertions": 6,
+      "reference_words": 37
+    },
+    {
+      "id": "3663-172528-0045",
+      "reference": "messer francesco used also to say and swear by all his saints that if he could he would have robbed me of the dies for that medal",
+      "prediction": "master frank chasegall used ocelot is say and swell by all he think that if he could he will him robbed me of the dies for that mattel",
+      "substitutions": 10,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 27
+    },
+    {
+      "id": "3663-172528-0051",
+      "reference": "this being so as he was a fellow of much humor we used often to laugh together about the great credit he had gained",
+      "prediction": "those beams so if he was a fellow of much heaven we used oflied to last together about the great crawd at he had gone",
+      "substitutions": 8,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 24
+    },
+    {
+      "id": "3915-57461-0000",
+      "reference": "we have succeeded in amassing 200 ounces of silver enough i trust to erect a handsome bronze figure",
+      "prediction": "we have succeeded in a massing chew hunger ones of silver enough i trust to reckon handsome finger",
+      "substitutions": 5,
+      "deletions": 2,
+      "insertions": 2,
+      "reference_words": 18
+    },
+    {
+      "id": "3915-57461-0003",
+      "reference": "here there is an arm of the sea which is crossed in ferry boats that start as soon as some 20 or 30 passengers are gathered together and in one of these boats the 2 travelers embarked",
+      "prediction": "here there is an arm of the sea which has crossed in fairy baths that started a sun a sun a 30 patterns of gather and one of these bots the 2 trovers amart",
+      "substitutions": 15,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 37
+    },
+    {
+      "id": "3915-57461-0004",
+      "reference": "when the boatmen and passengers heard the splash and saw the priest struggling in the water they were afraid and made every effort to save him but the wind was fair and the boat running swiftly under the bellying sails so they were soon a few 100 yards off from the drowning man who sank before the boat could be turned to rescue him",
+      "prediction": "when the bottle man apassed her the slash saw the priest rustling the water they were free and made every effort to save him but the men was far in the bottle rings swiftly under the belling sails so they were sin of few 100 yards off in the drowning man who sank before the boat could be turned to rest you him",
+      "substitutions": 17,
+      "deletions": 2,
+      "insertions": 1,
+      "reference_words": 64
+    },
+    {
+      "id": "3915-57461-0006",
+      "reference": "now alas by this misfortune my cousin is dead and i am left alone",
+      "prediction": "now last by this miss fortune my cousin is dead and i am left alone",
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 14
+    },
+    {
+      "id": "3915-57461-0016",
+      "reference": "now it chanced that the story reached the ears of a certain wandering priest who lodged in the next street",
+      "prediction": "now at chance the story reached the years of a certain wandering creast 2 ladged in the next train",
+      "substitutions": 7,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 20
+    },
+    {
+      "id": "3915-57461-0021",
+      "reference": "thinking i could divine its cause i came to see you and am glad to find i was not mistaken",
+      "prediction": "thinking i could divine it calthough it came to see and in blood of fine i was not a schechin",
+      "substitutions": 8,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 20
+    },
+    {
+      "id": "3915-57461-0024",
+      "reference": "to see you do so i should esteem the height of happiness",
+      "prediction": "to see you do so i shall estimate the height of happiness",
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 12
+    },
+    {
+      "id": "3915-57461-0027",
+      "reference": "fortune befriended me ever after but the richer i grew the more keenly i felt how wicked i had been and the more i foresaw that my victim is vengeance would some day overtake me",
+      "prediction": "fortune befriended me ever after but the british recrue the more kemaly i felt how wicked i had been and the more i forsake that my victims fensions would some day retake me",
+      "substitutions": 7,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 35
+    },
+    {
+      "id": "3915-98647-0004",
+      "reference": "all these are put together by the careful mother and preserved as jealously as queen althea kept the charred stick that governed the destiny of her son",
+      "prediction": "all these are plant again by the careful mother is preserves cheeules laws queen alice kept a chart sticked covering the vest and nearer sunday",
+      "substitutions": 15,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 27
+    },
+    {
+      "id": "3915-98647-0008",
+      "reference": "no well managed family would think of building a new house without finding in what direction to face the front door",
+      "prediction": "no well manuscript family would thank your building new house without finding what direction to ask the grandborn",
+      "substitutions": 5,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 21
+    },
+    {
+      "id": "3915-98647-0011",
+      "reference": "the house owner then decides whether the day set by the builder is a lucky one for himself and his family",
+      "prediction": "a humaner than the sighed weathered baths sent by the builders a lacking one for himself in his family",
+      "substitutions": 11,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 21
+    },
+    {
+      "id": "3915-98647-0015",
+      "reference": "now among the wealthier classes the long coffin has superseded the small square or round one but the smaller expense connected with burial in the old way makes the survival of the old type a necessity for the majority of japanese",
+      "prediction": "now on the wealthier classes belong coffin his separated the swords were round one of the swords stents connected with the bare and the old wheat makes us revel of an old time and necessity of an age of champions",
+      "substitutions": 21,
+      "deletions": 2,
+      "insertions": 1,
+      "reference_words": 41
+    },
+    {
+      "id": "3915-98647-0016",
+      "reference": "at an appointed time all the relatives assemble in the death chamber and preparations are made for the bathing of the corpse",
+      "prediction": "and in a point of time all the world was the sumble in the death chamber and preparations were made for the bathing of the corpse",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 4,
+      "reference_words": 22
+    },
+    {
+      "id": "3915-98647-0018",
+      "reference": "upon the younger brothers and sisters falls the duty of attending to all the last sad ministrations",
+      "prediction": "upon the younger brothers is sister is falls the duty of it tending to all the last sad ministations",
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 17
+    },
+    {
+      "id": "3915-98647-0033",
+      "reference": "sometimes with the gift a man is sent to take part in the procession but if the giver feels too poor to hire a man this burden too falls upon the bereaved household for etiquette requires that all flowers sent be borne to the grave by uniformed coolies who march in the funeral train",
+      "prediction": "some kinds with a gift a man is sent to take part in the precision that if the upper feet too poor a man this birth too false upon the revealed household for catican requires that all flour is end be born to the grave by uniform acules a march in the fean all trim",
+      "substitutions": 18,
+      "deletions": 2,
+      "insertions": 3,
+      "reference_words": 54
+    },
+    {
+      "id": "3915-98647-0036",
+      "reference": "during this period the spirit of the deceased is supposed to be still inhabiting the house and a tablet or shrine is set up in the death chamber before which food and flowers are renewed daily",
+      "prediction": "during this carean the scared of the seas is supposed to be still in having a house and a cow letter shrine a set up in the dutch chamber before which food and flours are known daily",
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 36
+    },
+    {
+      "id": "4153-185072-0001",
+      "reference": "the enraged husband well knowing that he should feel a blow if he waited to hear the order repeated instantly retreated and went down the river to his cattle",
+      "prediction": "the enlaughed husband benevolence of feeling brow of he wated the hilarious abedded his sincere deathed and benevolence of utter his captain",
+      "substitutions": 17,
+      "deletions": 7,
+      "insertions": 0,
+      "reference_words": 29
+    },
+    {
+      "id": "4153-185072-0002",
+      "reference": "we protected the poor nanticoke woman and gave her victuals and allen sympathized with her in her misfortunes till spring when her husband came to her acknowledged his former errors and that he had abused her without a cause promised a reformation and she received him with every mark of a renewal of her affection",
+      "prediction": "repeated the poemanic gloom and gave huggichvoots an anne said the desire and huggichvoots dought him with evidently noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled noodled nood",
+      "substitutions": 48,
+      "deletions": 2,
+      "insertions": 15,
+      "reference_words": 55
+    },
+    {
+      "id": "4153-185072-0007",
+      "reference": "by running in the woods his clothing had become torn into rags so that he was in a suffering condition almost naked",
+      "prediction": "by lionine wood his childing had begun bone and drogs the little wooden school english or was naked",
+      "substitutions": 14,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "4153-185072-0009",
+      "reference": "there an indian gave him some refreshment and a good gun with which he hastened on to little beard is town where he found his squaw",
+      "prediction": "that in each new view of himself affection and a novel good with which he hasten on the little beasts down by he found his corpse",
+      "substitutions": 15,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 26
+    },
+    {
+      "id": "4153-186222-0005",
+      "reference": "surely 2 girls will have a better time in this lonely old place than one could have alone",
+      "prediction": "whily do you like one helplead at a time and this no neward baste and wink at habit",
+      "substitutions": 15,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 18
+    },
+    {
+      "id": "4153-186222-0007",
+      "reference": "you mean patricia doyle yes",
+      "prediction": "you lean that christianity yes",
+      "substitutions": 3,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 5
+    },
+    {
+      "id": "4153-186222-0027",
+      "reference": "they are very charming girls he answered although they are at an age when few girls show to good advantage",
+      "prediction": "the outbatty joming gods youngster the outbatty angel and young gods were the good of bondish",
+      "substitutions": 16,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 20
+    },
+    {
+      "id": "4153-186222-0028",
+      "reference": "why did you not invite kenneth to dinner jane the boy",
+      "prediction": "while he knocked in my knees to an hour the boy",
+      "substitutions": 8,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "4153-186223-0000",
+      "reference": "in one corner of the little room kenneth forbes squatted upon a bench with an empty pine box held carelessly in his lap",
+      "prediction": "in one cornered letter you can it folds left her one of bache with an empty bible had kathis the in his out",
+      "substitutions": 16,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 23
+    },
+    {
+      "id": "4153-186223-0004",
+      "reference": "where do you want to go asked the boy",
+      "prediction": "my unwanted one",
+      "substitutions": 3,
+      "deletions": 6,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "4153-186223-0008",
+      "reference": "echoed the man quickly what is your name lad",
+      "prediction": "at what a mindclewitch what are you named",
+      "substitutions": 7,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "4153-186223-0010",
+      "reference": "another long pause then the boy suddenly turned questioner",
+      "prediction": "an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an",
+      "substitutions": 9,
+      "deletions": 0,
+      "insertions": 183,
+      "reference_words": 9
+    },
+    {
+      "id": "4153-61735-0004",
+      "reference": "it is already known that this road passed the hacienda of casa del corvo at some distance from the house and on the opposite side of the river",
+      "prediction": "it is owned gaying known that this road bast the hospital and that gaying known and some distances from the house and on the opposite side of the room",
+      "substitutions": 10,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 28
+    },
+    {
+      "id": "4153-61735-0006",
+      "reference": "before forsaking the shadow of the copse he cast a glance towards the sky and at the moon sailing supremely over it",
+      "prediction": "the final seaking wished over the cops he cost the guns to a little sky amatem mune sainte maudite",
+      "substitutions": 16,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "4153-61735-0010",
+      "reference": "if he be abroad there is a good chance of his seeing me on the open ground not that i should care a straw if it were only myself to be compromised",
+      "prediction": "if he be arowned as a good child of his healing child gone not that i should gather a story if it were on the mice of each gamband",
+      "substitutions": 13,
+      "deletions": 4,
+      "insertions": 1,
+      "reference_words": 32
+    },
+    {
+      "id": "4323-13259-0005",
+      "reference": "president marsh sat there his usual erect handsome firm bright self confident bearing all gone his head bowed upon his breast the great tears rolling down his cheeks unmindful of the fact that never before had he shown outward emotion in a public service",
+      "prediction": "and then it murmsured that there is usual eric hanssen ran right self combined marrying all god his hand bowed upon his breast the great tears rolling down his cheeks a mindful of the fact that never before he was shown how worth a motion in a public service",
+      "substitutions": 17,
+      "deletions": 0,
+      "insertions": 5,
+      "reference_words": 44
+    },
+    {
+      "id": "4323-13259-0006",
+      "reference": "what if he had begun to do as jesus would have done long ago",
+      "prediction": "when if he had begun to see his jeasures what had done monument",
+      "substitutions": 7,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 14
+    },
+    {
+      "id": "4323-13259-0014",
+      "reference": "gray had gone up to virginia is and after talking it over with her and maxwell the arrangement had been made",
+      "prediction": "gray had gone up the gince and after thy kind nature with her naps aurage and had been made",
+      "substitutions": 8,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 21
+    },
+    {
+      "id": "4323-13259-0018",
+      "reference": "under the circumstances i have a great distaste for what seems like display at such times but this seems different",
+      "prediction": "on the 2nd sansons i have a greatest chaste for what is thing like display at such times the seems different",
+      "substitutions": 6,
+      "deletions": 1,
+      "insertions": 2,
+      "reference_words": 20
+    },
+    {
+      "id": "4323-13259-0019",
+      "reference": "it happened that that afternoon a somewhat noted newspaper correspondent was passing through raymond on his way to an editorial convention in a neighboring city",
+      "prediction": "a count in the that avenue somewhat newer correspondence was casting during an absolute mention in neighborneighhood",
+      "substitutions": 13,
+      "deletions": 8,
+      "insertions": 0,
+      "reference_words": 25
+    },
+    {
+      "id": "4323-18416-0007",
+      "reference": "and after this there were no more quiet days for charlotte chatterton",
+      "prediction": "in avidence there were no more quaeres for sharlet is attitude",
+      "substitutions": 7,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 12
+    },
+    {
+      "id": "4323-18416-0009",
+      "reference": "yes grandpapa said phronsie coming in and shutting the door carefully i came on purpose to see you all alone",
+      "prediction": "yasun kanto says from the company channing at our carefuly i can not let yours to see you alone",
+      "substitutions": 15,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 20
+    },
+    {
+      "id": "4323-18416-0017",
+      "reference": "charlotte poor repeated the old gentleman",
+      "prediction": "shame it poor repeated the old gentleman",
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 6
+    },
+    {
+      "id": "4323-18416-0032",
+      "reference": "i know you did uncle said pickering you have done everything that is good",
+      "prediction": "i know you did uncle sectarine you do not everything that is good",
+      "substitutions": 3,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 14
+    },
+    {
+      "id": "4323-18416-0033",
+      "reference": "for heaven is sake pickering cried his uncle darting in front of the chair and its restless occupant do not say that again",
+      "prediction": "for human sight and cry is undoughting from the chair it is reflected no sane an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an an",
+      "substitutions": 21,
+      "deletions": 0,
+      "insertions": 159,
+      "reference_words": 23
+    },
+    {
+      "id": "4323-55228-0002",
+      "reference": "aunt hannah is cheeks too were flushed and her eyes starry but with dismay and anger the last because she did not like the way pete had said miss billy is name",
+      "prediction": "and hen as she is too were flushed and rised starry but with the smack and anger the last because she did not like the wapetted said miss elizabeth is name",
+      "substitutions": 8,
+      "deletions": 3,
+      "insertions": 2,
+      "reference_words": 32
+    },
+    {
+      "id": "4323-55228-0013",
+      "reference": "dong ling found him there a minute later polishing a silver teaspoon with a fringed napkin that had been spread over bertram is tray",
+      "prediction": "thoman found a manner to laid a paling a silvery teaspoon with a french knife that had been spread over richmonstry",
+      "substitutions": 11,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 24
+    },
+    {
+      "id": "4323-55228-0017",
+      "reference": "why of of course stammered billy i could not help thinking that maybe you had found out you did not want me",
+      "prediction": "whatever of course stammered billy i can not help thinking it nay be you wit found out you did not want me",
+      "substitutions": 5,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 22
+    },
+    {
+      "id": "4323-55228-0024",
+      "reference": "billy laughed gayly but she shifted her position and did not meet her lover is eyes",
+      "prediction": "but only lack gayly but she shook her vision and did not need her resize",
+      "substitutions": 6,
+      "deletions": 2,
+      "insertions": 1,
+      "reference_words": 16
+    },
+    {
+      "id": "4323-55228-0046",
+      "reference": "it was aunt hannah is plaintive voice at the doorway a little later",
+      "prediction": "it was at hand as plant ofice at the darlittle later",
+      "substitutions": 6,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "4515-11057-0002",
+      "reference": "to shuffle out of this duty would make him too ignoble even in his own eyes",
+      "prediction": "she shall fulful of his chiefing of might hthough though nibble laveth in his own arms",
+      "substitutions": 12,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 16
+    },
+    {
+      "id": "4515-11057-0014",
+      "reference": "asked amy compassionately",
+      "prediction": "asked anne complaintely",
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 3
+    },
+    {
+      "id": "4515-11057-0029",
+      "reference": "recall where i stood when you 1st knew me",
+      "prediction": "recall were as studenty says even",
+      "substitutions": 5,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "4515-11057-0038",
+      "reference": "i could not go about declaring that i was heartbroken in any event i must be content for people to judge me according to their disposition and judgments are pretty sure to be unfavorable what can i do",
+      "prediction": "i have come to know about the clair doors hot arthur in any attha my muskin tamp a pavement to juthe me accottin to baby is visition a juthe me accottin to the outfather walk in in tha",
+      "substitutions": 29,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 38
+    },
+    {
+      "id": "4515-11057-0042",
+      "reference": "yet for such feelings he reproached himself and the reproach made him angry",
+      "prediction": "yefsutfeen is heart were proud himself and the reproach my enemy",
+      "substitutions": 7,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "4515-11057-0047",
+      "reference": "there are 2 of my companions fallen in the battle",
+      "prediction": "there told my companions thought in the bag",
+      "substitutions": 3,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "4515-11057-0051",
+      "reference": "you know very well i do not",
+      "prediction": "you know every blood i do not",
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "4515-11057-0056",
+      "reference": "i should be so afraid of the effect upon his health jasper",
+      "prediction": "i shall be soundry of the effect of his health jest",
+      "substitutions": 4,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 12
+    },
+    {
+      "id": "4515-11057-0067",
+      "reference": "that is just what i have decided is impossible marian you shall have the plain truth",
+      "prediction": "that his just will have desought it his inpossible mind usual half a lingered truth",
+      "substitutions": 11,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 16
+    },
+    {
+      "id": "4515-11057-0080",
+      "reference": "you know so much more of the world than i do can not you advise me",
+      "prediction": "young 9 sigh much more the bowel the night did conscious of his",
+      "substitutions": 10,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 16
+    },
+    {
+      "id": "4515-11057-0094",
+      "reference": "remember me as a man who disregarded priceless love such as yours to go and make himself a proud position among fools and knaves indeed that is what it comes to",
+      "prediction": "from the measures of man who estraged out cristel is love such as youth to god a mighthusbel of prohibition among those knights indeed that is what it is come to",
+      "substitutions": 15,
+      "deletions": 3,
+      "insertions": 3,
+      "reference_words": 31
+    },
+    {
+      "id": "4515-11057-0096",
+      "reference": "what can be simpler than the truth",
+      "prediction": "will come beside the little truth",
+      "substitutions": 5,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "4515-11057-0098",
+      "reference": "marian will you do this will you let our engagement last for another 6 months but without our meeting during that time",
+      "prediction": "marianne were in duthess were you little hurried natchant laughed remossumpt of what around him machining journeynt night time",
+      "substitutions": 17,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "4515-11057-0109",
+      "reference": "a few weeks ago he actually proposed to a woman for whom he does not pretend to have the slightest affection but who is very rich and who seemed likely to be foolish enough to marry him",
+      "prediction": "a heavy wingsack he actually perceived to a woman for hyacinth is no return to hyphos is difficultion but he was barely rich at whose seen lacking to be fulsion out of damaging",
+      "substitutions": 21,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 37
+    },
+    {
+      "id": "4515-11057-0112",
+      "reference": "you are the only friend i have of my own sex and i could not bear to lose you",
+      "prediction": "you the ugly friend of my anne is sicks and i could not beat musi",
+      "substitutions": 5,
+      "deletions": 5,
+      "insertions": 1,
+      "reference_words": 19
+    },
+    {
+      "id": "4570-102353-0006",
+      "reference": "after some further discussion of the question the visitors withdrew dissatisfied with the result of the interview",
+      "prediction": "adversal disgust of the question the historics with cure disgust fond with the reason of the inherent",
+      "substitutions": 7,
+      "deletions": 2,
+      "insertions": 2,
+      "reference_words": 17
+    },
+    {
+      "id": "4570-102353-0007",
+      "reference": "the quartermaster general on hearing of this conversation hastened to inform me that it was all a mistake that the appointee to the office had been confounded with his father who was a well known whig but that he the son was a democrat",
+      "prediction": "a quartermastreutter on hearing of this conversation hastened to inform me that it was all a mistake and the appointed office had concluded with his father who as i well know wig but that he the son were is a democrat",
+      "substitutions": 10,
+      "deletions": 4,
+      "insertions": 1,
+      "reference_words": 44
+    },
+    {
+      "id": "4570-102353-0008",
+      "reference": "i assured the general that this was altogether immaterial adding that it was a very pretty quarrel as it stood and that i had no desire to effect a settlement of it on any inferior issue",
+      "prediction": "i shared the general things with all the generous amateur adding that they was a very great war as it stood and that i had no adverse to accept a settlement i had it one hannie in thurie edition",
+      "substitutions": 16,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 36
+    },
+    {
+      "id": "4570-14911-0000",
+      "reference": "nevertheless in general appearance the harrier and the foxhound are very much alike the one obvious distinction being that of size",
+      "prediction": "no the less in general parents are in the footsound of rematch a light one aliest distinction being bud of sons",
+      "substitutions": 12,
+      "deletions": 2,
+      "insertions": 2,
+      "reference_words": 21
+    },
+    {
+      "id": "4570-14911-0007",
+      "reference": "that a great many of the true order were bred became very manifest as soon as the harrier and beagle association was formed and more particularly when a section of the peterborough hound show was reserved for them",
+      "prediction": "that a great many of the true orror were red became hurry natives as soon as the harrir and beggal association was form and more particularly when i sect in the pure birrel hunt shewes resorted for it",
+      "substitutions": 16,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 38
+    },
+    {
+      "id": "4570-14911-0014",
+      "reference": "fore legs quite straight well under the dog of good substance and round in the bone",
+      "prediction": "for lots pleasure well under the dog a good souths and round abone",
+      "substitutions": 6,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 16
+    },
+    {
+      "id": "4570-14911-0017",
+      "reference": "height not exceeding 16 inches",
+      "prediction": "hide mother is seasoned chinches",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 5
+    },
+    {
+      "id": "4570-24733-0001",
+      "reference": "proof conceive if it be possible supposing the proposition to be denied that something in some attribute of god can follow from the absolute nature of the said attribute and that at the same time it is finite and has a conditioned existence or duration for instance the idea of god expressed in the attribute thought",
+      "prediction": "proof conseil if it be possible spoken the proposition the idea of god explained the act of beauty salt",
+      "substitutions": 8,
+      "deletions": 37,
+      "insertions": 0,
+      "reference_words": 56
+    },
+    {
+      "id": "4570-24733-0003",
+      "reference": "must necessarily exist",
+      "prediction": "most necessarily exist",
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 3
+    },
+    {
+      "id": "4570-24733-0004",
+      "reference": "we have now granted therefore thought not constituting the idea of god and accordingly the idea of god does not naturally follow from its nature in so far as it is absolute thought for it is conceived as constituting and also as not constituting the idea of god which is against our hypothesis",
+      "prediction": "we have now gratified therefore sought not conscientuing the idea of god which is against our husbands",
+      "substitutions": 4,
+      "deletions": 36,
+      "insertions": 0,
+      "reference_words": 53
+    },
+    {
+      "id": "4570-24733-0008",
+      "reference": "corollary individual things are nothing but modifications of the attributes of god or modes by which the attributes of god are expressed in a fixed and definite manner",
+      "prediction": "corality individual things are nothing but movements of the atherities of god for moods by which the atherities of god are scratched any fixes and devant at man",
+      "substitutions": 13,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 28
+    },
+    {
+      "id": "4570-56594-0005",
+      "reference": "the young lady smiled through her veil and the old lady snapped her eyes and looked sideways at the speaker",
+      "prediction": "the young lady smoked her vial and the old lady snap away and look sad ways at the speaker",
+      "substitutions": 8,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 20
+    },
+    {
+      "id": "4570-56594-0008",
+      "reference": "the old preacher listened to him with evident signs of displeasure twistin and groanin till he could not stand it no longer",
+      "prediction": "you old reader lives doone with out of sans of death is place twist in brown and elliott is anted no longer",
+      "substitutions": 18,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "4570-56594-0014",
+      "reference": "yes says the preacher he went to the very spot and what is the remarkablest thing of all he seen the pillar of salt what she was turned into",
+      "prediction": "yes says the peter he went to the very spot and went to remarkable standing all he seen the pilgrims all what she was turned injured",
+      "substitutions": 8,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 29
+    },
+    {
+      "id": "4570-56594-0015",
+      "reference": "yes sir he seen the salt standin thar to this day",
+      "prediction": "yessir ease me soft is and in thar too distinguished",
+      "substitutions": 9,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "4572-112375-0000",
+      "reference": "he heard the prince is furious tread he saw his eyes glow fiercely red",
+      "prediction": "he hung the princes is heirish trait he saw his eyes low fiercely red",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 14
+    },
+    {
+      "id": "4572-112375-0005",
+      "reference": "then to thy plighted word be true nor let thy steps that path pursue",
+      "prediction": "then to i part at worth a breech no let us happ stop out a pulse",
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 14
+    },
+    {
+      "id": "4572-112375-0009",
+      "reference": "restored to fame by rama is grace to empire 0 er the vanar race from ceaseless dread and toil set free restored to ruma and to me by grief and care and exile tried new to the bliss so long denied like visvamitra once alas he marks not how the seasons pass",
+      "prediction": "rested the face by roumous gaze the apath of a banner rage from seasiness dread and tire let bash ami chrononce alone he moaxed out how does season is poss",
+      "substitutions": 23,
+      "deletions": 23,
+      "insertions": 1,
+      "reference_words": 52
+    },
+    {
+      "id": "4572-112375-0010",
+      "reference": "the matrons of the vanar race see marks of fury in thy face they see thine eyes like blood are red and will not yet be comforted",
+      "prediction": "the matrimonce of the bonaris seemed malks a fury of thy faces a siege died eyes like blood a red a unkill at becomethed",
+      "substitutions": 15,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 27
+    },
+    {
+      "id": "4572-112381-0001",
+      "reference": "here thou with hospitable care hast fed us with the noblest fare preserving us about to die with this thy plentiful supply",
+      "prediction": "he yet now absolute bare asked fatz with a noble mistake preservanes abowed to die worth is that nothing false supply",
+      "substitutions": 16,
+      "deletions": 2,
+      "insertions": 1,
+      "reference_words": 22
+    },
+    {
+      "id": "4572-112381-0002",
+      "reference": "but how 0 pious lady say may we thy gracious boon repay",
+      "prediction": "but how a pianist is lady saying maybe i grace is bull pain",
+      "substitutions": 9,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 12
+    },
+    {
+      "id": "4572-112381-0009",
+      "reference": "and the great task our sovereign set alas is unaccomplished yet",
+      "prediction": "and the great tows all so reason sap as soon a compassiet",
+      "substitutions": 8,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 11
+    },
+    {
+      "id": "4572-112381-0015",
+      "reference": "our forfeit lives will surely pay for idle search and long delay and our fierce king will bid us die the favor of his friend to buy",
+      "prediction": "our father is knees swear the pay for idlenschought alone to night and though a few years came with bediss thy the favor of his fend to bide",
+      "substitutions": 19,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 27
+    },
+    {
+      "id": "4572-112383-0001",
+      "reference": "where where is sita",
+      "prediction": "lah wait",
+      "substitutions": 2,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 4
+    },
+    {
+      "id": "4572-112383-0007",
+      "reference": "then from the flood sampati paid due offerings to his brother is shade",
+      "prediction": "then frolicut some part a pate do awfurance do his brothers achie",
+      "substitutions": 10,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "4572-112383-0008",
+      "reference": "7 nights in deadly swoon i passed but struggling life returned at last",
+      "prediction": "7 nights in dazzling i passed but shroning lie returned i",
+      "substitutions": 4,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "4572-64670-0016",
+      "reference": "when fate has brought the mournful day which sees my father pass away how happy in their lives are they allowed his funeral rites to pay",
+      "prediction": "one face has broken a monk is foot awoots sees my foot a path of way how happy delights ought to be along his feet are adrised to pay",
+      "substitutions": 19,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 26
+    },
+    {
+      "id": "4572-64670-0020",
+      "reference": "the lives of us and all the line depend dear child on only thine",
+      "prediction": "the life of us some alone alone the part that give on all life",
+      "substitutions": 10,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 14
+    },
+    {
+      "id": "4572-64670-0022",
+      "reference": "show me the couch whereon he lay tell me the food he ate i pray",
+      "prediction": "showed it outs are on your lay tell me a foot he ate i pray",
+      "substitutions": 8,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "4572-64670-0023",
+      "reference": "then calm and still absorbed in thought he drank the water lakshman brought and then obedient to his vows he fasted with his gentle spouse",
+      "prediction": "and comantsheel of jewelry taught he drank the water of nuchum broad a dent a beggant to his boughs efasted with his sentry is sounds",
+      "substitutions": 13,
+      "deletions": 3,
+      "insertions": 3,
+      "reference_words": 25
+    },
+    {
+      "id": "4831-18525-0007",
+      "reference": "and presently a woman came and took little blue pinafore off and then the rest of the girls unclasped their hands and the ring melted away and the game was over",
+      "prediction": "and prize a meal woman is camesthat little licket of fear off and then the rest of the girls and clasped their hands and the ring knocked away in the games was over",
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 31
+    },
+    {
+      "id": "4831-18525-0010",
+      "reference": "that is my 3rd letter polly announced jasper on the other side of the table now i am going to begin on joel is",
+      "prediction": "that is my 3rd letter pulling out staffer a neither side of the table none by to begin a jolls",
+      "substitutions": 9,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 24
+    },
+    {
+      "id": "4831-18525-0012",
+      "reference": "dare said tom delighted to think that no terrible result had really ensued from his words that after they were out had scared him mightily",
+      "prediction": "dare said town delighted sicket that no tower is out had rilent seed from his wedding but after narrow outs cared him mightily",
+      "substitutions": 11,
+      "deletions": 3,
+      "insertions": 1,
+      "reference_words": 25
+    },
+    {
+      "id": "4831-18525-0018",
+      "reference": "phronsie who had not heard what polly said her small head being full of the responsibility of beginning the important letter and considering since it was to be done it was best to have it over with as soon as possible fell to scribbling the letters as fast as she could all of them running down hill",
+      "prediction": "from ye who had not heard what caly sad her snow had being fulfilled thars vampa begging him in point letter and considering since it was to be done it was just a hand at over with this sin is paspal feliciting letters as fast as she can all though renewing down he",
+      "substitutions": 25,
+      "deletions": 5,
+      "insertions": 1,
+      "reference_words": 57
+    },
+    {
+      "id": "4831-18525-0028",
+      "reference": "rather not much obliged tom bobbed his thanks",
+      "prediction": "rather not mets of lights tumbled his hands",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "4831-25894-0001",
+      "reference": "i must find some way to give the little ones a nice christmas",
+      "prediction": "i must find some way to get a little wind and nast crystals",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "4831-25894-0016",
+      "reference": "her hands were covered with chilblains for she had no mittens but she put them under her shawl and scuffled merrily away in her big boots feeling so glad that the week was over and nearly $3 safe in her pocket",
+      "prediction": "her hands were covered with childshands for she had no mince but she had the money for her shawl and suffered mourning away her deaths filling so blood that the week was over and newled redevelos safen her pocket",
+      "substitutions": 13,
+      "deletions": 3,
+      "insertions": 1,
+      "reference_words": 41
+    },
+    {
+      "id": "4831-25894-0017",
+      "reference": "how gay the streets were that day",
+      "prediction": "honed the scripture that day",
+      "substitutions": 2,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "4831-25894-0030",
+      "reference": "4 socks instead of 3 and by the 4th pinned out quite elegantly was a little dress evidently meant for her a warm woolen dress all made and actually with bright buttons on it",
+      "prediction": "for slots of 3 and by the 4th pine down quite algently was a little jest eleanor let her 01 woman jest all made an achievement of bright bloodnut",
+      "substitutions": 15,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 34
+    },
+    {
+      "id": "4831-25894-0032",
+      "reference": "in her long stocking she found all sorts of treasures for tommo had stuffed it full of queer things and his mother had made gingerbread into every imaginable shape from fat pigs to full omnibuses",
+      "prediction": "in her long stalking she found no sons of therms for tumult had staffed it full of griotings in his mother had majestic abet and every magistral maid for that pays de far unabuses",
+      "substitutions": 19,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 35
+    },
+    {
+      "id": "4831-29134-0001",
+      "reference": "so awed were they by the presence of a living united states senator that during 3 minutes not a spit ball was thrown",
+      "prediction": "so honor they by the presence of a living guided stationer that during dream nights not a stip at all was done",
+      "substitutions": 8,
+      "deletions": 2,
+      "insertions": 1,
+      "reference_words": 23
+    },
+    {
+      "id": "4831-29134-0011",
+      "reference": "i hope you love your sunday school ah i see by your faces that you do that is right",
+      "prediction": "i hope you love your son nixel i see by your face that you do that is right",
+      "substitutions": 3,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 19
+    },
+    {
+      "id": "4831-29134-0013",
+      "reference": "and by and by the people made him governor and he said it was all owing to the sunday school",
+      "prediction": "and by the bide the people made a convincer and he said it was all oweing to the sensual",
+      "substitutions": 6,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 20
+    },
+    {
+      "id": "4831-29134-0016",
+      "reference": "that poor little boy that loved his sunday school became that man that man stands before you",
+      "prediction": "that for a while boy that left us a nastwulb became not man that man stays before us",
+      "substitutions": 9,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 17
+    },
+    {
+      "id": "4831-29134-0017",
+      "reference": "above all things my children be honest",
+      "prediction": "about all things my children be honest",
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "5543-27761-0007",
+      "reference": "it even seemed to serafima aleksandrovna that she was in love with her future husband and this made her happy",
+      "prediction": "it even seemed that sardon outs and growth neither was in love with her father is adrenth and this made her happy",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 20
+    },
+    {
+      "id": "5543-27761-0014",
+      "reference": "serafima aleksandrovna drifted farther and farther away from him",
+      "prediction": "saffian is ants and jungles died 5 there far there awake from inn",
+      "substitutions": 8,
+      "deletions": 0,
+      "insertions": 4,
+      "reference_words": 9
+    },
+    {
+      "id": "5543-27761-0018",
+      "reference": "her mother is eyes glowed with passionate emotion",
+      "prediction": "her mother is eyes glowed with passionation",
+      "substitutions": 1,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "5543-27761-0019",
+      "reference": "her mother went to hide",
+      "prediction": "her mother went ahead",
+      "substitutions": 1,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 5
+    },
+    {
+      "id": "5543-27761-0024",
+      "reference": "her mother was growing more absorbed every moment by her interest in the game her heart beat with short quick strokes and she pressed even closer to the wall disarranging her hair still more",
+      "prediction": "honor was gine my observed every moment by her interest in the game her high beat was shrieked christ chaggs since she pest even classed the whill disarranging her hairst a moment",
+      "substitutions": 16,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 34
+    },
+    {
+      "id": "5543-27761-0034",
+      "reference": "i do not insist it is your kingdom there",
+      "prediction": "i gone instead it is your kingdom here",
+      "substitutions": 3,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "5543-27761-0042",
+      "reference": "it is the surest sign",
+      "prediction": "in the sheriff is sign",
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 5
+    },
+    {
+      "id": "5543-27761-0043",
+      "reference": "the old woman had invented this sign quite suddenly herself and she was evidently very proud of it",
+      "prediction": "yeal woman had enbanged the sign quite set in herself she was avoidantly narrow crowded",
+      "substitutions": 9,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "5543-27761-0048",
+      "reference": "no madam said fedosya as she gesticulated with her hands to reassure her mistress and to make her sit down",
+      "prediction": "no modon said fidolasia gesticulated with her hands reassuring her mistress and demanding her situ",
+      "substitutions": 5,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 20
+    },
+    {
+      "id": "5543-27761-0055",
+      "reference": "who told you all this asked serafima aleksandrovna in an austere low voice",
+      "prediction": "who told you all this after he mannage your nathanus dear love birth",
+      "substitutions": 8,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "5543-27761-0068",
+      "reference": "she suffered as though committing an evil deed with full consciousness",
+      "prediction": "she separated as though mending an evel death with full conscience",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "5543-27761-0083",
+      "reference": "3 days passed torturing like a nightmare",
+      "prediction": "theaters cast chartering light and dark",
+      "substitutions": 6,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "5543-27761-0092",
+      "reference": "sergey modestovich looked round him cautiously he was afraid of the unseemly and of the ridiculous",
+      "prediction": "said anne on a stovage looked round him cautiously he was a fraid of the young seenly in the regisers",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 4,
+      "reference_words": 16
+    },
+    {
+      "id": "5543-27761-0094",
+      "reference": "he was confused and annoyed",
+      "prediction": "you is confused an night",
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 5
+    },
+    {
+      "id": "5543-27761-0105",
+      "reference": "serafima aleksandrovna stood up erect sighed in a lost way smiled and called loudly lelechka",
+      "prediction": "safian is singer must have reached sight in a last ray silence and cold lady welchet",
+      "substitutions": 12,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 15
+    },
+    {
+      "id": "5849-50873-0011",
+      "reference": "mister prince fixed his amazed eyes on the captain is face and read there a desperate determination captain he began",
+      "prediction": "mister prince is sicks and neases on a campion is face and red heir affected her inaction captain heagan",
+      "substitutions": 12,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 20
+    },
+    {
+      "id": "5849-50873-0036",
+      "reference": "little did the captain or his youthful assistant dream that their simple act would make the old tree historic",
+      "prediction": "little did the campan were an effortless injury of some bare at what made the old treat his sword",
+      "substitutions": 13,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 19
+    },
+    {
+      "id": "5849-50873-0040",
+      "reference": "he formally dissolved the assembly broke the seal of the colony which bore the figure of an anchor and the word hope admitted 5 of the inhabitants into his legislative council and assumed the functions of governor but he did not take away the parchment on which the charter was written",
+      "prediction": "he formless isolved beseamed broke the seal the cawning which bore the finger and anchor and the wardhood and lined the environment injustice lethalized candle and as soon the fountain of dover and the young hated of heart and unworth the theral is wretch",
+      "substitutions": 29,
+      "deletions": 7,
+      "insertions": 0,
+      "reference_words": 51
+    },
+    {
+      "id": "5849-50962-0016",
+      "reference": "0 it is my father she screamed falling right into the arms of the drenched man",
+      "prediction": "0 it is my father is sheet sheen falling wrath into the arms of the gentleman",
+      "substitutions": 4,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 16
+    },
+    {
+      "id": "5849-50962-0017",
+      "reference": "but the half drowned man rubbed his eyes as if he could not believe them then the next minute he pressed his little daughter to his heart unable to speak a word",
+      "prediction": "but the handshared man read his eyes as if he could not believe them then the next minute he pestished his little daughter who was heart and needless skeleton",
+      "substitutions": 8,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 32
+    },
+    {
+      "id": "5849-50962-0018",
+      "reference": "and is george bingham out there anxiously asked the brother",
+      "prediction": "and his dodged bingleton there anxiously asked the browning",
+      "substitutions": 4,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "5849-50962-0024",
+      "reference": "and hal and his father too put in nan",
+      "prediction": "and how in his father is father is name",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "5849-50963-0000",
+      "reference": "a beautiful day had grown out of the dreadful storm",
+      "prediction": "a beautiful day had gone out of the dried forest one",
+      "substitutions": 3,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 10
+    },
+    {
+      "id": "5849-50963-0003",
+      "reference": "then we had to go back to work at the logs went on the captain and then one of our crew took a fever",
+      "prediction": "then we had to go back to wicked the logs when on the happen and then one of us cried to the heavier",
+      "substitutions": 8,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 24
+    },
+    {
+      "id": "5849-50963-0009",
+      "reference": "well i am a rich man now and so is my mate mc laughlin for that wood was contracted for by the largest and richest piano firm in this country and now it is all but delivered to them and the money in our hands",
+      "prediction": "while in the rich man now and silent my neat a gloccan for that would be scontegged forth by the lights and rich is pianal harmon this country and now it is all but the liberty of them and the money in our hands",
+      "substitutions": 18,
+      "deletions": 2,
+      "insertions": 1,
+      "reference_words": 45
+    },
+    {
+      "id": "5849-50963-0010",
+      "reference": "yes indeed it would have taken us a lifetime to accumulate as much money as we have earned in this year",
+      "prediction": "gessinde it were a few hours late tonight at much money and we had ran in the sheer",
+      "substitutions": 13,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 21
+    },
+    {
+      "id": "5849-50964-0000",
+      "reference": "i do not know how to say good by to you nellie told dorothy and nan next morning",
+      "prediction": "i gone a handsayed a bide you nellied whilder thirt the ann and next morning",
+      "substitutions": 11,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "5849-50964-0008",
+      "reference": "most of them i guess answered bert",
+      "prediction": "mother and my gasp entered the room",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "5849-50964-0011",
+      "reference": "mister bobbsey was down from the city of course to take the family home and now all hands even freddie and flossie were busy packing up",
+      "prediction": "mister bowtsie was down from the city a quartz to take the baying home and now all hands even hurried in cliffs were beth is parents up",
+      "substitutions": 9,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 26
+    },
+    {
+      "id": "5849-50964-0013",
+      "reference": "and so our little friends had spent all their vacation",
+      "prediction": "in so little friend has sent all the victission",
+      "substitutions": 6,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "6123-59150-0001",
+      "reference": "if dostoevsky had had less vision he would have been strindberg",
+      "prediction": "if though asked he had last dinner you would have been is chin good",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 11
+    },
+    {
+      "id": "6123-59150-0022",
+      "reference": "serve him right shouted dmitri breathlessly",
+      "prediction": "said michael brassley",
+      "substitutions": 3,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 6
+    },
+    {
+      "id": "6123-59150-0023",
+      "reference": "if i have not killed him i will come again and kill him",
+      "prediction": "of a handful children a coming gan and kill him",
+      "substitutions": 7,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "6123-59150-0027",
+      "reference": "on 2 opposite pages of the idiot one finds the following characters brought in by name general epanchin prince s adelaida ivanovna lizaveta prokofyevna yevgeny pavlovitch radomsky princess byelokonsky aglaia prince myshkin kolya ivolgin ippolit varya ferdyshchenko nastasya filippovna nina alexandrovna ganya ptitsyn and general ivolgin",
+      "prediction": "until with its patios of beauties one flanciful and craftish dress asked a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimpse of a glimp",
+      "substitutions": 45,
+      "deletions": 0,
+      "insertions": 67,
+      "reference_words": 46
+    },
+    {
+      "id": "6123-59150-0029",
+      "reference": "mister murry boldly faces the difficulty and attempts the definition",
+      "prediction": "we stimled our those vices a deceitousness and a test of devotion",
+      "substitutions": 9,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 10
+    },
+    {
+      "id": "6123-59150-0037",
+      "reference": "the ultimate attitude of dostoevsky is as christian as the apostle peter is lord i believe help thou mine unbelief",
+      "prediction": "the old man addressed us despice these christianus the opposite patience no at all help them my uncle",
+      "substitutions": 15,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 20
+    },
+    {
+      "id": "6123-59150-0041",
+      "reference": "the novels are the perfect image of the man",
+      "prediction": "no less of a caffet 18 the man",
+      "substitutions": 6,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "6123-59186-0001",
+      "reference": "his music is a still small voice unevenly matched against his consciousness of midnight and storm",
+      "prediction": "he is made 8th his those wild waste an 18 leagued against his conscience and no knockenstill",
+      "substitutions": 13,
+      "deletions": 1,
+      "insertions": 2,
+      "reference_words": 16
+    },
+    {
+      "id": "6123-59186-0004",
+      "reference": "thus he writes in i found her out there of one who",
+      "prediction": "thus he writes in a fanterout though one he",
+      "substitutions": 4,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 12
+    },
+    {
+      "id": "6123-59186-0006",
+      "reference": "and prose intrudes in the choice of words as well as in images",
+      "prediction": "and psychic choods in the chose of wedding and marriage",
+      "substitutions": 6,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "6123-59186-0007",
+      "reference": "take for example the use of the word domiciled in the passage in the same poem about",
+      "prediction": "take roads and woods down a southward in the paths and sand pond without",
+      "substitutions": 11,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 17
+    },
+    {
+      "id": "6123-59186-0031",
+      "reference": "mister hardy has too bitter a sense of reality to believe much in the glory of war",
+      "prediction": "yeast the hideous sense of reality to the late mutineer of the gray avaloire",
+      "substitutions": 10,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 17
+    },
+    {
+      "id": "6123-59186-0033",
+      "reference": "it may be thought on the other hand that mister hardy is poems about war are no more expressive of tragic futility than his poems about love",
+      "prediction": "emagine thought an eliadan that mistatis plums outwell an emagine is breeched chief cheeuless that his calms about muff",
+      "substitutions": 15,
+      "deletions": 8,
+      "insertions": 0,
+      "reference_words": 27
+    },
+    {
+      "id": "6123-59186-0035",
+      "reference": "his lovers like his soldiers rot in the grave defeated of their glory",
+      "prediction": "his moves lackey sounds rose in a gray defeatant glory",
+      "substitutions": 7,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "6123-59186-0038",
+      "reference": "no shade of pinnacle or tree or tower while earth endures will fall on my mound and within the hour steal on to yours one robin never haunt our 2 green covertures",
+      "prediction": "nay shadowed kennicorn a tray towel while eff and joys were for in my mount and beggan the eyestill and tears one robin never horned a chicago cow shews",
+      "substitutions": 23,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 32
+    },
+    {
+      "id": "6267-53049-0003",
+      "reference": "so it must be confessed did penelope though she would not have admitted it for the world",
+      "prediction": "so you do not expect us leopinovitch you would not have of mighty ate though of the world",
+      "substitutions": 10,
+      "deletions": 1,
+      "insertions": 2,
+      "reference_words": 17
+    },
+    {
+      "id": "6267-53049-0011",
+      "reference": "tell me dorrie does it argue a lack of proper respect for my ancestors that i can not feel very enthusiastic over this heirloom especially when grandmother hunter died years before i was born",
+      "prediction": "then evidity does it i have a half broken is thatch from my uncle is thoughts let i gant feel they and josie alone these hat you especially when grandmother is honor i yessir before i was born",
+      "substitutions": 21,
+      "deletions": 1,
+      "insertions": 5,
+      "reference_words": 34
+    },
+    {
+      "id": "6267-53049-0012",
+      "reference": "it was very kind of aunt adella to send it said doris dutifully",
+      "prediction": "you will as they gimblet on that of the sentry said those dutyfully",
+      "substitutions": 12,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "6267-53049-0013",
+      "reference": "why the wrong side is ever so much prettier than the right exclaimed penelope",
+      "prediction": "why do you know sins ever so much pleasure than there like exclaimed ben and alipe",
+      "substitutions": 8,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 14
+    },
+    {
+      "id": "6267-53049-0016",
+      "reference": "well let us go and have tea said penelope i am decidedly hungry",
+      "prediction": "when let us know and have keats said an annoying i decide the honoury",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 13
+    },
+    {
+      "id": "6267-53049-0017",
+      "reference": "besides i see the poverty pucker coming",
+      "prediction": "80 i see the bowered bottle coming",
+      "substitutions": 3,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "6267-53049-0018",
+      "reference": "it is something to possess an heirloom after all",
+      "prediction": "if you sonnet the ocean had woung aunt allen",
+      "substitutions": 9,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "6267-53049-0019",
+      "reference": "penelope was surprised as much as the tender sisterly heart could wish when doris flashed out upon her triumphantly on the evening of the party with the black skirt nicely pressed and re hung and the prettiest waist imaginable a waist that was a positive creation of dainty rose besprinkled silk with a girdle and knots of black velvet",
+      "prediction": "then in a welcome gry as night as the denthur stuyvesant goddess of night is light",
+      "substitutions": 13,
+      "deletions": 43,
+      "insertions": 0,
+      "reference_words": 59
+    },
+    {
+      "id": "6267-65525-0009",
+      "reference": "just at that particular angle one eye appeared to be as large as an orange while the other was the size of a pea and the mouth zigzagged from ear to ear",
+      "prediction": "gill the natapaka gnarled one eye beyond as dark as an arnth why the others were the sieve of be and the malt seeds got from yard the eat",
+      "substitutions": 17,
+      "deletions": 4,
+      "insertions": 1,
+      "reference_words": 32
+    },
+    {
+      "id": "6267-65525-0013",
+      "reference": "only one answer came to ellen douglas and that was forwarded to her by the long suffering editor of the maple leaf",
+      "prediction": "all ye one asker camel and dogs and that is all forward it to have by the long suffering 180 er the maple",
+      "substitutions": 12,
+      "deletions": 1,
+      "insertions": 2,
+      "reference_words": 22
+    },
+    {
+      "id": "6267-65525-0019",
+      "reference": "she never expected to meet john lincoln nor did she wish to do so",
+      "prediction": "she never expected me jungleman nor lace she wished to use all",
+      "substitutions": 6,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 14
+    },
+    {
+      "id": "6267-65525-0045",
+      "reference": "i just could not write you about my life here not because it was hard but it was so ugly and empty",
+      "prediction": "i just got it right you about my life here now because it was hard but the guls are so ugly and anty",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 22
+    },
+    {
+      "id": "6267-65525-0049",
+      "reference": "these last 4 days since your letter came have been dreadful to me",
+      "prediction": "eighlslot 4 days seems she letter came abbe radwith me",
+      "substitutions": 5,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "6267-65525-0057",
+      "reference": "after all those letters were true or rather there was truth in them",
+      "prediction": "after our no slaughters wept 2 our rather there was chose in them",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "6267-65525-0058",
+      "reference": "this young man was certainly good at understanding",
+      "prediction": "the sun made welcome the good and the standing",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 8
+    },
+    {
+      "id": "6455-66379-0002",
+      "reference": "supper was over and i retired to my upper berth situated alongside and overlooking the brag table where the captain was deeply engaged having now the other pilot as his principal opponent",
+      "prediction": "supplement asked anne recovered me up earbeth fetched at long sight of a looking the bathsvelv with a captain with deep lean gauge having known the other pity as the principal accountant",
+      "substitutions": 26,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 32
+    },
+    {
+      "id": "6455-66379-0003",
+      "reference": "head her in shore then and take in 6 cords if it is good see to it thompson i can not very well leave the game now it is getting right warm",
+      "prediction": "had her asserted in an accepting 6 quarters of a good feel it thought necke hare will leave the name now within my own",
+      "substitutions": 17,
+      "deletions": 8,
+      "insertions": 0,
+      "reference_words": 32
+    },
+    {
+      "id": "6455-66379-0014",
+      "reference": "only about 10 cords sir was the reply of the youthful salesman",
+      "prediction": "leave out some horse sir was reply the youthful silverman",
+      "substitutions": 5,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 12
+    },
+    {
+      "id": "6455-66379-0015",
+      "reference": "the captain here told thompson to take 6 cords which would last till daylight and again turned his attention to the game",
+      "prediction": "the happy year told homo sinech is schoat which called the mayle the gathered the tinkle to the gain",
+      "substitutions": 14,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "6455-66379-0017",
+      "reference": "wood taken in the caravan again took her place in the middle of the stream paddling on as usual day at length dawned",
+      "prediction": "with a knee and a cheek and a gan to her face and the middle of the stream palling on his eyesal bathing thone",
+      "substitutions": 14,
+      "deletions": 2,
+      "insertions": 3,
+      "reference_words": 23
+    },
+    {
+      "id": "6455-67803-0008",
+      "reference": "i am to run after a man who does not care for me and make myself attractive in the hope that he will condescend to marry me because mister binnie may leave me his money",
+      "prediction": "i am one after animation does not care me and make me suffer at chaotic without a human conscience marriage can mister benedetto make his manning",
+      "substitutions": 15,
+      "deletions": 9,
+      "insertions": 0,
+      "reference_words": 35
+    },
+    {
+      "id": "6455-67803-0019",
+      "reference": "her delicate nostrils were dilated she held her head up her breath came fast there was a hint of exultation in her tone",
+      "prediction": "i geller can nostril delight it she helper headed her bath the king fast there was a kint a prevalescent inertial",
+      "substitutions": 17,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 23
+    },
+    {
+      "id": "6455-67803-0026",
+      "reference": "he held her hand as calmly as before",
+      "prediction": "you will a hand as homeless before",
+      "substitutions": 4,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "6455-67803-0033",
+      "reference": "if you will say yes to that i think i can promise that you need never be afraid of her any more",
+      "prediction": "philip says to that i hear an conscience but ye need never learnt of her since",
+      "substitutions": 9,
+      "deletions": 6,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "6455-67803-0035",
+      "reference": "she raised her face with a pathetic look",
+      "prediction": "shrieve is eyes with a fatigue gloom",
+      "substitutions": 5,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "6455-67804-0003",
+      "reference": "if i were sure this was the same man i would go myself",
+      "prediction": "for our sureness was the same kind of myself",
+      "substitutions": 5,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "6455-67804-0006",
+      "reference": "does not look like it he said gruffly",
+      "prediction": "as a look like it is not grafty",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "6455-67804-0009",
+      "reference": "in fact she had perfectly confounded her ladyship by her demeanor",
+      "prediction": "that she had perfectly found her lady she had the mean",
+      "substitutions": 6,
+      "deletions": 1,
+      "insertions": 1,
+      "reference_words": 11
+    },
+    {
+      "id": "6455-67804-0031",
+      "reference": "it is deucedly bad form on his part he said mentally what does he mean by it",
+      "prediction": "extenuate dive from his part humanly would though he need be it",
+      "substitutions": 8,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 17
+    },
+    {
+      "id": "6455-67804-0038",
+      "reference": "i have remained here longer than i intended",
+      "prediction": "ever made her longer nighttend",
+      "substitutions": 4,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "6467-56885-0000",
+      "reference": "his body was long and slender hard and agile his sight keen his aim unerring",
+      "prediction": "his voyage was long and seneur hard and easy his sight he his aim and ending",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 15
+    },
+    {
+      "id": "6467-56885-0004",
+      "reference": "looking round kanti saw one of his men pointing an unloaded gun at the ducks",
+      "prediction": "looking down thine dear son of his manning fine and unnorod come and thoughts",
+      "substitutions": 11,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "6467-56885-0008",
+      "reference": "the brick built mansion of the mazumdars had been borrowed for the wedding ceremony which was fixed for next magh as kanti did not wish to delay",
+      "prediction": "the fact that magnanimpth was a less had been boward for the vanishing mirths of next morning as though it did not fish to day",
+      "substitutions": 14,
+      "deletions": 3,
+      "insertions": 1,
+      "reference_words": 27
+    },
+    {
+      "id": "6467-56885-0009",
+      "reference": "in due time the bridegroom arrived on his elephant with drums and music and with a torchlight procession and the ceremony began",
+      "prediction": "in deed time of 5 gillion years advent with thames and niles and with the thoughts of a person in this in the midland again",
+      "substitutions": 13,
+      "deletions": 1,
+      "insertions": 4,
+      "reference_words": 22
+    },
+    {
+      "id": "6467-62797-0004",
+      "reference": "blood was described as oozing out of his eyes",
+      "prediction": "native disgried as musing out alice is eyes",
+      "substitutions": 5,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "6467-62797-0006",
+      "reference": "his camp boy told him of a case in which death was said to have resulted from eating one of these animals cooked with some jak fruit",
+      "prediction": "his campaign thought him of course in this death will set him soughten from eating one of these annoys guilt thought some jaffled",
+      "substitutions": 12,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 27
+    },
+    {
+      "id": "6467-62797-0007",
+      "reference": "a few years ago a scare arose in connection with an insect which was said to have taken up its abode in imported german glass bangles which compete with the indigenous industry of the gazula bangle makers the insect was reported to lie low in the bangle till it was purchased when it would come out and nip the wearer after warning her to get her affairs in order before succumbing",
+      "prediction": "a few years ago as ked all his innocent wife the gentleman is benevolence necessles the part of the innocent man",
+      "substitutions": 14,
+      "deletions": 50,
+      "insertions": 0,
+      "reference_words": 71
+    },
+    {
+      "id": "6467-94831-0002",
+      "reference": "0 how do you do mister strong",
+      "prediction": "0 hondeau mercer is fong",
+      "substitutions": 4,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "6467-94831-0015",
+      "reference": "i i do not know sobbed tom",
+      "prediction": "i know so long",
+      "substitutions": 2,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "6467-94831-0019",
+      "reference": "what was her trouble tom consumption",
+      "prediction": "one false confabulation thomson lawson",
+      "substitutions": 5,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 6
+    },
+    {
+      "id": "6467-94831-0022",
+      "reference": "and he mopped his brow with his red bandanna handkerchief",
+      "prediction": "and he moved his foul with his foot man then a hangsuit",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 10
+    },
+    {
+      "id": "6467-97061-0002",
+      "reference": "she is a disgrace to her family and shall soon see her husband impaled on a stake",
+      "prediction": "she is a disgraceful moment and she is so so succy hugh ashton and peep on a stake",
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 17
+    },
+    {
+      "id": "6467-97061-0003",
+      "reference": "then with his forehead disfigured by a fearful frown he continued to abuse the prince and having tied his hands behind him dragged him from the room",
+      "prediction": "then that his fear had disagreed my affeelf from he concluded to a use ofence they having thighted his hands behind him died him from the door",
+      "substitutions": 15,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 27
+    },
+    {
+      "id": "6467-97061-0015",
+      "reference": "in his anger he cursed me saying 0 wicked one for this offense you are condemned to be changed into a piece of unconscious metal",
+      "prediction": "in his anna he ghostsay no looked on for this affance you ought not done the retained in the ape is of anxious metal",
+      "substitutions": 15,
+      "deletions": 2,
+      "insertions": 1,
+      "reference_words": 25
+    },
+    {
+      "id": "6467-97061-0016",
+      "reference": "the change took place immediately and i fell to the ground turned into a silver chain",
+      "prediction": "necham is de lazen meditate and i found a gone thine and a little was so worth",
+      "substitutions": 14,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 16
+    },
+    {
+      "id": "6599-38590-0000",
+      "reference": "whatever hand it was that shot down bourbon rome after his death was plundered devastated and ravaged by a brutal greedy licentious and fanatical soldiery",
+      "prediction": "while every hand at once the chat down burn warm after his thaw was plundered a devastated and ravaged by a rude greedy livenish and fanatical soldier",
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 25
+    },
+    {
+      "id": "6599-38590-0001",
+      "reference": "wherefore for the future write us nothing at all but appoint us the time and place of meeting and we will bring our sword for you to cross protesting that the shame of any delay in fighting shall be yours seeing that when it comes to an encounter there is an end of all writing",
+      "prediction": "wherefore the pusser ride us nothing at all but a point of the time and place of needing and will renew our sorrow to cross certain that the same of any delay and kidning childhoods he knew when it come to an incourter there was none of all right in",
+      "substitutions": 19,
+      "deletions": 7,
+      "insertions": 2,
+      "reference_words": 55
+    },
+    {
+      "id": "6599-38590-0002",
+      "reference": "sir answered the spaniard permit me to do my office and say what the emperor has charged me to say",
+      "prediction": "sure answered the spanied permitted me my awful and thanked with an emperor is cord leading a thy",
+      "substitutions": 12,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 20
+    },
+    {
+      "id": "6599-38590-0004",
+      "reference": "burgundy without being put out began again sir",
+      "prediction": "arthurity elbine thou began again sir",
+      "substitutions": 3,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "6599-38590-0005",
+      "reference": "nay said francis i will not suffer him to speak to me before he has given me appointment of time and place",
+      "prediction": "nay said fridith i will not leave him befour his giving ne plomate a timothite",
+      "substitutions": 9,
+      "deletions": 7,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "6599-38590-0007",
+      "reference": "i am quite willing said the king let him have it",
+      "prediction": "i am quite willing said the king let him have it",
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "6599-38590-0009",
+      "reference": "all the great political actors seemed hurrying away from the stage as if the drama were approaching its end",
+      "prediction": "all the great political lawyers seemed hurry away from the stage as if the grandware criticist and",
+      "substitutions": 5,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 19
+    },
+    {
+      "id": "6599-38591-0000",
+      "reference": "in 1562 at the battle of dreux he was aged and so ill that none expected to see him on horseback",
+      "prediction": "in 1532 at the battle of gru he was aged and so old that none of the deathy men on heart bare",
+      "substitutions": 8,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 21
+    },
+    {
+      "id": "6599-38591-0002",
+      "reference": "the ladies peace concluded at cambrai in 1529 lasted up to 1536 incessantly troubled however by far from pacific symptoms proceedings and preparations",
+      "prediction": "the lateest peace included a camraine that seemed high 9 latted up to a cottle 36 in fetterly troubled however by farmer is affichtments preceedings and perbirations",
+      "substitutions": 14,
+      "deletions": 1,
+      "insertions": 5,
+      "reference_words": 23
+    },
+    {
+      "id": "6599-38591-0004",
+      "reference": "it was garcilaso de la vega the prince of spanish poesy the spanish petrarch according to his fellow countrymen",
+      "prediction": "it was garcia laudazzo the prince of spanish poesy the fancied peter a courting to his fellow countryman",
+      "substitutions": 6,
+      "deletions": 2,
+      "insertions": 1,
+      "reference_words": 19
+    },
+    {
+      "id": "6599-38591-0005",
+      "reference": "montmorency signed a similar one for piedmont",
+      "prediction": "molarince signing one of peep mott",
+      "substitutions": 6,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "6599-38591-0007",
+      "reference": "francis with the cardinal de lorraine and the constable de montmorency soon arrived",
+      "prediction": "france with a carnal the lawren and a campful of american heart",
+      "substitutions": 10,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "6599-38591-0009",
+      "reference": "yes said charles i had made such cheer that i was obliged to sleep it off",
+      "prediction": "yet a child i had made such a chair that i was obliged to leave it ah",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 16
+    },
+    {
+      "id": "6599-38591-0012",
+      "reference": "the ghentese pleaded their privilege of not being liable to be taxed without their own consent",
+      "prediction": "the gentie pleated their crewage of not even lible to be taken without their own consent",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 16
+    },
+    {
+      "id": "6599-38591-0013",
+      "reference": "orders had been sent everywhere to receive him as kings of france are received on their joyous accession",
+      "prediction": "warters had been sent everywhere were you and kings of france received on the dieth achet",
+      "substitutions": 7,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "6841-88291-0008",
+      "reference": "one stood waiting for them to finish a sheaf of long j h stamping irons in his hand",
+      "prediction": "went into witness then the fish a sheep of long jaws stapanars in its hand",
+      "substitutions": 10,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "6841-88291-0012",
+      "reference": "as the loop settled he jerked sharply upward exactly as one would strike to hook a big fish",
+      "prediction": "as the loose settled he jerked sharply up his ax was one which striked a hook of beat fish",
+      "substitutions": 9,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 18
+    },
+    {
+      "id": "6841-88291-0015",
+      "reference": "behind him followed his anxious mother her head swinging from side to side near the fire the horse stopped",
+      "prediction": "the hindfall is anxietous mother her head soon ends his desert it the fire the horse stopped",
+      "substitutions": 9,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 19
+    },
+    {
+      "id": "6841-88291-0035",
+      "reference": "as he knew his business and as the calf was a small one the little beast went over promptly bit the ground with a whack and was pounced upon and held",
+      "prediction": "as the new was business as the cavettle small one the little beast one over promptly bit the round of the wack and was pass upon a hill",
+      "substitutions": 12,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 31
+    },
+    {
+      "id": "6841-88291-0051",
+      "reference": "176 he announced",
+      "prediction": "17618",
+      "substitutions": 1,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 3
+    },
+    {
+      "id": "6841-88291-0052",
+      "reference": "the markers squatted on their heels told over the bits of ears they had saved",
+      "prediction": "a marquis swoated on her heels told over the bisaviers they had said",
+      "substitutions": 6,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "6841-88291-0055",
+      "reference": "they had been doing a wrestler is heavy work all the morning but did not seem to be tired",
+      "prediction": "they had been done a rescourse of heavy work all a moment that did not seem to be tired",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 19
+    },
+    {
+      "id": "6841-88291-0056",
+      "reference": "i saw once in some crank physical culture periodical that a cowboy is life was physically ill balanced like an oarsman is in that it exercised only certain muscles of the body",
+      "prediction": "a somewhat sometimes culcured periodicity that it caveswas life was physically albounded our inorsence in that it exercised none of its certainties of the body",
+      "substitutions": 13,
+      "deletions": 8,
+      "insertions": 1,
+      "reference_words": 32
+    },
+    {
+      "id": "6841-88294-0007",
+      "reference": "men got batted over the head often enough in those days",
+      "prediction": "mean a better were had although no nose dates",
+      "substitutions": 9,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "6841-88294-0015",
+      "reference": "i did not pay any attention to him for he was quiet",
+      "prediction": "i in pain the tissitomphrys quite",
+      "substitutions": 5,
+      "deletions": 6,
+      "insertions": 0,
+      "reference_words": 12
+    },
+    {
+      "id": "6841-88294-0016",
+      "reference": "usually i did not bother with his talk for it did not mean anything but something in his voice made me turn",
+      "prediction": "usualled in about his talk for a dignity thing a southern is voice made a turn",
+      "substitutions": 10,
+      "deletions": 6,
+      "insertions": 0,
+      "reference_words": 22
+    },
+    {
+      "id": "6841-88294-0021",
+      "reference": "in a minute or so he came to",
+      "prediction": "in a manner so 18 too",
+      "substitutions": 3,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "6841-88294-0039",
+      "reference": "on the middle of his back knelt my one armed friend",
+      "prediction": "a 1000000 is bath no more one arm friend",
+      "substitutions": 7,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "6841-88294-0046",
+      "reference": "that is all right said i but you better stay right there",
+      "prediction": "as all this at our which you merely rought there",
+      "substitutions": 7,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 12
+    },
+    {
+      "id": "6841-88294-0055",
+      "reference": "why do not you get your treasure without the need of dividing it",
+      "prediction": "while unto jesus christ is authentic aviation",
+      "substitutions": 7,
+      "deletions": 6,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "700-122866-0016",
+      "reference": "0 diana look there is a rabbit",
+      "prediction": "0 diana sick does aboard it",
+      "substitutions": 4,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "700-122866-0019",
+      "reference": "it is called the jealous rival or in death not divided",
+      "prediction": "its call at the gillesville or in death not dividend",
+      "substitutions": 5,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "700-122866-0020",
+      "reference": "i read it to marilla and she said it was stuff and nonsense",
+      "prediction": "i read it to morrow alice and she said it was stuff in nuns is",
+      "substitutions": 3,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 13
+    },
+    {
+      "id": "700-122866-0032",
+      "reference": "each girl has to read her story out loud and then we talk it over",
+      "prediction": "8th girl asked a reader stiring out a lot and then he talked to ever",
+      "substitutions": 12,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "700-122866-0040",
+      "reference": "i felt so encouraged when i heard that",
+      "prediction": "i felt so uncarnically hunted",
+      "substitutions": 2,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "700-122866-0042",
+      "reference": "now i would not have felt that way",
+      "prediction": "now i went and held that way",
+      "substitutions": 3,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "700-122867-0008",
+      "reference": "this minute i say there now what is it",
+      "prediction": "this minute i say cannon was it",
+      "substitutions": 2,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "700-122867-0014",
+      "reference": "anne shirley did not you know it was a wicked thing to do",
+      "prediction": "and sharly teny now it was a black and thing to do",
+      "substitutions": 5,
+      "deletions": 2,
+      "insertions": 1,
+      "reference_words": 13
+    },
+    {
+      "id": "700-122867-0030",
+      "reference": "i never thought i was vain about my hair of all things but now i know i was in spite of its being red because it was so long and thick and curly",
+      "prediction": "my neighborship was vanished about my hair of all things but now i know i was in spite of its bang ran it was of a silboned fickin carrying",
+      "substitutions": 10,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 33
+    },
+    {
+      "id": "700-122867-0037",
+      "reference": "i do really want to be good marilla like you and missus allan and miss stacy and grow up to be a credit to you",
+      "prediction": "i do really want to be good nurilea a kee and missus allen amistacing and graping to be a cattiate",
+      "substitutions": 7,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 25
+    },
+    {
+      "id": "700-122867-0038",
+      "reference": "diana says when my hair begins to grow to tie a black velvet ribbon around my head with a bow at one side",
+      "prediction": "thine assistance when my heavy generous to till black evil that ribbon our my head to the bow one side",
+      "substitutions": 11,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 23
+    },
+    {
+      "id": "700-122868-0013",
+      "reference": "jane rose to the occasion",
+      "prediction": "jane asked the ancient",
+      "substitutions": 2,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 5
+    },
+    {
+      "id": "700-122868-0020",
+      "reference": "the minutes passed by each seeming an hour to the unfortunate lily maid",
+      "prediction": "the minutes past by evidencing that an hour is neanfortish little name",
+      "substitutions": 7,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "700-122868-0022",
+      "reference": "her imagination began to suggest all manner of gruesome possibilities to her",
+      "prediction": "her mannagement began to esteve all maneuverers and possessilities her",
+      "substitutions": 5,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 12
+    },
+    {
+      "id": "700-122868-0024",
+      "reference": "how on earth did you get there he exclaimed",
+      "prediction": "how an ear the jeweler hangs lad",
+      "substitutions": 6,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "700-122868-0029",
+      "reference": "for a moment anne hesitated",
+      "prediction": "for moment an hesitation",
+      "substitutions": 2,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 5
+    },
+    {
+      "id": "7601-101619-0001",
+      "reference": "the highest and fullest contentment offers more of the grave than of the merry ipsa felicitas se nisi temperat premit even felicity unless it moderate itself oppresses",
+      "prediction": "the highest and fullest contentment offers more the ravish and the marriage a sufficient attest",
+      "substitutions": 6,
+      "deletions": 12,
+      "insertions": 0,
+      "reference_words": 27
+    },
+    {
+      "id": "7601-101619-0002",
+      "reference": "socrates says that some god tried to mix in one mass and to confound pain and pleasure but not being able to do it he bethought him at least to couple them by the tail metrodorus said that in sorrow there is some mixture of pleasure",
+      "prediction": "societies says that some god tried implicit in one mass and in fond pain and pleasure but not beyond a doubt he bethought in least to complain by the table met derogers said that in sorrow there something exerced pleasure",
+      "substitutions": 13,
+      "deletions": 7,
+      "insertions": 1,
+      "reference_words": 46
+    },
+    {
+      "id": "7601-101619-0003",
+      "reference": "nature discovers this confusion to us painters hold that the same motions and grimaces of the face that serve for weeping serve for laughter too and indeed before the one or the other be finished do but observe the painter is manner of handling and you will be in doubt to which of the 2 the design tends and the extreme of laughter does at last bring tears",
+      "prediction": "nature is discomforts confuse it to us patter is holds of the same motions and grimaces of laughter does at last a bring tears",
+      "substitutions": 8,
+      "deletions": 46,
+      "insertions": 2,
+      "reference_words": 68
+    },
+    {
+      "id": "7601-101622-0000",
+      "reference": "the romans by this means erected their colonies for perceiving their city to grow immeasurably populous they eased it of the most unnecessary people and sent them to inhabit and cultivate the lands conquered by them sometimes also they purposely maintained wars with some of their enemies not only to keep their own men in action for fear lest idleness the mother of corruption should bring upon them some worse inconvenience",
+      "prediction": "the womans bowards the same means reacted their calmliness for preserving their own manifestation for fearless idealness the more of course should brave upon them some worse injury",
+      "substitutions": 15,
+      "deletions": 43,
+      "insertions": 0,
+      "reference_words": 71
+    },
+    {
+      "id": "7601-101622-0004",
+      "reference": "prince take the honors delayed for thy reign and be successor to thy fathers henceforth let none at rome be slain for sport",
+      "prediction": "prince kate younger is delayed for thy rank and bessicized thy fathers hast forth let none at romble slaves for thort",
+      "substitutions": 9,
+      "deletions": 3,
+      "insertions": 1,
+      "reference_words": 23
+    },
+    {
+      "id": "7601-101622-0005",
+      "reference": "let beasts blood stain the infamous arena and no more homicides be there acted",
+      "prediction": "let beasts blood stainy and for a surrender and no more homage says be there achtent",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 14
+    },
+    {
+      "id": "7601-101622-0007",
+      "reference": "the very girls themselves set them on",
+      "prediction": "their gills and sweats at the moment",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "7601-175351-0002",
+      "reference": "light the fires exclaimed some",
+      "prediction": "light of far is highest sun",
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 5
+    },
+    {
+      "id": "7601-175351-0003",
+      "reference": "what with asked others",
+      "prediction": "or wisdom",
+      "substitutions": 2,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 4
+    },
+    {
+      "id": "7601-175351-0006",
+      "reference": "who spoke cried hatteras",
+      "prediction": "hush 0 clock grayed haveserish",
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 4
+    },
+    {
+      "id": "7601-175351-0012",
+      "reference": "the engineer followed by plover and warren went down to his post",
+      "prediction": "sean is near fellow my plover and one went down to his post",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 12
+    },
+    {
+      "id": "7601-291468-0001",
+      "reference": "such are the true subjects for the historic pen",
+      "prediction": "such a true subject for laster pen",
+      "substitutions": 3,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "7601-291468-0002",
+      "reference": "the fall of empires the desolation of happy countries splendid cities smoking in their ruins the proudest works of art tumbled in the dust the shrieks and groans of whole nations ascending unto heaven",
+      "prediction": "the 4 of them pars the disillusion of happy temperatures splendid situes a smoky and ruins the progress of our tumbled the doth a sraight and grown is of whole nations a sending out their help",
+      "substitutions": 17,
+      "deletions": 2,
+      "insertions": 4,
+      "reference_words": 34
+    },
+    {
+      "id": "7601-291468-0005",
+      "reference": "it was observed however that he seldom got into an argument without getting into a perplexity and then into a passion with his adversary for not being convinced gratis",
+      "prediction": "it was a burd on her that he seldom got in an ardent without gaying to a protection and then in a patient with his adversary for not being convised to gratish",
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 3,
+      "reference_words": 29
+    },
+    {
+      "id": "7601-291468-0006",
+      "reference": "his abode which he had fixed at a bowery or country seat at a short distance from the city just at what is now called dutch street soon abounded with proofs of his ingenuity patent smoke jacks that required a horse to work them dutch ovens that roasted meat without fire carts that went before the horses weathercocks that turned against the wind and other wrong headed contrivances that astonished and confounded all beholders",
+      "prediction": "his abode which she had fixed at a bowery or country sheet a shore distance from the city just at a warm handed cordialsses the astonished and confanded all bellows",
+      "substitutions": 8,
+      "deletions": 44,
+      "insertions": 0,
+      "reference_words": 74
+    },
+    {
+      "id": "7641-96252-0003",
+      "reference": "with an equal degree of wickedness one man may die on the wheel and another in the bosom of his family",
+      "prediction": "with an equal degree of wickedness one man made dine wheel an another another is family",
+      "substitutions": 5,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 21
+    },
+    {
+      "id": "7641-96252-0007",
+      "reference": "he recognizes himself his will in every being and consequently also in the sufferer",
+      "prediction": "he ventnor is eyes are soft his will never be and cost willy us the suffer",
+      "substitutions": 8,
+      "deletions": 1,
+      "insertions": 3,
+      "reference_words": 14
+    },
+    {
+      "id": "7641-96252-0013",
+      "reference": "the accidents which concern individuals collectively equalize themselves while those which happen to the particular individual constitute good or bad fortune",
+      "prediction": "absence which concerned individuals claptively equilibisance ralths which happened in the particular individual conscience good or bad fortune",
+      "substitutions": 8,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 21
+    },
+    {
+      "id": "7641-96252-0018",
+      "reference": "weeping is accordingly sympathy with our own selves or sympathy directed back on its source",
+      "prediction": "we vain as hardly sympathy with ourselves or sympathy dread of bachelor assorts",
+      "substitutions": 8,
+      "deletions": 3,
+      "insertions": 1,
+      "reference_words": 15
+    },
+    {
+      "id": "7641-96252-0021",
+      "reference": "either we vividly put ourselves in the place of the sufferer by imagination or see in his fate the lot of humanity as a whole and consequently 1st of all our own lot and thus in a very roundabout way it is yet always about ourselves that we weep sympathy with ourselves which we feel this seems to be the principal reason of the universal and thus natural weeping in the case of death",
+      "prediction": "even evilly put us outside the suffer by naggishment or seen as fate the wat of human beasts the hole and cause of ourselves our moral soul and dutch nature are we in the case of death",
+      "substitutions": 20,
+      "deletions": 37,
+      "insertions": 0,
+      "reference_words": 74
+    },
+    {
+      "id": "7641-96670-0012",
+      "reference": "he with his comrades would subdue them for you",
+      "prediction": "he with his comrade was saved him there",
+      "substitutions": 5,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "7641-96670-0018",
+      "reference": "she entered softly and she stood away from her father and the 4 who were speaking with him",
+      "prediction": "chapter softly and she stood away in her father and for a reseeking whim",
+      "substitutions": 6,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "7641-96670-0019",
+      "reference": "she had a dark face that was made very strange by her crown of golden hair",
+      "prediction": "she had a dark face sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet sweet swe",
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 51,
+      "reference_words": 16
+    },
+    {
+      "id": "7641-96670-0021",
+      "reference": "then i sowed the furrows not with the seed that demeter gives but with teeth of a dragon",
+      "prediction": "then i saw the frogs not with the sea that immediately gives but with keef of a dragon",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "7641-96670-0023",
+      "reference": "but if you cannot accomplish what i once accomplished you shall go from my city empty handed for it is not right that a brave man should yield aught to one who cannot show himself as brave",
+      "prediction": "but if you can not accomplish what i wants accomplish you shall go for my city and champion for you shall not right that a brave man should yield oaths and one you can not shine yourself is grave",
+      "substitutions": 16,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 37
+    },
+    {
+      "id": "7641-96684-0002",
+      "reference": "that was before admetus sailed on the argo with jason and the companions of the quest",
+      "prediction": "those before a meticulous sale on our own are no with jason and the gangs of the cust",
+      "substitutions": 9,
+      "deletions": 0,
+      "insertions": 2,
+      "reference_words": 16
+    },
+    {
+      "id": "7641-96684-0005",
+      "reference": "but apollo turned to admetus a face that was without joy",
+      "prediction": "but a polar carmine to a meticle a face those without joy",
+      "substitutions": 4,
+      "deletions": 1,
+      "insertions": 2,
+      "reference_words": 11
+    },
+    {
+      "id": "7641-96684-0009",
+      "reference": "admetus admetus he said it is for me to tell you that you may no more look on the blue sky nor walk upon the green earth",
+      "prediction": "and met us a metric he said yes from each a chaude l une maintenant moral l allembe sine a walk upon the greeners",
+      "substitutions": 21,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 27
+    },
+    {
+      "id": "7641-96684-0029",
+      "reference": "i have dragged up from the underworld he thought the hound that guards those whom death brings down into the realm of the god of the underworld",
+      "prediction": "i have tried up from the annoyled he thought how thy guards loves him death is reign is sounding to the sound of thought of thone wild",
+      "substitutions": 13,
+      "deletions": 2,
+      "insertions": 2,
+      "reference_words": 27
+    },
+    {
+      "id": "7641-96684-0033",
+      "reference": "you are held by me death and you will not be let go unless you promise to go forth from this temple without bringing one with you",
+      "prediction": "you are held by neighbors and you will not be let go in less your promise to go forth from this sample without breathing one of which you",
+      "substitutions": 6,
+      "deletions": 1,
+      "insertions": 2,
+      "reference_words": 27
+    },
+    {
+      "id": "7697-105815-0006",
+      "reference": "then he took him to a large room that was full of dust for it had not been swept and interpreter told his man to sweep it",
+      "prediction": "then he did heat a arthur that was fool of thus for it had no man is sweet and interveter thought his man those leagued",
+      "substitutions": 12,
+      "deletions": 3,
+      "insertions": 1,
+      "reference_words": 27
+    },
+    {
+      "id": "7697-105815-0007",
+      "reference": "christian what means this",
+      "prediction": "urcein whole mansions",
+      "substitutions": 3,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 4
+    },
+    {
+      "id": "7697-105815-0038",
+      "reference": "keep in the midst of the path and no harm shall come to thee",
+      "prediction": "keeping the maist at the path and no longer shakedity",
+      "substitutions": 5,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 14
+    },
+    {
+      "id": "7697-105815-0041",
+      "reference": "when watchful told her why christian had come there she said what is your name",
+      "prediction": "when what fulfolter whisked wissen had thine she said whilst she remained",
+      "substitutions": 8,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "7697-105817-0000",
+      "reference": "more than this he hath been heard to rail on you my lord who are now his judge",
+      "prediction": "morning is happy heard to read all your note or now is good",
+      "substitutions": 10,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 18
+    },
+    {
+      "id": "7697-105817-0004",
+      "reference": "come good hopeful said christian let us walk on the grass",
+      "prediction": "con querous heathculs situation that is worn our last",
+      "substitutions": 9,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "7697-105817-0005",
+      "reference": "so they set off through the field",
+      "prediction": "louise anne your death",
+      "substitutions": 4,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "7697-245712-0000",
+      "reference": "4 whether in that state man would have been master over men",
+      "prediction": "or with an endfast name with a master reman",
+      "substitutions": 8,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 12
+    },
+    {
+      "id": "7697-245712-0001",
+      "reference": "therefore in the state of innocence man had no mastership of the animals",
+      "prediction": "though for in this illussions may have no nature of the animals",
+      "substitutions": 8,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "7697-245712-0010",
+      "reference": "objection one it would seem that in the state of innocence man would not have had mastership over all other creatures",
+      "prediction": "a jaction one it will seem that inseminations may not have had masthesis over all of the creatures",
+      "substitutions": 6,
+      "deletions": 5,
+      "insertions": 2,
+      "reference_words": 21
+    },
+    {
+      "id": "7697-245712-0017",
+      "reference": "objection one it would seem that in the state of innocence man would not have been master over man",
+      "prediction": "a jashan one he will see that institute uses man not having mastered man",
+      "substitutions": 8,
+      "deletions": 6,
+      "insertions": 1,
+      "reference_words": 19
+    },
+    {
+      "id": "7697-245715-0000",
+      "reference": "but in the state of innocence there would have been no weakness of old age",
+      "prediction": "but emma is safecomings there were half bemoaned missive of age",
+      "substitutions": 7,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "7697-245715-0001",
+      "reference": "on the contrary everything generated is 1st imperfect but in the state of innocence children would have been begotten by generation",
+      "prediction": "on the conjuring ever sinjanerated isferth but emissivities journing with happy god ignoration",
+      "substitutions": 10,
+      "deletions": 8,
+      "insertions": 0,
+      "reference_words": 21
+    },
+    {
+      "id": "7697-245715-0002",
+      "reference": "therefore from the 1st they would have been imperfect in bodily size and power",
+      "prediction": "lifer from the 1st there were happy in certaint unbowed uses and honor",
+      "substitutions": 9,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 14
+    },
+    {
+      "id": "7697-245715-0003",
+      "reference": "therefore in the state of innocence there was no need for women to be born on the contrary nature is process in generation would have been in harmony with the manner in which it was established by god",
+      "prediction": "either in the state of minds there was no need for women to leave on the contrary nigher is posts generation with happying homeny narrow enquiet musis tasted by god",
+      "substitutions": 11,
+      "deletions": 8,
+      "insertions": 0,
+      "reference_words": 38
+    },
+    {
+      "id": "8173-294714-0005",
+      "reference": "i ought to have remembered that a woman can forgive almost any wrong that a man can inflict on her when he is the man whom she loves",
+      "prediction": "i oughts have remembered a woman knew for give almost any round then a man knew in sufothe a man she loves",
+      "substitutions": 9,
+      "deletions": 7,
+      "insertions": 1,
+      "reference_words": 28
+    },
+    {
+      "id": "8173-294714-0007",
+      "reference": "how can you speak so cruelly to me she asked",
+      "prediction": "hatti is fick so cruelisme she asked",
+      "substitutions": 4,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "8173-294714-0009",
+      "reference": "what wrong are you talking of",
+      "prediction": "what wrong are you talking of",
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 6
+    },
+    {
+      "id": "8173-294714-0010",
+      "reference": "is it the wrong i suffered when van brandt married me with a wife living at the time and living still",
+      "prediction": "is it the wrong i suffered when van bang made me with a life lean at a time and living still",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 21
+    },
+    {
+      "id": "8173-294714-0013",
+      "reference": "and you talk of my being your wife knowing that the child accepts me as her 2nd father i said",
+      "prediction": "and you talked my being your wife no longard the chalding scepter is 2nd father i said",
+      "substitutions": 6,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 20
+    },
+    {
+      "id": "8173-294714-0015",
+      "reference": "in such a position as mine",
+      "prediction": "in such a position as mine",
+      "substitutions": 0,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 6
+    },
+    {
+      "id": "8173-294714-0029",
+      "reference": "let me deserve to be forgiven",
+      "prediction": "mantled as he forgiven",
+      "substitutions": 3,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 6
+    },
+    {
+      "id": "8173-294714-0039",
+      "reference": "never let me tell you the plain truth",
+      "prediction": "never let me tell you the tangit",
+      "substitutions": 1,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "8173-294714-0045",
+      "reference": "what was there to prevent her from insuring her life if she pleased and from so disposing of the insurance as to give van brandt a direct interest in her death",
+      "prediction": "what was that of avoidance and in sharing her life as she placed and from sults boweling and in shands estated gift and bread and dare acts in her duty",
+      "substitutions": 21,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 31
+    },
+    {
+      "id": "8173-294714-0046",
+      "reference": "thanks to the happy accident of my position the one certain way of protecting her lay easily within my reach",
+      "prediction": "hastened the happy asin of impusison the one senseway of retreating her late easily within machin",
+      "substitutions": 7,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 20
+    },
+    {
+      "id": "8173-294714-0047",
+      "reference": "i could offer to lend the scoundrel the money that he wanted at an hour is notice and he was the man to accept my proposal quite as easily as i could make it",
+      "prediction": "i did offer to lament that he wanted an hour is notice and he was anne to except aposel of his easilies i could make it",
+      "substitutions": 8,
+      "deletions": 8,
+      "insertions": 0,
+      "reference_words": 34
+    },
+    {
+      "id": "8173-294714-0049",
+      "reference": "i am only doubting whether your plan for relieving mister van brandt of his embarrassments is quite so simple as you suppose",
+      "prediction": "i am a long doing what the earl of ham for a leaving nisherband bant of his envasants is quitting his enveloses attoss",
+      "substitutions": 14,
+      "deletions": 2,
+      "insertions": 3,
+      "reference_words": 22
+    },
+    {
+      "id": "8173-294714-0056",
+      "reference": "i could honestly promise that",
+      "prediction": "i knew only bowels that",
+      "substitutions": 3,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 5
+    },
+    {
+      "id": "8173-294714-0058",
+      "reference": "i rose to go while my resolution still sustained me",
+      "prediction": "i rose to grow when my resolutions still standing",
+      "substitutions": 4,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 10
+    },
+    {
+      "id": "8173-294714-0059",
+      "reference": "kiss me she whispered before you go",
+      "prediction": "kisni she was bred if wine a gue",
+      "substitutions": 7,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 7
+    },
+    {
+      "id": "8254-115543-0000",
+      "reference": "the next day everybody in the house began to make preparations for the journey",
+      "prediction": "the next day everybody in the house began to measure sounds with a journeying",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 14
+    },
+    {
+      "id": "8254-115543-0007",
+      "reference": "good bye shouted little nao from his garden wall as they went by good bye",
+      "prediction": "the by shut at an hour miss garden washed he limbed",
+      "substitutions": 10,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 15
+    },
+    {
+      "id": "8254-115543-0010",
+      "reference": "these lovely birds are found nearly everywhere in india and in some parts run quite wild",
+      "prediction": "these mellow bears of annihilation in jew and in sparts and quite wild",
+      "substitutions": 7,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 16
+    },
+    {
+      "id": "8254-115543-0012",
+      "reference": "as the wagon came up a young man who accompanied the holy man ran up and held out a begging bowl saying give 0 charitable people to this holy one",
+      "prediction": "as the wagin came up a man who accompanied the hully man round up and hung out a baggell bang give ochtred a people to this hully one",
+      "substitutions": 9,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 30
+    },
+    {
+      "id": "8254-115543-0013",
+      "reference": "no country in the world has so many beggars as india",
+      "prediction": "no country in the world has familiar baggages indeed",
+      "substitutions": 3,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 11
+    },
+    {
+      "id": "8254-115543-0028",
+      "reference": "our party came to a halt among many other bullock carts the owners of which were already sitting around on the ground cooking their suppers or bargaining for food at the little booths",
+      "prediction": "our party came to a hot and many other black cents the honest of which were the wardis standing round the ground the genuine separates a bargain on suffering and a little blood",
+      "substitutions": 19,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 33
+    },
+    {
+      "id": "8254-115543-0033",
+      "reference": "yes and how he orders every one about him",
+      "prediction": "yet in how he ordered his everyone about him",
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "8254-115543-0038",
+      "reference": "they are as bad as the beggars",
+      "prediction": "thans bannished bagers",
+      "substitutions": 3,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 7
+    },
+    {
+      "id": "8254-84205-0014",
+      "reference": "but we sha not my lad why not",
+      "prediction": "the weashant my lad my nat",
+      "substitutions": 4,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "8254-84205-0029",
+      "reference": "being shot at by fellows with bows and arrows sounds bad enough but there is not much risk here",
+      "prediction": "be shouted that fellow had both an hour is fancy but it is no such reckiership",
+      "substitutions": 14,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 19
+    },
+    {
+      "id": "8254-84205-0030",
+      "reference": "i do not know about that said chris anxiously",
+      "prediction": "ah no about that said christianity",
+      "substitutions": 3,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 9
+    },
+    {
+      "id": "8254-84205-0045",
+      "reference": "just then the doctor came into the shelter where the boys had been talking bringing with him wilton who had been shooting or rather trying to shoot for he had had no success and they too were talking earnestly about ways and means",
+      "prediction": "just then the doctor came to the shouter the voice having talked bring with an worthon levison bridge chance for a handless assistant lague you were coughing annissy outways ands",
+      "substitutions": 20,
+      "deletions": 13,
+      "insertions": 0,
+      "reference_words": 43
+    },
+    {
+      "id": "8254-84205-0051",
+      "reference": "they seem to me to be hatching up some dodge or another replied griggs",
+      "prediction": "the seemed me the 18th centurion pigeuc",
+      "substitutions": 6,
+      "deletions": 7,
+      "insertions": 0,
+      "reference_words": 14
+    },
+    {
+      "id": "8254-84205-0054",
+      "reference": "it is very evident that we may wait here till our stores are exhausted and be as far off the opportunity we seek as ever",
+      "prediction": "and narrow evident though nearly here chars dore thor thought it and be it far thou jeunesse 7",
+      "substitutions": 13,
+      "deletions": 7,
+      "insertions": 0,
+      "reference_words": 25
+    },
+    {
+      "id": "8254-84205-0073",
+      "reference": "starve nonsense",
+      "prediction": "sarma nonsense",
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 2
+    },
+    {
+      "id": "8288-274150-0000",
+      "reference": "and again when the artist following malicorne is advice was a little late in arriving and when saint aignan had been obliged to be absent for some time it was interesting to observe though no one witnessed them those moments of silence full of deep expression which united in one sigh 2 souls most disposed to understand each other and who by no means objected to the quiet meditation they enjoyed together",
+      "prediction": "and again when the ardus falling now and whitless though those moments of silence full of deep expression which nighted in one sight to silence moss disposed to understand each other and who by no means of jactitude the quite letter taste of each other begate",
+      "substitutions": 16,
+      "deletions": 28,
+      "insertions": 2,
+      "reference_words": 72
+    },
+    {
+      "id": "8288-274150-0001",
+      "reference": "in a word malicorne philosopher that he was though he knew it not had learned how to inspire the king with an appetite in the midst of plenty and with desire in the assurance of possession",
+      "prediction": "another word melancholy falls for that he was no he knew it no he learned how to spare the king with an appetite in the birth of plythe and with this vision and the ischronism of position",
+      "substitutions": 15,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 36
+    },
+    {
+      "id": "8288-274150-0002",
+      "reference": "in this manner therefore without leaving her room and having no confidante she was able to return to her apartment thus removing by her appearance a little tardy perhaps the suspicions of the most determined skeptics",
+      "prediction": "in this manner therefore without leaving her and having no confidant she laveld returned her apart thus removing by appoints a little arty perhaps the suspicions of the most determinate schematic",
+      "substitutions": 8,
+      "deletions": 5,
+      "insertions": 0,
+      "reference_words": 36
+    },
+    {
+      "id": "8288-274150-0003",
+      "reference": "but the door remained closed and neither saint aignan nor the painter appeared nor did the hangings even move",
+      "prediction": "at the door remain clothes and neither sight agnan no the panorama nor the handsome lum",
+      "substitutions": 9,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 19
+    },
+    {
+      "id": "8288-274150-0004",
+      "reference": "go then dearest love said the king but return quickly",
+      "prediction": "or then dear snuff said the king the dear tine cliffe",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 1,
+      "reference_words": 10
+    },
+    {
+      "id": "8288-274150-0005",
+      "reference": "no no not to day sire",
+      "prediction": "no no natata sah",
+      "substitutions": 2,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 6
+    },
+    {
+      "id": "8288-274150-0006",
+      "reference": "i knew but too well that you had not ceased to love me",
+      "prediction": "i knew but 2 well you had not seen me",
+      "substitutions": 2,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 13
+    },
+    {
+      "id": "8288-274150-0007",
+      "reference": "la valliere with a gesture partly of extreme terror and partly as if invoking a blessing attempted to speak but could not articulate one word",
+      "prediction": "the vowery with a gesture partly of extreme hare and partly as if invoking a blissing attempteds peak the knappetically one word",
+      "substitutions": 8,
+      "deletions": 3,
+      "insertions": 0,
+      "reference_words": 25
+    },
+    {
+      "id": "8288-274162-0006",
+      "reference": "raoul was already pale enough and he now began to turn his hat round and round in his hand",
+      "prediction": "rose our little paln off and he now began to turn his hat round in this hand",
+      "substitutions": 6,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 19
+    },
+    {
+      "id": "8288-274162-0022",
+      "reference": "if every one says so there must be some truth in it",
+      "prediction": "if every one says so there must be something it",
+      "substitutions": 1,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 12
+    },
+    {
+      "id": "8288-274162-0027",
+      "reference": "i tell you i love louise to distraction",
+      "prediction": "i tell you i love you the snatching",
+      "substitutions": 3,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 8
+    },
+    {
+      "id": "8288-274162-0030",
+      "reference": "i have completely lost my senses in the same way a 100 times in my life",
+      "prediction": "i have completely lost wissens in the same way a hunter time in my life",
+      "substitutions": 3,
+      "deletions": 1,
+      "insertions": 0,
+      "reference_words": 16
+    },
+    {
+      "id": "8288-274162-0035",
+      "reference": "i never complain as you know but as heaven and my father would never forgive me for blowing out my brains i will go and get the 1st person i meet to give me the information which you withhold i will tell him he lies and and you would kill him",
+      "prediction": "i never come asking you no but as heaven in my father would never forgive me for blinding out my brain i will go and give the 1st person i am to give the information which you withhold i will tell him his insanity and your accident",
+      "substitutions": 12,
+      "deletions": 4,
+      "insertions": 0,
+      "reference_words": 51
+    },
+    {
+      "id": "8288-274162-0060",
+      "reference": "and in point of fact why should i play with you as a cat does with a poor mouse",
+      "prediction": "and in fort of a fact lished i play with you as a captain is with a poor mouse",
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 0,
+      "reference_words": 19
+    },
+    {
+      "id": "8288-274162-0066",
+      "reference": "she said in the same tone of voice it is not i who am going to speak to him who then",
+      "prediction": "she said the same tone of wise it is not i who are glad to speak to you hodan",
+      "substitutions": 5,
+      "deletions": 2,
+      "insertions": 0,
+      "reference_words": 21
+    }
+  ],
+  "inference_seconds": 158.136393353343,
+  "generation_limit_hits": 9,
+  "generated_tokens": 16346
+}

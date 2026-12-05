@@ -1,0 +1,41 @@
+{
+  "train-clean-100/correct": {
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 959,
+    "deletions": 3344,
+    "insertions": 103,
+    "reference_words": 4661,
+    "wer": 0.9452907101480369,
+    "inference_seconds": 27.452741965651512,
+    "generation_limit_hits": 1,
+    "generated_tokens": 1959,
+    "correct_reference_words": 358
+  },
+  "dev-clean/correct": {
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 3041,
+    "deletions": 7118,
+    "insertions": 183,
+    "reference_words": 11076,
+    "wer": 0.9337305886601661,
+    "inference_seconds": 67.8825432062149,
+    "generation_limit_hits": 1,
+    "generated_tokens": 5560,
+    "correct_reference_words": 917
+  },
+  "dev-other/correct": {
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 3074,
+    "deletions": 5979,
+    "insertions": 361,
+    "reference_words": 9780,
+    "wer": 0.9625766871165644,
+    "inference_seconds": 72.8869008757174,
+    "generation_limit_hits": 3,
+    "generated_tokens": 5530,
+    "correct_reference_words": 727
+  }
+}

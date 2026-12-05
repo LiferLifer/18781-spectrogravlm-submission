@@ -1,0 +1,58 @@
+{
+  "dev-clean/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-zero-shot-full-bf16/evaluation/dev-clean/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-zero-shot-full-bf16/evaluation/dev-clean/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 2703,
+    "substitutions": 32639,
+    "deletions": 19585,
+    "insertions": 19637,
+    "reference_words": 54798,
+    "wer": 1.311379977371437,
+    "inference_seconds": 745.8614729978144,
+    "generation_limit_hits": 78,
+    "generated_tokens": 64018
+  },
+  "dev-other/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-zero-shot-full-bf16/evaluation/dev-other/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-zero-shot-full-bf16/evaluation/dev-other/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 2864,
+    "substitutions": 33506,
+    "deletions": 15412,
+    "insertions": 22462,
+    "reference_words": 51528,
+    "wer": 1.3852662630026393,
+    "inference_seconds": 743.8201156668365,
+    "generation_limit_hits": 86,
+    "generated_tokens": 68447
+  },
+  "test-clean/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-zero-shot-full-bf16/evaluation/test-clean/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-zero-shot-full-bf16/evaluation/test-clean/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 2620,
+    "substitutions": 32470,
+    "deletions": 17847,
+    "insertions": 16659,
+    "reference_words": 53027,
+    "wer": 1.263054670262319,
+    "inference_seconds": 695.0177197419107,
+    "generation_limit_hits": 63,
+    "generated_tokens": 60457
+  },
+  "test-other/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-zero-shot-full-bf16/evaluation/test-other/correct/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-zero-shot-full-bf16/evaluation/test-other/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 2939,
+    "substitutions": 33786,
+    "deletions": 16303,
+    "insertions": 28941,
+    "reference_words": 52882,
+    "wer": 1.49445936235392,
+    "inference_seconds": 942.186482578516,
+    "generation_limit_hits": 122,
+    "generated_tokens": 76697
+  }
+}

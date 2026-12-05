@@ -1,0 +1,1754 @@
+{
+  "normalizer": "whisper-en",
+  "top20": [
+    "a",
+    "and",
+    "as",
+    "for",
+    "had",
+    "he",
+    "her",
+    "his",
+    "i",
+    "in",
+    "is",
+    "it",
+    "not",
+    "of",
+    "that",
+    "the",
+    "to",
+    "was",
+    "with",
+    "you"
+  ],
+  "conditions": {
+    "initial-audio": {
+      "train-clean-100": {
+        "total": {
+          "utterances": 128,
+          "reference_words": 4661,
+          "correct_reference_words": 4510,
+          "substitutions": 140,
+          "deletions": 11,
+          "insertions": 21,
+          "output_words": 4671,
+          "outside_top20_reference_words": 3172,
+          "outside_top20_correct_reference_words": 3038,
+          "hit_generation_limit": 0,
+          "wer": 0.036901952370735895,
+          "correct_reference_word_fraction": 0.9676035185582493,
+          "outside_top20_match_fraction": 0.9577553593947037,
+          "mean_reference_words": 36.4140625,
+          "mean_output_words": 36.4921875,
+          "exact_transcripts": 54,
+          "unique_normalized_outputs": 128,
+          "utterances_with_outside_top20_match": 128,
+          "utterances_with_at_least_5_outside_top20_matches": 128
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 15,
+            "reference_words": 248,
+            "correct_reference_words": 228,
+            "substitutions": 20,
+            "deletions": 0,
+            "insertions": 2,
+            "output_words": 250,
+            "outside_top20_reference_words": 181,
+            "outside_top20_correct_reference_words": 164,
+            "hit_generation_limit": 0,
+            "wer": 0.08870967741935484,
+            "correct_reference_word_fraction": 0.9193548387096774,
+            "outside_top20_match_fraction": 0.9060773480662984,
+            "mean_reference_words": 16.533333333333335,
+            "mean_output_words": 16.666666666666668,
+            "exact_transcripts": 6,
+            "unique_normalized_outputs": 15,
+            "utterances_with_outside_top20_match": 15,
+            "utterances_with_at_least_5_outside_top20_matches": 15
+          },
+          "multiple": {
+            "utterances": 113,
+            "reference_words": 4413,
+            "correct_reference_words": 4282,
+            "substitutions": 120,
+            "deletions": 11,
+            "insertions": 19,
+            "output_words": 4421,
+            "outside_top20_reference_words": 2991,
+            "outside_top20_correct_reference_words": 2874,
+            "hit_generation_limit": 0,
+            "wer": 0.03399048266485384,
+            "correct_reference_word_fraction": 0.9703149784726943,
+            "outside_top20_match_fraction": 0.9608826479438315,
+            "mean_reference_words": 39.05309734513274,
+            "mean_output_words": 39.123893805309734,
+            "exact_transcripts": 48,
+            "unique_normalized_outputs": 113,
+            "utterances_with_outside_top20_match": 113,
+            "utterances_with_at_least_5_outside_top20_matches": 113
+          }
+        }
+      },
+      "dev-clean": {
+        "total": {
+          "utterances": 500,
+          "reference_words": 11076,
+          "correct_reference_words": 9700,
+          "substitutions": 796,
+          "deletions": 580,
+          "insertions": 103,
+          "output_words": 10599,
+          "outside_top20_reference_words": 7393,
+          "outside_top20_correct_reference_words": 6280,
+          "hit_generation_limit": 0,
+          "wer": 0.13353196099674972,
+          "correct_reference_word_fraction": 0.8757674250631997,
+          "outside_top20_match_fraction": 0.8494521844988503,
+          "mean_reference_words": 22.152,
+          "mean_output_words": 21.198,
+          "exact_transcripts": 146,
+          "unique_normalized_outputs": 500,
+          "utterances_with_outside_top20_match": 500,
+          "utterances_with_at_least_5_outside_top20_matches": 432
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 371,
+            "reference_words": 5627,
+            "correct_reference_words": 5171,
+            "substitutions": 412,
+            "deletions": 44,
+            "insertions": 55,
+            "output_words": 5638,
+            "outside_top20_reference_words": 3773,
+            "outside_top20_correct_reference_words": 3370,
+            "hit_generation_limit": 0,
+            "wer": 0.09081215567798116,
+            "correct_reference_word_fraction": 0.9189621467922516,
+            "outside_top20_match_fraction": 0.8931884442088524,
+            "mean_reference_words": 15.167115902964959,
+            "mean_output_words": 15.196765498652292,
+            "exact_transcripts": 140,
+            "unique_normalized_outputs": 371,
+            "utterances_with_outside_top20_match": 371,
+            "utterances_with_at_least_5_outside_top20_matches": 303
+          },
+          "multiple": {
+            "utterances": 129,
+            "reference_words": 5449,
+            "correct_reference_words": 4529,
+            "substitutions": 384,
+            "deletions": 536,
+            "insertions": 48,
+            "output_words": 4961,
+            "outside_top20_reference_words": 3620,
+            "outside_top20_correct_reference_words": 2910,
+            "hit_generation_limit": 0,
+            "wer": 0.17764727472930814,
+            "correct_reference_word_fraction": 0.8311616810423931,
+            "outside_top20_match_fraction": 0.8038674033149171,
+            "mean_reference_words": 42.24031007751938,
+            "mean_output_words": 38.457364341085274,
+            "exact_transcripts": 6,
+            "unique_normalized_outputs": 129,
+            "utterances_with_outside_top20_match": 129,
+            "utterances_with_at_least_5_outside_top20_matches": 129
+          }
+        }
+      },
+      "dev-other": {
+        "total": {
+          "utterances": 500,
+          "reference_words": 9780,
+          "correct_reference_words": 8104,
+          "substitutions": 1151,
+          "deletions": 525,
+          "insertions": 138,
+          "output_words": 9393,
+          "outside_top20_reference_words": 6565,
+          "outside_top20_correct_reference_words": 5192,
+          "hit_generation_limit": 0,
+          "wer": 0.18548057259713702,
+          "correct_reference_word_fraction": 0.8286298568507158,
+          "outside_top20_match_fraction": 0.7908606245239909,
+          "mean_reference_words": 19.56,
+          "mean_output_words": 18.786,
+          "exact_transcripts": 102,
+          "unique_normalized_outputs": 500,
+          "utterances_with_outside_top20_match": 497,
+          "utterances_with_at_least_5_outside_top20_matches": 417
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 404,
+            "reference_words": 5879,
+            "correct_reference_words": 5100,
+            "substitutions": 699,
+            "deletions": 80,
+            "insertions": 97,
+            "output_words": 5896,
+            "outside_top20_reference_words": 3961,
+            "outside_top20_correct_reference_words": 3293,
+            "hit_generation_limit": 0,
+            "wer": 0.14900493281170268,
+            "correct_reference_word_fraction": 0.8674944718489539,
+            "outside_top20_match_fraction": 0.8313557182529664,
+            "mean_reference_words": 14.551980198019802,
+            "mean_output_words": 14.594059405940595,
+            "exact_transcripts": 99,
+            "unique_normalized_outputs": 404,
+            "utterances_with_outside_top20_match": 401,
+            "utterances_with_at_least_5_outside_top20_matches": 321
+          },
+          "multiple": {
+            "utterances": 96,
+            "reference_words": 3901,
+            "correct_reference_words": 3004,
+            "substitutions": 452,
+            "deletions": 445,
+            "insertions": 41,
+            "output_words": 3497,
+            "outside_top20_reference_words": 2604,
+            "outside_top20_correct_reference_words": 1899,
+            "hit_generation_limit": 0,
+            "wer": 0.24045116636759806,
+            "correct_reference_word_fraction": 0.7700589592412203,
+            "outside_top20_match_fraction": 0.7292626728110599,
+            "mean_reference_words": 40.635416666666664,
+            "mean_output_words": 36.427083333333336,
+            "exact_transcripts": 3,
+            "unique_normalized_outputs": 96,
+            "utterances_with_outside_top20_match": 96,
+            "utterances_with_at_least_5_outside_top20_matches": 96
+          }
+        }
+      }
+    },
+    "previous-cached-image": {
+      "train-clean-100": {
+        "total": {
+          "utterances": 128,
+          "reference_words": 4661,
+          "correct_reference_words": 2148,
+          "substitutions": 2323,
+          "deletions": 190,
+          "insertions": 345,
+          "output_words": 4816,
+          "outside_top20_reference_words": 3172,
+          "outside_top20_correct_reference_words": 1172,
+          "hit_generation_limit": 0,
+          "wer": 0.6131731388114139,
+          "correct_reference_word_fraction": 0.4608453121647715,
+          "outside_top20_match_fraction": 0.3694829760403531,
+          "mean_reference_words": 36.4140625,
+          "mean_output_words": 37.625,
+          "exact_transcripts": 0,
+          "unique_normalized_outputs": 128,
+          "utterances_with_outside_top20_match": 128,
+          "utterances_with_at_least_5_outside_top20_matches": 110
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 15,
+            "reference_words": 248,
+            "correct_reference_words": 128,
+            "substitutions": 108,
+            "deletions": 12,
+            "insertions": 16,
+            "output_words": 252,
+            "outside_top20_reference_words": 181,
+            "outside_top20_correct_reference_words": 84,
+            "hit_generation_limit": 0,
+            "wer": 0.5483870967741935,
+            "correct_reference_word_fraction": 0.5161290322580645,
+            "outside_top20_match_fraction": 0.46408839779005523,
+            "mean_reference_words": 16.533333333333335,
+            "mean_output_words": 16.8,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 15,
+            "utterances_with_outside_top20_match": 15,
+            "utterances_with_at_least_5_outside_top20_matches": 9
+          },
+          "multiple": {
+            "utterances": 113,
+            "reference_words": 4413,
+            "correct_reference_words": 2020,
+            "substitutions": 2215,
+            "deletions": 178,
+            "insertions": 329,
+            "output_words": 4564,
+            "outside_top20_reference_words": 2991,
+            "outside_top20_correct_reference_words": 1088,
+            "hit_generation_limit": 0,
+            "wer": 0.6168139587582143,
+            "correct_reference_word_fraction": 0.4577384998866984,
+            "outside_top20_match_fraction": 0.36375794048813104,
+            "mean_reference_words": 39.05309734513274,
+            "mean_output_words": 40.389380530973455,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 113,
+            "utterances_with_outside_top20_match": 113,
+            "utterances_with_at_least_5_outside_top20_matches": 101
+          }
+        }
+      },
+      "dev-clean": {
+        "total": {
+          "utterances": 500,
+          "reference_words": 11076,
+          "correct_reference_words": 3938,
+          "substitutions": 6127,
+          "deletions": 1011,
+          "insertions": 1193,
+          "output_words": 11258,
+          "outside_top20_reference_words": 7393,
+          "outside_top20_correct_reference_words": 1921,
+          "hit_generation_limit": 2,
+          "wer": 0.7521668472372698,
+          "correct_reference_word_fraction": 0.3555435175153485,
+          "outside_top20_match_fraction": 0.25984038955768973,
+          "mean_reference_words": 22.152,
+          "mean_output_words": 22.516,
+          "exact_transcripts": 4,
+          "unique_normalized_outputs": 500,
+          "utterances_with_outside_top20_match": 431,
+          "utterances_with_at_least_5_outside_top20_matches": 179
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 371,
+            "reference_words": 5627,
+            "correct_reference_words": 2128,
+            "substitutions": 3227,
+            "deletions": 272,
+            "insertions": 525,
+            "output_words": 5880,
+            "outside_top20_reference_words": 3773,
+            "outside_top20_correct_reference_words": 1075,
+            "hit_generation_limit": 0,
+            "wer": 0.7151235116403056,
+            "correct_reference_word_fraction": 0.37817664830282566,
+            "outside_top20_match_fraction": 0.2849191624701829,
+            "mean_reference_words": 15.167115902964959,
+            "mean_output_words": 15.849056603773585,
+            "exact_transcripts": 4,
+            "unique_normalized_outputs": 371,
+            "utterances_with_outside_top20_match": 303,
+            "utterances_with_at_least_5_outside_top20_matches": 91
+          },
+          "multiple": {
+            "utterances": 129,
+            "reference_words": 5449,
+            "correct_reference_words": 1810,
+            "substitutions": 2900,
+            "deletions": 739,
+            "insertions": 668,
+            "output_words": 5378,
+            "outside_top20_reference_words": 3620,
+            "outside_top20_correct_reference_words": 846,
+            "hit_generation_limit": 2,
+            "wer": 0.7904202605982749,
+            "correct_reference_word_fraction": 0.33217104055790053,
+            "outside_top20_match_fraction": 0.23370165745856353,
+            "mean_reference_words": 42.24031007751938,
+            "mean_output_words": 41.689922480620154,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 129,
+            "utterances_with_outside_top20_match": 128,
+            "utterances_with_at_least_5_outside_top20_matches": 88
+          }
+        }
+      },
+      "dev-other": {
+        "total": {
+          "utterances": 500,
+          "reference_words": 9780,
+          "correct_reference_words": 2448,
+          "substitutions": 6480,
+          "deletions": 852,
+          "insertions": 1089,
+          "output_words": 10017,
+          "outside_top20_reference_words": 6565,
+          "outside_top20_correct_reference_words": 1103,
+          "hit_generation_limit": 4,
+          "wer": 0.8610429447852761,
+          "correct_reference_word_fraction": 0.25030674846625767,
+          "outside_top20_match_fraction": 0.16801218583396801,
+          "mean_reference_words": 19.56,
+          "mean_output_words": 20.034,
+          "exact_transcripts": 1,
+          "unique_normalized_outputs": 500,
+          "utterances_with_outside_top20_match": 382,
+          "utterances_with_at_least_5_outside_top20_matches": 67
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 404,
+            "reference_words": 5879,
+            "correct_reference_words": 1510,
+            "substitutions": 3988,
+            "deletions": 381,
+            "insertions": 521,
+            "output_words": 6019,
+            "outside_top20_reference_words": 3961,
+            "outside_top20_correct_reference_words": 703,
+            "hit_generation_limit": 0,
+            "wer": 0.8317741112434087,
+            "correct_reference_word_fraction": 0.25684640244939616,
+            "outside_top20_match_fraction": 0.17748043423377935,
+            "mean_reference_words": 14.551980198019802,
+            "mean_output_words": 14.898514851485148,
+            "exact_transcripts": 1,
+            "unique_normalized_outputs": 404,
+            "utterances_with_outside_top20_match": 290,
+            "utterances_with_at_least_5_outside_top20_matches": 32
+          },
+          "multiple": {
+            "utterances": 96,
+            "reference_words": 3901,
+            "correct_reference_words": 938,
+            "substitutions": 2492,
+            "deletions": 471,
+            "insertions": 568,
+            "output_words": 3998,
+            "outside_top20_reference_words": 2604,
+            "outside_top20_correct_reference_words": 400,
+            "hit_generation_limit": 4,
+            "wer": 0.9051525249935913,
+            "correct_reference_word_fraction": 0.24045116636759806,
+            "outside_top20_match_fraction": 0.15360983102918588,
+            "mean_reference_words": 40.635416666666664,
+            "mean_output_words": 41.645833333333336,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 96,
+            "utterances_with_outside_top20_match": 92,
+            "utterances_with_at_least_5_outside_top20_matches": 35
+          }
+        }
+      }
+    },
+    "initial-image": {
+      "train-clean-100": {
+        "total": {
+          "utterances": 128,
+          "reference_words": 4661,
+          "correct_reference_words": 2139,
+          "substitutions": 2370,
+          "deletions": 152,
+          "insertions": 372,
+          "output_words": 4881,
+          "outside_top20_reference_words": 3172,
+          "outside_top20_correct_reference_words": 1182,
+          "hit_generation_limit": 0,
+          "wer": 0.6208968032611027,
+          "correct_reference_word_fraction": 0.4589143960523493,
+          "outside_top20_match_fraction": 0.37263556116015134,
+          "mean_reference_words": 36.4140625,
+          "mean_output_words": 38.1328125,
+          "exact_transcripts": 0,
+          "unique_normalized_outputs": 128,
+          "utterances_with_outside_top20_match": 128,
+          "utterances_with_at_least_5_outside_top20_matches": 108
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 15,
+            "reference_words": 248,
+            "correct_reference_words": 119,
+            "substitutions": 119,
+            "deletions": 10,
+            "insertions": 13,
+            "output_words": 251,
+            "outside_top20_reference_words": 181,
+            "outside_top20_correct_reference_words": 78,
+            "hit_generation_limit": 0,
+            "wer": 0.5725806451612904,
+            "correct_reference_word_fraction": 0.4798387096774194,
+            "outside_top20_match_fraction": 0.430939226519337,
+            "mean_reference_words": 16.533333333333335,
+            "mean_output_words": 16.733333333333334,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 15,
+            "utterances_with_outside_top20_match": 15,
+            "utterances_with_at_least_5_outside_top20_matches": 7
+          },
+          "multiple": {
+            "utterances": 113,
+            "reference_words": 4413,
+            "correct_reference_words": 2020,
+            "substitutions": 2251,
+            "deletions": 142,
+            "insertions": 359,
+            "output_words": 4630,
+            "outside_top20_reference_words": 2991,
+            "outside_top20_correct_reference_words": 1104,
+            "hit_generation_limit": 0,
+            "wer": 0.6236120552911851,
+            "correct_reference_word_fraction": 0.4577384998866984,
+            "outside_top20_match_fraction": 0.3691073219658977,
+            "mean_reference_words": 39.05309734513274,
+            "mean_output_words": 40.97345132743363,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 113,
+            "utterances_with_outside_top20_match": 113,
+            "utterances_with_at_least_5_outside_top20_matches": 101
+          }
+        },
+        "features": {
+          "teacher_feature_mse": 0.3468144915532321,
+          "teacher_feature_cosine": 0.8059631618671119
+        }
+      },
+      "dev-clean": {
+        "total": {
+          "utterances": 500,
+          "reference_words": 11076,
+          "correct_reference_words": 3863,
+          "substitutions": 6186,
+          "deletions": 1027,
+          "insertions": 1190,
+          "output_words": 11239,
+          "outside_top20_reference_words": 7393,
+          "outside_top20_correct_reference_words": 1869,
+          "hit_generation_limit": 2,
+          "wer": 0.758667388949079,
+          "correct_reference_word_fraction": 0.34877211989888046,
+          "outside_top20_match_fraction": 0.2528067090491005,
+          "mean_reference_words": 22.152,
+          "mean_output_words": 22.478,
+          "exact_transcripts": 4,
+          "unique_normalized_outputs": 500,
+          "utterances_with_outside_top20_match": 431,
+          "utterances_with_at_least_5_outside_top20_matches": 166
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 371,
+            "reference_words": 5627,
+            "correct_reference_words": 2103,
+            "substitutions": 3242,
+            "deletions": 282,
+            "insertions": 507,
+            "output_words": 5852,
+            "outside_top20_reference_words": 3773,
+            "outside_top20_correct_reference_words": 1047,
+            "hit_generation_limit": 0,
+            "wer": 0.7163675137728808,
+            "correct_reference_word_fraction": 0.3737337835436289,
+            "outside_top20_match_fraction": 0.27749801219188974,
+            "mean_reference_words": 15.167115902964959,
+            "mean_output_words": 15.773584905660377,
+            "exact_transcripts": 4,
+            "unique_normalized_outputs": 371,
+            "utterances_with_outside_top20_match": 304,
+            "utterances_with_at_least_5_outside_top20_matches": 84
+          },
+          "multiple": {
+            "utterances": 129,
+            "reference_words": 5449,
+            "correct_reference_words": 1760,
+            "substitutions": 2944,
+            "deletions": 745,
+            "insertions": 683,
+            "output_words": 5387,
+            "outside_top20_reference_words": 3620,
+            "outside_top20_correct_reference_words": 822,
+            "hit_generation_limit": 2,
+            "wer": 0.8023490548724537,
+            "correct_reference_word_fraction": 0.3229950449623784,
+            "outside_top20_match_fraction": 0.22707182320441988,
+            "mean_reference_words": 42.24031007751938,
+            "mean_output_words": 41.75968992248062,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 129,
+            "utterances_with_outside_top20_match": 127,
+            "utterances_with_at_least_5_outside_top20_matches": 82
+          }
+        },
+        "features": {
+          "teacher_feature_mse": 0.35367695343494415,
+          "teacher_feature_cosine": 0.8014207326173782
+        }
+      },
+      "dev-other": {
+        "total": {
+          "utterances": 500,
+          "reference_words": 9780,
+          "correct_reference_words": 2443,
+          "substitutions": 6480,
+          "deletions": 857,
+          "insertions": 974,
+          "output_words": 9897,
+          "outside_top20_reference_words": 6565,
+          "outside_top20_correct_reference_words": 1109,
+          "hit_generation_limit": 2,
+          "wer": 0.8497955010224949,
+          "correct_reference_word_fraction": 0.2497955010224949,
+          "outside_top20_match_fraction": 0.16892612338156893,
+          "mean_reference_words": 19.56,
+          "mean_output_words": 19.794,
+          "exact_transcripts": 1,
+          "unique_normalized_outputs": 500,
+          "utterances_with_outside_top20_match": 383,
+          "utterances_with_at_least_5_outside_top20_matches": 69
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 404,
+            "reference_words": 5879,
+            "correct_reference_words": 1526,
+            "substitutions": 3951,
+            "deletions": 402,
+            "insertions": 543,
+            "output_words": 6020,
+            "outside_top20_reference_words": 3961,
+            "outside_top20_correct_reference_words": 721,
+            "hit_generation_limit": 0,
+            "wer": 0.8327946929749958,
+            "correct_reference_word_fraction": 0.2595679537336282,
+            "outside_top20_match_fraction": 0.18202474122696288,
+            "mean_reference_words": 14.551980198019802,
+            "mean_output_words": 14.900990099009901,
+            "exact_transcripts": 1,
+            "unique_normalized_outputs": 404,
+            "utterances_with_outside_top20_match": 291,
+            "utterances_with_at_least_5_outside_top20_matches": 35
+          },
+          "multiple": {
+            "utterances": 96,
+            "reference_words": 3901,
+            "correct_reference_words": 917,
+            "substitutions": 2529,
+            "deletions": 455,
+            "insertions": 431,
+            "output_words": 3877,
+            "outside_top20_reference_words": 2604,
+            "outside_top20_correct_reference_words": 388,
+            "hit_generation_limit": 2,
+            "wer": 0.8754165598564471,
+            "correct_reference_word_fraction": 0.23506793129966674,
+            "outside_top20_match_fraction": 0.1490015360983103,
+            "mean_reference_words": 40.635416666666664,
+            "mean_output_words": 40.385416666666664,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 96,
+            "utterances_with_outside_top20_match": 92,
+            "utterances_with_at_least_5_outside_top20_matches": 34
+          }
+        },
+        "features": {
+          "teacher_feature_mse": 0.3779313935637474,
+          "teacher_feature_cosine": 0.7862434900999069
+        }
+      }
+    },
+    "audio-reader": {
+      "train-clean-100": {
+        "total": {
+          "utterances": 128,
+          "reference_words": 4661,
+          "correct_reference_words": 4583,
+          "substitutions": 71,
+          "deletions": 7,
+          "insertions": 11,
+          "output_words": 4665,
+          "outside_top20_reference_words": 3172,
+          "outside_top20_correct_reference_words": 3102,
+          "hit_generation_limit": 0,
+          "wer": 0.01909461488950869,
+          "correct_reference_word_fraction": 0.9832653936923407,
+          "outside_top20_match_fraction": 0.9779319041614124,
+          "mean_reference_words": 36.4140625,
+          "mean_output_words": 36.4453125,
+          "exact_transcripts": 92,
+          "unique_normalized_outputs": 128,
+          "utterances_with_outside_top20_match": 128,
+          "utterances_with_at_least_5_outside_top20_matches": 128
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 15,
+            "reference_words": 248,
+            "correct_reference_words": 235,
+            "substitutions": 13,
+            "deletions": 0,
+            "insertions": 0,
+            "output_words": 248,
+            "outside_top20_reference_words": 181,
+            "outside_top20_correct_reference_words": 169,
+            "hit_generation_limit": 0,
+            "wer": 0.05241935483870968,
+            "correct_reference_word_fraction": 0.9475806451612904,
+            "outside_top20_match_fraction": 0.9337016574585635,
+            "mean_reference_words": 16.533333333333335,
+            "mean_output_words": 16.533333333333335,
+            "exact_transcripts": 14,
+            "unique_normalized_outputs": 15,
+            "utterances_with_outside_top20_match": 15,
+            "utterances_with_at_least_5_outside_top20_matches": 15
+          },
+          "multiple": {
+            "utterances": 113,
+            "reference_words": 4413,
+            "correct_reference_words": 4348,
+            "substitutions": 58,
+            "deletions": 7,
+            "insertions": 11,
+            "output_words": 4417,
+            "outside_top20_reference_words": 2991,
+            "outside_top20_correct_reference_words": 2933,
+            "hit_generation_limit": 0,
+            "wer": 0.017221844550192614,
+            "correct_reference_word_fraction": 0.98527079084523,
+            "outside_top20_match_fraction": 0.980608492143096,
+            "mean_reference_words": 39.05309734513274,
+            "mean_output_words": 39.08849557522124,
+            "exact_transcripts": 78,
+            "unique_normalized_outputs": 113,
+            "utterances_with_outside_top20_match": 113,
+            "utterances_with_at_least_5_outside_top20_matches": 113
+          }
+        }
+      },
+      "dev-clean": {
+        "total": {
+          "utterances": 500,
+          "reference_words": 11076,
+          "correct_reference_words": 9752,
+          "substitutions": 716,
+          "deletions": 608,
+          "insertions": 91,
+          "output_words": 10559,
+          "outside_top20_reference_words": 7393,
+          "outside_top20_correct_reference_words": 6340,
+          "hit_generation_limit": 0,
+          "wer": 0.12775370169736366,
+          "correct_reference_word_fraction": 0.8804622607439508,
+          "outside_top20_match_fraction": 0.8575679697010686,
+          "mean_reference_words": 22.152,
+          "mean_output_words": 21.118,
+          "exact_transcripts": 165,
+          "unique_normalized_outputs": 500,
+          "utterances_with_outside_top20_match": 500,
+          "utterances_with_at_least_5_outside_top20_matches": 436
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 371,
+            "reference_words": 5627,
+            "correct_reference_words": 5206,
+            "substitutions": 377,
+            "deletions": 44,
+            "insertions": 38,
+            "output_words": 5621,
+            "outside_top20_reference_words": 3773,
+            "outside_top20_correct_reference_words": 3402,
+            "hit_generation_limit": 0,
+            "wer": 0.08157099697885196,
+            "correct_reference_word_fraction": 0.9251821574551271,
+            "outside_top20_match_fraction": 0.9016697588126159,
+            "mean_reference_words": 15.167115902964959,
+            "mean_output_words": 15.150943396226415,
+            "exact_transcripts": 156,
+            "unique_normalized_outputs": 371,
+            "utterances_with_outside_top20_match": 371,
+            "utterances_with_at_least_5_outside_top20_matches": 307
+          },
+          "multiple": {
+            "utterances": 129,
+            "reference_words": 5449,
+            "correct_reference_words": 4546,
+            "substitutions": 339,
+            "deletions": 564,
+            "insertions": 53,
+            "output_words": 4938,
+            "outside_top20_reference_words": 3620,
+            "outside_top20_correct_reference_words": 2938,
+            "hit_generation_limit": 0,
+            "wer": 0.17544503578638282,
+            "correct_reference_word_fraction": 0.8342815195448706,
+            "outside_top20_match_fraction": 0.8116022099447514,
+            "mean_reference_words": 42.24031007751938,
+            "mean_output_words": 38.27906976744186,
+            "exact_transcripts": 9,
+            "unique_normalized_outputs": 129,
+            "utterances_with_outside_top20_match": 129,
+            "utterances_with_at_least_5_outside_top20_matches": 129
+          }
+        }
+      },
+      "dev-other": {
+        "total": {
+          "utterances": 500,
+          "reference_words": 9780,
+          "correct_reference_words": 8143,
+          "substitutions": 1117,
+          "deletions": 520,
+          "insertions": 150,
+          "output_words": 9410,
+          "outside_top20_reference_words": 6565,
+          "outside_top20_correct_reference_words": 5234,
+          "hit_generation_limit": 0,
+          "wer": 0.182719836400818,
+          "correct_reference_word_fraction": 0.8326175869120654,
+          "outside_top20_match_fraction": 0.7972581873571972,
+          "mean_reference_words": 19.56,
+          "mean_output_words": 18.82,
+          "exact_transcripts": 108,
+          "unique_normalized_outputs": 500,
+          "utterances_with_outside_top20_match": 498,
+          "utterances_with_at_least_5_outside_top20_matches": 425
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 404,
+            "reference_words": 5879,
+            "correct_reference_words": 5128,
+            "substitutions": 673,
+            "deletions": 78,
+            "insertions": 101,
+            "output_words": 5902,
+            "outside_top20_reference_words": 3961,
+            "outside_top20_correct_reference_words": 3322,
+            "hit_generation_limit": 0,
+            "wer": 0.14492260588535466,
+            "correct_reference_word_fraction": 0.87225718659636,
+            "outside_top20_match_fraction": 0.8386771017419844,
+            "mean_reference_words": 14.551980198019802,
+            "mean_output_words": 14.608910891089108,
+            "exact_transcripts": 104,
+            "unique_normalized_outputs": 404,
+            "utterances_with_outside_top20_match": 402,
+            "utterances_with_at_least_5_outside_top20_matches": 329
+          },
+          "multiple": {
+            "utterances": 96,
+            "reference_words": 3901,
+            "correct_reference_words": 3015,
+            "substitutions": 444,
+            "deletions": 442,
+            "insertions": 49,
+            "output_words": 3508,
+            "outside_top20_reference_words": 2604,
+            "outside_top20_correct_reference_words": 1912,
+            "hit_generation_limit": 0,
+            "wer": 0.239682132786465,
+            "correct_reference_word_fraction": 0.772878749038708,
+            "outside_top20_match_fraction": 0.7342549923195084,
+            "mean_reference_words": 40.635416666666664,
+            "mean_output_words": 36.541666666666664,
+            "exact_transcripts": 4,
+            "unique_normalized_outputs": 96,
+            "utterances_with_outside_top20_match": 96,
+            "utterances_with_at_least_5_outside_top20_matches": 96
+          }
+        }
+      }
+    },
+    "image-reader": {
+      "train-clean-100": {
+        "total": {
+          "utterances": 128,
+          "reference_words": 4661,
+          "correct_reference_words": 2545,
+          "substitutions": 1955,
+          "deletions": 161,
+          "insertions": 287,
+          "output_words": 4787,
+          "outside_top20_reference_words": 3172,
+          "outside_top20_correct_reference_words": 1507,
+          "hit_generation_limit": 0,
+          "wer": 0.5155546020167346,
+          "correct_reference_word_fraction": 0.5460201673460631,
+          "outside_top20_match_fraction": 0.47509457755359397,
+          "mean_reference_words": 36.4140625,
+          "mean_output_words": 37.3984375,
+          "exact_transcripts": 3,
+          "unique_normalized_outputs": 128,
+          "utterances_with_outside_top20_match": 127,
+          "utterances_with_at_least_5_outside_top20_matches": 115
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 15,
+            "reference_words": 248,
+            "correct_reference_words": 153,
+            "substitutions": 82,
+            "deletions": 13,
+            "insertions": 6,
+            "output_words": 241,
+            "outside_top20_reference_words": 181,
+            "outside_top20_correct_reference_words": 105,
+            "hit_generation_limit": 0,
+            "wer": 0.40725806451612906,
+            "correct_reference_word_fraction": 0.6169354838709677,
+            "outside_top20_match_fraction": 0.580110497237569,
+            "mean_reference_words": 16.533333333333335,
+            "mean_output_words": 16.066666666666666,
+            "exact_transcripts": 3,
+            "unique_normalized_outputs": 15,
+            "utterances_with_outside_top20_match": 14,
+            "utterances_with_at_least_5_outside_top20_matches": 11
+          },
+          "multiple": {
+            "utterances": 113,
+            "reference_words": 4413,
+            "correct_reference_words": 2392,
+            "substitutions": 1873,
+            "deletions": 148,
+            "insertions": 281,
+            "output_words": 4546,
+            "outside_top20_reference_words": 2991,
+            "outside_top20_correct_reference_words": 1402,
+            "hit_generation_limit": 0,
+            "wer": 0.5216406072966236,
+            "correct_reference_word_fraction": 0.542034896895536,
+            "outside_top20_match_fraction": 0.46873955198930123,
+            "mean_reference_words": 39.05309734513274,
+            "mean_output_words": 40.230088495575224,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 113,
+            "utterances_with_outside_top20_match": 113,
+            "utterances_with_at_least_5_outside_top20_matches": 104
+          }
+        },
+        "features": {
+          "teacher_feature_mse": 0.3468144915532321,
+          "teacher_feature_cosine": 0.8059631618671119
+        }
+      },
+      "dev-clean": {
+        "total": {
+          "utterances": 500,
+          "reference_words": 11076,
+          "correct_reference_words": 4199,
+          "substitutions": 5826,
+          "deletions": 1051,
+          "insertions": 908,
+          "output_words": 10933,
+          "outside_top20_reference_words": 7393,
+          "outside_top20_correct_reference_words": 2128,
+          "hit_generation_limit": 2,
+          "wer": 0.7028710725893824,
+          "correct_reference_word_fraction": 0.37910798122065725,
+          "outside_top20_match_fraction": 0.2878398485053429,
+          "mean_reference_words": 22.152,
+          "mean_output_words": 21.866,
+          "exact_transcripts": 6,
+          "unique_normalized_outputs": 500,
+          "utterances_with_outside_top20_match": 442,
+          "utterances_with_at_least_5_outside_top20_matches": 205
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 371,
+            "reference_words": 5627,
+            "correct_reference_words": 2237,
+            "substitutions": 3093,
+            "deletions": 297,
+            "insertions": 550,
+            "output_words": 5880,
+            "outside_top20_reference_words": 3773,
+            "outside_top20_correct_reference_words": 1166,
+            "hit_generation_limit": 1,
+            "wer": 0.7001954860494046,
+            "correct_reference_word_fraction": 0.3975475386529234,
+            "outside_top20_match_fraction": 0.30903790087463556,
+            "mean_reference_words": 15.167115902964959,
+            "mean_output_words": 15.849056603773585,
+            "exact_transcripts": 6,
+            "unique_normalized_outputs": 371,
+            "utterances_with_outside_top20_match": 313,
+            "utterances_with_at_least_5_outside_top20_matches": 102
+          },
+          "multiple": {
+            "utterances": 129,
+            "reference_words": 5449,
+            "correct_reference_words": 1962,
+            "substitutions": 2733,
+            "deletions": 754,
+            "insertions": 358,
+            "output_words": 5053,
+            "outside_top20_reference_words": 3620,
+            "outside_top20_correct_reference_words": 962,
+            "hit_generation_limit": 1,
+            "wer": 0.7056340612956505,
+            "correct_reference_word_fraction": 0.36006606716828776,
+            "outside_top20_match_fraction": 0.26574585635359116,
+            "mean_reference_words": 42.24031007751938,
+            "mean_output_words": 39.17054263565891,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 129,
+            "utterances_with_outside_top20_match": 129,
+            "utterances_with_at_least_5_outside_top20_matches": 103
+          }
+        },
+        "features": {
+          "teacher_feature_mse": 0.35367695343494415,
+          "teacher_feature_cosine": 0.8014207326173782
+        }
+      },
+      "dev-other": {
+        "total": {
+          "utterances": 500,
+          "reference_words": 9780,
+          "correct_reference_words": 2604,
+          "substitutions": 6214,
+          "deletions": 962,
+          "insertions": 926,
+          "output_words": 9744,
+          "outside_top20_reference_words": 6565,
+          "outside_top20_correct_reference_words": 1240,
+          "hit_generation_limit": 1,
+          "wer": 0.8284253578732106,
+          "correct_reference_word_fraction": 0.26625766871165646,
+          "outside_top20_match_fraction": 0.18888042650418888,
+          "mean_reference_words": 19.56,
+          "mean_output_words": 19.488,
+          "exact_transcripts": 1,
+          "unique_normalized_outputs": 500,
+          "utterances_with_outside_top20_match": 404,
+          "utterances_with_at_least_5_outside_top20_matches": 81
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 404,
+            "reference_words": 5879,
+            "correct_reference_words": 1587,
+            "substitutions": 3888,
+            "deletions": 404,
+            "insertions": 603,
+            "output_words": 6078,
+            "outside_top20_reference_words": 3961,
+            "outside_top20_correct_reference_words": 778,
+            "hit_generation_limit": 1,
+            "wer": 0.8326245960197313,
+            "correct_reference_word_fraction": 0.2699438680047627,
+            "outside_top20_match_fraction": 0.19641504670537743,
+            "mean_reference_words": 14.551980198019802,
+            "mean_output_words": 15.044554455445544,
+            "exact_transcripts": 1,
+            "unique_normalized_outputs": 404,
+            "utterances_with_outside_top20_match": 309,
+            "utterances_with_at_least_5_outside_top20_matches": 40
+          },
+          "multiple": {
+            "utterances": 96,
+            "reference_words": 3901,
+            "correct_reference_words": 1017,
+            "substitutions": 2326,
+            "deletions": 558,
+            "insertions": 323,
+            "output_words": 3666,
+            "outside_top20_reference_words": 2604,
+            "outside_top20_correct_reference_words": 462,
+            "hit_generation_limit": 0,
+            "wer": 0.8220968982312228,
+            "correct_reference_word_fraction": 0.2607023840041015,
+            "outside_top20_match_fraction": 0.1774193548387097,
+            "mean_reference_words": 40.635416666666664,
+            "mean_output_words": 38.1875,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 96,
+            "utterances_with_outside_top20_match": 95,
+            "utterances_with_at_least_5_outside_top20_matches": 41
+          }
+        },
+        "features": {
+          "teacher_feature_mse": 0.3779313935637474,
+          "teacher_feature_cosine": 0.7862434900999069
+        }
+      }
+    },
+    "visual-distillation": {
+      "train-clean-100": {
+        "total": {
+          "utterances": 128,
+          "reference_words": 4661,
+          "correct_reference_words": 2277,
+          "substitutions": 2229,
+          "deletions": 155,
+          "insertions": 455,
+          "output_words": 4961,
+          "outside_top20_reference_words": 3172,
+          "outside_top20_correct_reference_words": 1298,
+          "hit_generation_limit": 1,
+          "wer": 0.6090967603518558,
+          "correct_reference_word_fraction": 0.4885217764428234,
+          "outside_top20_match_fraction": 0.40920554854981084,
+          "mean_reference_words": 36.4140625,
+          "mean_output_words": 38.7578125,
+          "exact_transcripts": 1,
+          "unique_normalized_outputs": 128,
+          "utterances_with_outside_top20_match": 128,
+          "utterances_with_at_least_5_outside_top20_matches": 110
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 15,
+            "reference_words": 248,
+            "correct_reference_words": 122,
+            "substitutions": 119,
+            "deletions": 7,
+            "insertions": 121,
+            "output_words": 362,
+            "outside_top20_reference_words": 181,
+            "outside_top20_correct_reference_words": 77,
+            "hit_generation_limit": 1,
+            "wer": 0.9959677419354839,
+            "correct_reference_word_fraction": 0.49193548387096775,
+            "outside_top20_match_fraction": 0.425414364640884,
+            "mean_reference_words": 16.533333333333335,
+            "mean_output_words": 24.133333333333333,
+            "exact_transcripts": 1,
+            "unique_normalized_outputs": 15,
+            "utterances_with_outside_top20_match": 15,
+            "utterances_with_at_least_5_outside_top20_matches": 6
+          },
+          "multiple": {
+            "utterances": 113,
+            "reference_words": 4413,
+            "correct_reference_words": 2155,
+            "substitutions": 2110,
+            "deletions": 148,
+            "insertions": 334,
+            "output_words": 4599,
+            "outside_top20_reference_words": 2991,
+            "outside_top20_correct_reference_words": 1221,
+            "hit_generation_limit": 0,
+            "wer": 0.5873555404486743,
+            "correct_reference_word_fraction": 0.4883299342850668,
+            "outside_top20_match_fraction": 0.4082246740220662,
+            "mean_reference_words": 39.05309734513274,
+            "mean_output_words": 40.69911504424779,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 113,
+            "utterances_with_outside_top20_match": 113,
+            "utterances_with_at_least_5_outside_top20_matches": 104
+          }
+        },
+        "features": {
+          "teacher_feature_mse": 0.34176810807548463,
+          "teacher_feature_cosine": 0.8090801192447543
+        }
+      },
+      "dev-clean": {
+        "total": {
+          "utterances": 500,
+          "reference_words": 11076,
+          "correct_reference_words": 4050,
+          "substitutions": 6068,
+          "deletions": 958,
+          "insertions": 1121,
+          "output_words": 11239,
+          "outside_top20_reference_words": 7393,
+          "outside_top20_correct_reference_words": 1964,
+          "hit_generation_limit": 3,
+          "wer": 0.7355543517515348,
+          "correct_reference_word_fraction": 0.3656554712892741,
+          "outside_top20_match_fraction": 0.2656567022859462,
+          "mean_reference_words": 22.152,
+          "mean_output_words": 22.478,
+          "exact_transcripts": 3,
+          "unique_normalized_outputs": 500,
+          "utterances_with_outside_top20_match": 436,
+          "utterances_with_at_least_5_outside_top20_matches": 175
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 371,
+            "reference_words": 5627,
+            "correct_reference_words": 2199,
+            "substitutions": 3151,
+            "deletions": 277,
+            "insertions": 584,
+            "output_words": 5934,
+            "outside_top20_reference_words": 3773,
+            "outside_top20_correct_reference_words": 1111,
+            "hit_generation_limit": 1,
+            "wer": 0.7129909365558912,
+            "correct_reference_word_fraction": 0.39079438421894436,
+            "outside_top20_match_fraction": 0.2944606413994169,
+            "mean_reference_words": 15.167115902964959,
+            "mean_output_words": 15.994609164420485,
+            "exact_transcripts": 3,
+            "unique_normalized_outputs": 371,
+            "utterances_with_outside_top20_match": 307,
+            "utterances_with_at_least_5_outside_top20_matches": 88
+          },
+          "multiple": {
+            "utterances": 129,
+            "reference_words": 5449,
+            "correct_reference_words": 1851,
+            "substitutions": 2917,
+            "deletions": 681,
+            "insertions": 537,
+            "output_words": 5305,
+            "outside_top20_reference_words": 3620,
+            "outside_top20_correct_reference_words": 853,
+            "hit_generation_limit": 2,
+            "wer": 0.7588548357496788,
+            "correct_reference_word_fraction": 0.33969535694622865,
+            "outside_top20_match_fraction": 0.2356353591160221,
+            "mean_reference_words": 42.24031007751938,
+            "mean_output_words": 41.12403100775194,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 129,
+            "utterances_with_outside_top20_match": 129,
+            "utterances_with_at_least_5_outside_top20_matches": 87
+          }
+        },
+        "features": {
+          "teacher_feature_mse": 0.34939355397224425,
+          "teacher_feature_cosine": 0.8040855482816697
+        }
+      },
+      "dev-other": {
+        "total": {
+          "utterances": 500,
+          "reference_words": 9780,
+          "correct_reference_words": 2587,
+          "substitutions": 6322,
+          "deletions": 871,
+          "insertions": 1092,
+          "output_words": 10001,
+          "outside_top20_reference_words": 6565,
+          "outside_top20_correct_reference_words": 1174,
+          "hit_generation_limit": 4,
+          "wer": 0.8471370143149284,
+          "correct_reference_word_fraction": 0.264519427402863,
+          "outside_top20_match_fraction": 0.17882711348057884,
+          "mean_reference_words": 19.56,
+          "mean_output_words": 20.002,
+          "exact_transcripts": 1,
+          "unique_normalized_outputs": 500,
+          "utterances_with_outside_top20_match": 392,
+          "utterances_with_at_least_5_outside_top20_matches": 80
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 404,
+            "reference_words": 5879,
+            "correct_reference_words": 1633,
+            "substitutions": 3898,
+            "deletions": 348,
+            "insertions": 650,
+            "output_words": 6181,
+            "outside_top20_reference_words": 3961,
+            "outside_top20_correct_reference_words": 763,
+            "hit_generation_limit": 1,
+            "wer": 0.8327946929749958,
+            "correct_reference_word_fraction": 0.27776832794692974,
+            "outside_top20_match_fraction": 0.19262812421105782,
+            "mean_reference_words": 14.551980198019802,
+            "mean_output_words": 15.299504950495049,
+            "exact_transcripts": 1,
+            "unique_normalized_outputs": 404,
+            "utterances_with_outside_top20_match": 303,
+            "utterances_with_at_least_5_outside_top20_matches": 38
+          },
+          "multiple": {
+            "utterances": 96,
+            "reference_words": 3901,
+            "correct_reference_words": 954,
+            "substitutions": 2424,
+            "deletions": 523,
+            "insertions": 442,
+            "output_words": 3820,
+            "outside_top20_reference_words": 2604,
+            "outside_top20_correct_reference_words": 411,
+            "hit_generation_limit": 3,
+            "wer": 0.8687516021532941,
+            "correct_reference_word_fraction": 0.24455267880030762,
+            "outside_top20_match_fraction": 0.1578341013824885,
+            "mean_reference_words": 40.635416666666664,
+            "mean_output_words": 39.791666666666664,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 96,
+            "utterances_with_outside_top20_match": 89,
+            "utterances_with_at_least_5_outside_top20_matches": 42
+          }
+        },
+        "features": {
+          "teacher_feature_mse": 0.3742185863256454,
+          "teacher_feature_cosine": 0.7886052544116974
+        }
+      }
+    },
+    "joint-transfer": {
+      "train-clean-100": {
+        "total": {
+          "utterances": 128,
+          "reference_words": 4661,
+          "correct_reference_words": 2770,
+          "substitutions": 1743,
+          "deletions": 148,
+          "insertions": 243,
+          "output_words": 4756,
+          "outside_top20_reference_words": 3172,
+          "outside_top20_correct_reference_words": 1672,
+          "hit_generation_limit": 0,
+          "wer": 0.45784166487878136,
+          "correct_reference_word_fraction": 0.5942930701566187,
+          "outside_top20_match_fraction": 0.5271122320302648,
+          "mean_reference_words": 36.4140625,
+          "mean_output_words": 37.15625,
+          "exact_transcripts": 3,
+          "unique_normalized_outputs": 128,
+          "utterances_with_outside_top20_match": 128,
+          "utterances_with_at_least_5_outside_top20_matches": 121
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 15,
+            "reference_words": 248,
+            "correct_reference_words": 156,
+            "substitutions": 82,
+            "deletions": 10,
+            "insertions": 5,
+            "output_words": 243,
+            "outside_top20_reference_words": 181,
+            "outside_top20_correct_reference_words": 105,
+            "hit_generation_limit": 0,
+            "wer": 0.3911290322580645,
+            "correct_reference_word_fraction": 0.6290322580645161,
+            "outside_top20_match_fraction": 0.580110497237569,
+            "mean_reference_words": 16.533333333333335,
+            "mean_output_words": 16.2,
+            "exact_transcripts": 3,
+            "unique_normalized_outputs": 15,
+            "utterances_with_outside_top20_match": 15,
+            "utterances_with_at_least_5_outside_top20_matches": 10
+          },
+          "multiple": {
+            "utterances": 113,
+            "reference_words": 4413,
+            "correct_reference_words": 2614,
+            "substitutions": 1661,
+            "deletions": 138,
+            "insertions": 238,
+            "output_words": 4513,
+            "outside_top20_reference_words": 2991,
+            "outside_top20_correct_reference_words": 1567,
+            "hit_generation_limit": 0,
+            "wer": 0.4615907545887152,
+            "correct_reference_word_fraction": 0.5923408112395196,
+            "outside_top20_match_fraction": 0.5239050484787696,
+            "mean_reference_words": 39.05309734513274,
+            "mean_output_words": 39.93805309734513,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 113,
+            "utterances_with_outside_top20_match": 113,
+            "utterances_with_at_least_5_outside_top20_matches": 111
+          }
+        },
+        "features": {
+          "teacher_feature_mse": 0.3577764960937202,
+          "teacher_feature_cosine": 0.7992637525312603
+        }
+      },
+      "dev-clean": {
+        "total": {
+          "utterances": 500,
+          "reference_words": 11076,
+          "correct_reference_words": 4568,
+          "substitutions": 5451,
+          "deletions": 1057,
+          "insertions": 910,
+          "output_words": 10929,
+          "outside_top20_reference_words": 7393,
+          "outside_top20_correct_reference_words": 2361,
+          "hit_generation_limit": 2,
+          "wer": 0.6697363669194655,
+          "correct_reference_word_fraction": 0.41242325749368003,
+          "outside_top20_match_fraction": 0.3193561477072907,
+          "mean_reference_words": 22.152,
+          "mean_output_words": 21.858,
+          "exact_transcripts": 3,
+          "unique_normalized_outputs": 500,
+          "utterances_with_outside_top20_match": 453,
+          "utterances_with_at_least_5_outside_top20_matches": 219
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 371,
+            "reference_words": 5627,
+            "correct_reference_words": 2434,
+            "substitutions": 2882,
+            "deletions": 311,
+            "insertions": 575,
+            "output_words": 5891,
+            "outside_top20_reference_words": 3773,
+            "outside_top20_correct_reference_words": 1304,
+            "hit_generation_limit": 2,
+            "wer": 0.6696285765061312,
+            "correct_reference_word_fraction": 0.4325573129553936,
+            "outside_top20_match_fraction": 0.345613570103366,
+            "mean_reference_words": 15.167115902964959,
+            "mean_output_words": 15.878706199460916,
+            "exact_transcripts": 3,
+            "unique_normalized_outputs": 371,
+            "utterances_with_outside_top20_match": 324,
+            "utterances_with_at_least_5_outside_top20_matches": 120
+          },
+          "multiple": {
+            "utterances": 129,
+            "reference_words": 5449,
+            "correct_reference_words": 2134,
+            "substitutions": 2569,
+            "deletions": 746,
+            "insertions": 335,
+            "output_words": 5038,
+            "outside_top20_reference_words": 3620,
+            "outside_top20_correct_reference_words": 1057,
+            "hit_generation_limit": 0,
+            "wer": 0.6698476784731143,
+            "correct_reference_word_fraction": 0.39163149201688385,
+            "outside_top20_match_fraction": 0.2919889502762431,
+            "mean_reference_words": 42.24031007751938,
+            "mean_output_words": 39.054263565891475,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 129,
+            "utterances_with_outside_top20_match": 129,
+            "utterances_with_at_least_5_outside_top20_matches": 99
+          }
+        },
+        "features": {
+          "teacher_feature_mse": 0.36396185111999513,
+          "teacher_feature_cosine": 0.7950927559137344
+        }
+      },
+      "dev-other": {
+        "total": {
+          "utterances": 500,
+          "reference_words": 9780,
+          "correct_reference_words": 2866,
+          "substitutions": 5954,
+          "deletions": 960,
+          "insertions": 1167,
+          "output_words": 9987,
+          "outside_top20_reference_words": 6565,
+          "outside_top20_correct_reference_words": 1410,
+          "hit_generation_limit": 3,
+          "wer": 0.8262781186094069,
+          "correct_reference_word_fraction": 0.2930470347648262,
+          "outside_top20_match_fraction": 0.21477532368621477,
+          "mean_reference_words": 19.56,
+          "mean_output_words": 19.974,
+          "exact_transcripts": 3,
+          "unique_normalized_outputs": 500,
+          "utterances_with_outside_top20_match": 403,
+          "utterances_with_at_least_5_outside_top20_matches": 107
+        },
+        "image_intervals": {
+          "single": {
+            "utterances": 404,
+            "reference_words": 5879,
+            "correct_reference_words": 1773,
+            "substitutions": 3695,
+            "deletions": 411,
+            "insertions": 745,
+            "output_words": 6213,
+            "outside_top20_reference_words": 3961,
+            "outside_top20_correct_reference_words": 890,
+            "hit_generation_limit": 2,
+            "wer": 0.8251403299880932,
+            "correct_reference_word_fraction": 0.3015819016839599,
+            "outside_top20_match_fraction": 0.2246907346629639,
+            "mean_reference_words": 14.551980198019802,
+            "mean_output_words": 15.378712871287128,
+            "exact_transcripts": 3,
+            "unique_normalized_outputs": 404,
+            "utterances_with_outside_top20_match": 311,
+            "utterances_with_at_least_5_outside_top20_matches": 56
+          },
+          "multiple": {
+            "utterances": 96,
+            "reference_words": 3901,
+            "correct_reference_words": 1093,
+            "substitutions": 2259,
+            "deletions": 549,
+            "insertions": 422,
+            "output_words": 3774,
+            "outside_top20_reference_words": 2604,
+            "outside_top20_correct_reference_words": 520,
+            "hit_generation_limit": 1,
+            "wer": 0.8279928223532428,
+            "correct_reference_word_fraction": 0.28018456805947195,
+            "outside_top20_match_fraction": 0.19969278033794163,
+            "mean_reference_words": 40.635416666666664,
+            "mean_output_words": 39.3125,
+            "exact_transcripts": 0,
+            "unique_normalized_outputs": 96,
+            "utterances_with_outside_top20_match": 92,
+            "utterances_with_at_least_5_outside_top20_matches": 51
+          }
+        },
+        "features": {
+          "teacher_feature_mse": 0.3874411418437958,
+          "teacher_feature_cosine": 0.7802401375770569
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "initial-image versus previous-cached-image": {
+      "dev-clean": {
+        "wer_difference_percentage_points": 0.6500541711809318,
+        "paired_bootstrap_95_percent_interval": [
+          -3.112409313718296,
+          4.3516044591515834
+        ],
+        "recordings_with_fewer_errors": 67,
+        "recordings_with_equal_errors": 339,
+        "recordings_with_more_errors": 94,
+        "insertion_difference": -3,
+        "generation_limit_union": {
+          "recordings": 3,
+          "insertion_difference": -17
+        }
+      },
+      "dev-other": {
+        "wer_difference_percentage_points": -1.1247443762781186,
+        "paired_bootstrap_95_percent_interval": [
+          -3.257570870004544,
+          0.42944630376147797
+        ],
+        "recordings_with_fewer_errors": 66,
+        "recordings_with_equal_errors": 363,
+        "recordings_with_more_errors": 71,
+        "insertion_difference": -115,
+        "generation_limit_union": {
+          "recordings": 4,
+          "insertion_difference": -128
+        }
+      }
+    },
+    "audio-reader versus initial-audio": {
+      "dev-clean": {
+        "wer_difference_percentage_points": -0.577825929938606,
+        "paired_bootstrap_95_percent_interval": [
+          -1.0482291872517504,
+          0.0
+        ],
+        "recordings_with_fewer_errors": 117,
+        "recordings_with_equal_errors": 317,
+        "recordings_with_more_errors": 66,
+        "insertion_difference": -12,
+        "generation_limit_union": {
+          "recordings": 0,
+          "insertion_difference": 0
+        }
+      },
+      "dev-other": {
+        "wer_difference_percentage_points": -0.27607361963190186,
+        "paired_bootstrap_95_percent_interval": [
+          -0.7606156274385578,
+          0.20446030335286325
+        ],
+        "recordings_with_fewer_errors": 110,
+        "recordings_with_equal_errors": 300,
+        "recordings_with_more_errors": 90,
+        "insertion_difference": 12,
+        "generation_limit_union": {
+          "recordings": 0,
+          "insertion_difference": 0
+        }
+      }
+    },
+    "image-reader versus initial-image": {
+      "dev-clean": {
+        "wer_difference_percentage_points": -5.5796316359696645,
+        "paired_bootstrap_95_percent_interval": [
+          -9.706276157106208,
+          -2.241774229708099
+        ],
+        "recordings_with_fewer_errors": 246,
+        "recordings_with_equal_errors": 104,
+        "recordings_with_more_errors": 150,
+        "insertion_difference": -282,
+        "generation_limit_union": {
+          "recordings": 4,
+          "insertion_difference": -208
+        }
+      },
+      "dev-other": {
+        "wer_difference_percentage_points": -2.1370143149284253,
+        "paired_bootstrap_95_percent_interval": [
+          -5.285477482666105,
+          1.1807777000045228
+        ],
+        "recordings_with_fewer_errors": 223,
+        "recordings_with_equal_errors": 121,
+        "recordings_with_more_errors": 156,
+        "insertion_difference": -48,
+        "generation_limit_union": {
+          "recordings": 3,
+          "insertion_difference": 9
+        }
+      }
+    },
+    "visual-distillation versus initial-image": {
+      "dev-clean": {
+        "wer_difference_percentage_points": -2.311303719754424,
+        "paired_bootstrap_95_percent_interval": [
+          -6.948071053997848,
+          1.9587240645131692
+        ],
+        "recordings_with_fewer_errors": 193,
+        "recordings_with_equal_errors": 156,
+        "recordings_with_more_errors": 151,
+        "insertion_difference": -69,
+        "generation_limit_union": {
+          "recordings": 5,
+          "insertion_difference": -30
+        }
+      },
+      "dev-other": {
+        "wer_difference_percentage_points": -0.2658486707566462,
+        "paired_bootstrap_95_percent_interval": [
+          -3.2957497165031953,
+          2.77742908666419
+        ],
+        "recordings_with_fewer_errors": 183,
+        "recordings_with_equal_errors": 177,
+        "recordings_with_more_errors": 140,
+        "insertion_difference": 118,
+        "generation_limit_union": {
+          "recordings": 6,
+          "insertion_difference": 60
+        }
+      }
+    },
+    "image-reader versus visual-distillation": {
+      "dev-clean": {
+        "wer_difference_percentage_points": -3.2683279162152403,
+        "paired_bootstrap_95_percent_interval": [
+          -6.542463670214486,
+          -0.5755072238986134
+        ],
+        "recordings_with_fewer_errors": 231,
+        "recordings_with_equal_errors": 93,
+        "recordings_with_more_errors": 176,
+        "insertion_difference": -213,
+        "generation_limit_union": {
+          "recordings": 5,
+          "insertion_difference": -175
+        }
+      },
+      "dev-other": {
+        "wer_difference_percentage_points": -1.8711656441717792,
+        "paired_bootstrap_95_percent_interval": [
+          -5.126934788156411,
+          1.5850835606216536
+        ],
+        "recordings_with_fewer_errors": 198,
+        "recordings_with_equal_errors": 116,
+        "recordings_with_more_errors": 186,
+        "insertion_difference": -166,
+        "generation_limit_union": {
+          "recordings": 5,
+          "insertion_difference": -45
+        }
+      }
+    },
+    "joint-transfer versus initial-image": {
+      "dev-clean": {
+        "wer_difference_percentage_points": -8.893102202961359,
+        "paired_bootstrap_95_percent_interval": [
+          -13.512314528864037,
+          -5.071913812358719
+        ],
+        "recordings_with_fewer_errors": 282,
+        "recordings_with_equal_errors": 85,
+        "recordings_with_more_errors": 133,
+        "insertion_difference": -280,
+        "generation_limit_union": {
+          "recordings": 4,
+          "insertion_difference": -141
+        }
+      },
+      "dev-other": {
+        "wer_difference_percentage_points": -2.3517382413087935,
+        "paired_bootstrap_95_percent_interval": [
+          -6.890174392269364,
+          3.2561367817072115
+        ],
+        "recordings_with_fewer_errors": 261,
+        "recordings_with_equal_errors": 112,
+        "recordings_with_more_errors": 127,
+        "insertion_difference": 193,
+        "generation_limit_union": {
+          "recordings": 5,
+          "insertion_difference": 269
+        }
+      }
+    },
+    "joint-transfer versus image-reader": {
+      "dev-clean": {
+        "wer_difference_percentage_points": -3.3134705669916937,
+        "paired_bootstrap_95_percent_interval": [
+          -5.700357390963266,
+          -0.6930290648426441
+        ],
+        "recordings_with_fewer_errors": 252,
+        "recordings_with_equal_errors": 81,
+        "recordings_with_more_errors": 167,
+        "insertion_difference": 2,
+        "generation_limit_union": {
+          "recordings": 4,
+          "insertion_difference": 69
+        }
+      },
+      "dev-other": {
+        "wer_difference_percentage_points": -0.2147239263803681,
+        "paired_bootstrap_95_percent_interval": [
+          -5.304082774709279,
+          5.668698171717822
+        ],
+        "recordings_with_fewer_errors": 233,
+        "recordings_with_equal_errors": 108,
+        "recordings_with_more_errors": 159,
+        "insertion_difference": 241,
+        "generation_limit_union": {
+          "recordings": 4,
+          "insertion_difference": 255
+        }
+      }
+    },
+    "joint-transfer versus visual-distillation": {
+      "dev-clean": {
+        "wer_difference_percentage_points": -6.581798483206934,
+        "paired_bootstrap_95_percent_interval": [
+          -10.252229051597757,
+          -3.3821772561232493
+        ],
+        "recordings_with_fewer_errors": 270,
+        "recordings_with_equal_errors": 87,
+        "recordings_with_more_errors": 143,
+        "insertion_difference": -211,
+        "generation_limit_union": {
+          "recordings": 5,
+          "insertion_difference": -115
+        }
+      },
+      "dev-other": {
+        "wer_difference_percentage_points": -2.085889570552147,
+        "paired_bootstrap_95_percent_interval": [
+          -7.00025891280808,
+          3.804258687912178
+        ],
+        "recordings_with_fewer_errors": 241,
+        "recordings_with_equal_errors": 109,
+        "recordings_with_more_errors": 150,
+        "insertion_difference": 75,
+        "generation_limit_union": {
+          "recordings": 7,
+          "insertion_difference": 219
+        }
+      }
+    }
+  }
+}

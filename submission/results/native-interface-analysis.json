@@ -1,0 +1,155 @@
+{
+  "blank_image_training": {
+    "E1": {
+      "logged_steps": 201,
+      "first_epoch_mean_absolute_difference": 0.018168538308079043,
+      "later_mean_absolute_difference": 0.00805112719535829,
+      "maximum_absolute_difference": 0.11728935241699245,
+      "step_of_maximum": 60,
+      "steps_with_difference_above_0.05": [
+        60,
+        110,
+        160,
+        210,
+        260,
+        310,
+        860
+      ],
+      "trainer_mean_loss": {
+        "real": 2.00475612449646,
+        "blank": 2.004609505176544
+      },
+      "final_logged_loss": {
+        "real": 0.5775463581085205,
+        "blank": 0.5753593444824219
+      }
+    },
+    "E4": {
+      "logged_steps": 81,
+      "first_epoch_mean_absolute_difference": 0.018425534192253575,
+      "later_mean_absolute_difference": 0.027318700551986687,
+      "maximum_absolute_difference": 0.08687255859374998,
+      "step_of_maximum": 475,
+      "steps_with_difference_above_0.05": [
+        225,
+        325,
+        375,
+        425,
+        475,
+        525,
+        625,
+        675,
+        725,
+        825,
+        875,
+        925,
+        975,
+        1025,
+        1075,
+        1125,
+        1175,
+        1325,
+        1375,
+        1425
+      ],
+      "trainer_mean_loss": {
+        "real": 2.0079168726205827,
+        "blank": 2.0279254010915757
+      },
+      "final_logged_loss": {
+        "real": 0.6284925842285156,
+        "blank": 0.6282708740234375
+      }
+    }
+  },
+  "sentence_openings": {
+    "E1": {
+      "outputs": 6600,
+      "distinct_outputs": 1608,
+      "starting_with_the_two_openings": 6575
+    },
+    "E4": {
+      "outputs": 200,
+      "distinct_outputs": 35,
+      "starting_with_the_two_openings": 146
+    }
+  },
+  "image_controls": {
+    "full-100h": {
+      "E1": {
+        "correct": {
+          "wer": 1.0224820143884892,
+          "correct_words": 130
+        },
+        "mismatched": {
+          "wer": 1.045863309352518,
+          "correct_words": 138,
+          "recordings": 100,
+          "changed_outputs": 90
+        },
+        "blank": {
+          "wer": 1.089928057553957,
+          "correct_words": 149,
+          "recordings": 100,
+          "changed_outputs": 100
+        }
+      },
+      "E4": {
+        "correct": {
+          "wer": 0.9991007194244604,
+          "correct_words": 131
+        },
+        "mismatched": {
+          "wer": 1.0121402877697843,
+          "correct_words": 119,
+          "recordings": 100,
+          "changed_outputs": 30
+        },
+        "blank": {
+          "wer": 1.0112410071942446,
+          "correct_words": 116,
+          "recordings": 100,
+          "changed_outputs": 36
+        }
+      }
+    },
+    "e4-6400-training-images": {
+      "original": {
+        "correct": {
+          "wer": 1.7239208633093526,
+          "correct_words": 204
+        },
+        "mismatched": {
+          "wer": 1.752248201438849,
+          "correct_words": 205,
+          "recordings": 100,
+          "changed_outputs": 77
+        },
+        "blank": {
+          "wer": 1.768435251798561,
+          "correct_words": 207,
+          "recordings": 100,
+          "changed_outputs": 80
+        }
+      },
+      "blank": {
+        "correct": {
+          "wer": 1.0386690647482015,
+          "correct_words": 147
+        },
+        "mismatched": {
+          "wer": 1.045863309352518,
+          "correct_words": 160,
+          "recordings": 100,
+          "changed_outputs": 28
+        },
+        "blank": {
+          "wer": 1.022931654676259,
+          "correct_words": 150,
+          "recordings": 100,
+          "changed_outputs": 25
+        }
+      }
+    }
+  }
+}

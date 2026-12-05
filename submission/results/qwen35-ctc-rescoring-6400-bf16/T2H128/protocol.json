@@ -1,0 +1,8 @@
+{
+  "transfer_model": "/root/autodl-tmp/asr-data/runs/qwen35-representation-transfer-6400-bf16/T2H128/model",
+  "training": {
+    "epochs": 10,
+    "batch_size": 16,
+    "updates": 4000
+  }
+}

@@ -1,0 +1,2 @@
+{"time": "2026-11-28T00:32:33.772994+00:00", "resume": null, "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}
+{"time": "2026-11-28T01:20:16.338452+00:00", "resume": "/root/autodl-tmp/asr-data/runs/qwen35-connector-width4096-6400-bf16/connector-width4096/checkpoints/checkpoint-800", "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}

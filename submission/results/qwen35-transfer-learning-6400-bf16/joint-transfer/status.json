@@ -1,0 +1,16 @@
+{
+  "status": "completed",
+  "finished_at": "2026-11-29T03:23:27.627701+00:00",
+  "global_step": 800,
+  "planned_steps": 800,
+  "seconds": 1951.4045,
+  "metrics": {
+    "train_runtime": 1951.4045,
+    "train_samples_per_second": 3.28,
+    "train_steps_per_second": 0.41,
+    "total_flos": 1.009308149377344e+16,
+    "train_loss": 1.1827138563990593,
+    "epoch": 1.0
+  },
+  "completion_source": "checkpoint-800"
+}

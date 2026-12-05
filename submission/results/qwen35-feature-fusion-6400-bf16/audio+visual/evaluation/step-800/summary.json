@@ -1,0 +1,44 @@
+{
+  "train-clean-100": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/audio+visual/evaluation/step-800/train-clean-100/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/audio+visual/evaluation/step-800/train-clean-100/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 152,
+    "deletions": 17,
+    "insertions": 22,
+    "reference_words": 4661,
+    "wer": 0.04097833083029393,
+    "inference_seconds": 28.018961809575558,
+    "generation_limit_hits": 0,
+    "generated_tokens": 7317
+  },
+  "dev-clean": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/audio+visual/evaluation/step-800/dev-clean/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/audio+visual/evaluation/step-800/dev-clean/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 771,
+    "deletions": 538,
+    "insertions": 229,
+    "reference_words": 11076,
+    "wer": 0.13885879378837127,
+    "inference_seconds": 73.39103379100561,
+    "generation_limit_hits": 1,
+    "generated_tokens": 17458
+  },
+  "dev-other": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/audio+visual/evaluation/step-800/dev-other/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/audio+visual/evaluation/step-800/dev-other/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 1176,
+    "deletions": 569,
+    "insertions": 261,
+    "reference_words": 9780,
+    "wer": 0.2051124744376278,
+    "inference_seconds": 66.33817891776562,
+    "generation_limit_hits": 1,
+    "generated_tokens": 15314
+  }
+}

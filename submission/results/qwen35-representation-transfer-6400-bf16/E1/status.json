@@ -1,0 +1,5 @@
+{
+  "status": "training",
+  "started_at": "2026-11-29T20:05:32.025236+00:00",
+  "resume": "/root/autodl-tmp/asr-data/runs/qwen35-representation-transfer-6400-bf16/E1/checkpoints/checkpoint-800"
+}

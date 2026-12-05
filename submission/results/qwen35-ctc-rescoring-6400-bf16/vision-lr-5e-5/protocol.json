@@ -1,0 +1,8 @@
+{
+  "transfer_model": "/root/autodl-tmp/asr-data/runs/qwen35-transfer-continuation-6400-bf16/vision-lr-5e-5/model",
+  "training": {
+    "epochs": 10,
+    "batch_size": 16,
+    "updates": 4000
+  }
+}

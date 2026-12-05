@@ -1,0 +1,58 @@
+{
+  "dev-clean/correct": {
+    "reference_manifest": "/content/drive/MyDrive/Colab/lecture_18781_project/runs/baselines/E0-4b-bfloat16-494d9490/evaluation/dev-clean/correct/reference.jsonl",
+    "predictions": "/content/drive/MyDrive/Colab/lecture_18781_project/runs/baselines/E0-4b-bfloat16-494d9490/evaluation/dev-clean/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 2703,
+    "substitutions": 40002,
+    "deletions": 12032,
+    "insertions": 18654,
+    "reference_words": 54798,
+    "wer": 1.289974086645498,
+    "inference_seconds": 19541.789692241,
+    "generation_limit_hits": 7,
+    "generated_tokens": 73138
+  },
+  "dev-other/correct": {
+    "reference_manifest": "/content/drive/MyDrive/Colab/lecture_18781_project/runs/baselines/E0-4b-bfloat16-494d9490/evaluation/dev-other/correct/reference.jsonl",
+    "predictions": "/content/drive/MyDrive/Colab/lecture_18781_project/runs/baselines/E0-4b-bfloat16-494d9490/evaluation/dev-other/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 2864,
+    "substitutions": 37707,
+    "deletions": 11117,
+    "insertions": 20908,
+    "reference_words": 51528,
+    "wer": 1.3532836516068933,
+    "inference_seconds": 18777.405803595022,
+    "generation_limit_hits": 10,
+    "generated_tokens": 72715
+  },
+  "test-clean/correct": {
+    "reference_manifest": "/content/drive/MyDrive/Colab/lecture_18781_project/runs/baselines/E0-4b-bfloat16-494d9490/evaluation/test-clean/correct/reference.jsonl",
+    "predictions": "/content/drive/MyDrive/Colab/lecture_18781_project/runs/baselines/E0-4b-bfloat16-494d9490/evaluation/test-clean/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 2620,
+    "substitutions": 39694,
+    "deletions": 10448,
+    "insertions": 16108,
+    "reference_words": 53027,
+    "wer": 1.2493635317856941,
+    "inference_seconds": 19426.947192453074,
+    "generation_limit_hits": 1,
+    "generated_tokens": 70468
+  },
+  "test-other/correct": {
+    "reference_manifest": "/content/drive/MyDrive/Colab/lecture_18781_project/runs/baselines/E0-4b-bfloat16-494d9490/evaluation/test-other/correct/reference.jsonl",
+    "predictions": "/content/drive/MyDrive/Colab/lecture_18781_project/runs/baselines/E0-4b-bfloat16-494d9490/evaluation/test-other/correct/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 2939,
+    "substitutions": 39286,
+    "deletions": 10719,
+    "insertions": 20578,
+    "reference_words": 52882,
+    "wer": 1.3347263719223932,
+    "inference_seconds": 19641.89002788201,
+    "generation_limit_hits": 6,
+    "generated_tokens": 74775
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "train-clean-100": {
+    "recordings": 128,
+    "teacher_feature_mse": 0.2517048337031156,
+    "teacher_feature_cosine": 0.8633584715425968
+  },
+  "dev-clean": {
+    "recordings": 500,
+    "teacher_feature_mse": 0.2756692322194576,
+    "teacher_feature_cosine": 0.8491027817726136
+  },
+  "dev-other": {
+    "recordings": 500,
+    "teacher_feature_mse": 0.31368606770038604,
+    "teacher_feature_cosine": 0.8265647946596145
+  }
+}

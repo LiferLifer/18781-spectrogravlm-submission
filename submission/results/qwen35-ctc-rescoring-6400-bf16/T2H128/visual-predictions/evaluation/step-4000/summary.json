@@ -1,0 +1,53 @@
+{
+  "train-clean-100": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-ctc-rescoring-6400-bf16/T2H128/visual-predictions/evaluation/step-4000/train-clean-100/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-ctc-rescoring-6400-bf16/T2H128/visual-predictions/evaluation/step-4000/train-clean-100/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 396,
+    "deletions": 35,
+    "insertions": 23,
+    "reference_words": 4661,
+    "wer": 0.09740399055996567,
+    "inference_seconds": 0.04556681588292122,
+    "cer": 0.02469073972053889,
+    "reference_characters": 19967,
+    "character_errors": 493,
+    "correct_words": 4230,
+    "exact_transcripts": 19
+  },
+  "dev-clean": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-ctc-rescoring-6400-bf16/T2H128/visual-predictions/evaluation/step-4000/dev-clean/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-ctc-rescoring-6400-bf16/T2H128/visual-predictions/evaluation/step-4000/dev-clean/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 3923,
+    "deletions": 432,
+    "insertions": 354,
+    "reference_words": 11076,
+    "wer": 0.42515348501263994,
+    "inference_seconds": 0.15651367232203484,
+    "cer": 0.1547584610934336,
+    "reference_characters": 48398,
+    "character_errors": 7490,
+    "correct_words": 6721,
+    "exact_transcripts": 8
+  },
+  "dev-other": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-ctc-rescoring-6400-bf16/T2H128/visual-predictions/evaluation/step-4000/dev-other/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-ctc-rescoring-6400-bf16/T2H128/visual-predictions/evaluation/step-4000/dev-other/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 5299,
+    "deletions": 591,
+    "insertions": 467,
+    "reference_words": 9780,
+    "wer": 0.65,
+    "inference_seconds": 0.15984978899359703,
+    "cer": 0.30845533883351617,
+    "reference_characters": 41938,
+    "character_errors": 12936,
+    "correct_words": 3890,
+    "exact_transcripts": 2
+  }
+}

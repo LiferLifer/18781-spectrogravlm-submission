@@ -1,0 +1,44 @@
+{
+  "train-clean-100": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/teacher-targets/evaluation/step-800/train-clean-100/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/teacher-targets/evaluation/step-800/train-clean-100/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 140,
+    "deletions": 11,
+    "insertions": 21,
+    "reference_words": 4661,
+    "wer": 0.036901952370735895,
+    "inference_seconds": 30.45043481886387,
+    "generation_limit_hits": 0,
+    "generated_tokens": 7321
+  },
+  "dev-clean": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/teacher-targets/evaluation/step-800/dev-clean/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/teacher-targets/evaluation/step-800/dev-clean/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 796,
+    "deletions": 580,
+    "insertions": 103,
+    "reference_words": 11076,
+    "wer": 0.13353196099674972,
+    "inference_seconds": 72.42567328363657,
+    "generation_limit_hits": 0,
+    "generated_tokens": 17267
+  },
+  "dev-other": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/teacher-targets/evaluation/step-800/dev-other/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-feature-fusion-6400-bf16/teacher-targets/evaluation/step-800/dev-other/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 1151,
+    "deletions": 525,
+    "insertions": 138,
+    "reference_words": 9780,
+    "wer": 0.18548057259713702,
+    "inference_seconds": 66.61507576331496,
+    "generation_limit_hits": 0,
+    "generated_tokens": 15164
+  }
+}

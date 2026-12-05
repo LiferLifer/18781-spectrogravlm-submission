@@ -1,0 +1,179 @@
+{
+  "model": "Whisper-small",
+  "experiment_id": "B2-small-float16-c1ba2df1",
+  "experiment": {
+    "experiment": "B2",
+    "revision": "openai-whisper-small",
+    "model_size": "small",
+    "max_new_tokens": null
+  },
+  "evaluation": {
+    "control": "correct",
+    "prompt": null,
+    "decode": {
+      "engine": "whisper",
+      "device": "cuda",
+      "dtype": "torch.float32",
+      "do_sample": false,
+      "max_new_tokens": null,
+      "language": "en",
+      "temperature": 0,
+      "beam_size": 1,
+      "condition_on_previous_text": false,
+      "fp16": true
+    }
+  },
+  "metrics": {
+    "dev-clean": {
+      "normalizer": "whisper-en",
+      "utterances": 2703,
+      "substitutions": 1448,
+      "deletions": 241,
+      "insertions": 387,
+      "reference_words": 54798,
+      "wer": 0.037884594328260156,
+      "inference_seconds": 1624.7985135349818
+    },
+    "dev-other": {
+      "normalizer": "whisper-en",
+      "utterances": 2864,
+      "substitutions": 2912,
+      "deletions": 412,
+      "insertions": 650,
+      "reference_words": 51528,
+      "wer": 0.0771231175283341,
+      "inference_seconds": 1590.1709658240297
+    },
+    "test-clean": {
+      "normalizer": "whisper-en",
+      "utterances": 2620,
+      "substitutions": 1335,
+      "deletions": 216,
+      "insertions": 372,
+      "reference_words": 53027,
+      "wer": 0.03626454447734173,
+      "inference_seconds": 1576.2390621920022
+    },
+    "test-other": {
+      "normalizer": "whisper-en",
+      "utterances": 2939,
+      "substitutions": 3058,
+      "deletions": 398,
+      "insertions": 537,
+      "reference_words": 52882,
+      "wer": 0.0755077342006732,
+      "inference_seconds": 1647.6739773319741
+    }
+  },
+  "export": {
+    "exported_at": "2026-11-11T05:01:59.732283+00:00",
+    "model_size": "4b",
+    "experiments": [
+      "B1",
+      "B2",
+      "E0"
+    ],
+    "complete": false,
+    "coverage": [
+      {
+        "experiment": "B1",
+        "split": "dev-clean",
+        "scored_utterances": 0,
+        "expected_utterances": 2703,
+        "complete": false
+      },
+      {
+        "experiment": "B1",
+        "split": "dev-other",
+        "scored_utterances": 0,
+        "expected_utterances": 2864,
+        "complete": false
+      },
+      {
+        "experiment": "B1",
+        "split": "test-clean",
+        "scored_utterances": 0,
+        "expected_utterances": 2620,
+        "complete": false
+      },
+      {
+        "experiment": "B1",
+        "split": "test-other",
+        "scored_utterances": 0,
+        "expected_utterances": 2939,
+        "complete": false
+      },
+      {
+        "experiment": "B2",
+        "split": "dev-clean",
+        "scored_utterances": 2703,
+        "expected_utterances": 2703,
+        "complete": true
+      },
+      {
+        "experiment": "B2",
+        "split": "dev-other",
+        "scored_utterances": 2864,
+        "expected_utterances": 2864,
+        "complete": true
+      },
+      {
+        "experiment": "B2",
+        "split": "test-clean",
+        "scored_utterances": 2620,
+        "expected_utterances": 2620,
+        "complete": true
+      },
+      {
+        "experiment": "B2",
+        "split": "test-other",
+        "scored_utterances": 2939,
+        "expected_utterances": 2939,
+        "complete": true
+      },
+      {
+        "experiment": "E0",
+        "split": "dev-clean",
+        "scored_utterances": 0,
+        "expected_utterances": 2703,
+        "complete": false
+      },
+      {
+        "experiment": "E0",
+        "split": "dev-other",
+        "scored_utterances": 0,
+        "expected_utterances": 2864,
+        "complete": false
+      },
+      {
+        "experiment": "E0",
+        "split": "test-clean",
+        "scored_utterances": 0,
+        "expected_utterances": 2620,
+        "complete": false
+      },
+      {
+        "experiment": "E0",
+        "split": "test-other",
+        "scored_utterances": 0,
+        "expected_utterances": 2939,
+        "complete": false
+      }
+    ],
+    "export_environment": {
+      "python": "3.13.16",
+      "packages": {
+        "torch": "2.9.1+cu128",
+        "transformers": "4.57.1",
+        "peft": "0.17.1",
+        "openai-whisper": "20250625"
+      },
+      "cuda": "12.8",
+      "gpu": "NVIDIA A100-SXM4-40GB"
+    }
+  },
+  "source_archive": {
+    "name": "baselines-4b-partial-results.zip",
+    "sha256": "b46aa274c657ab64647031beb9b42d6d998a8ebbfa43e8a85368bf0f9714392f"
+  }
+}

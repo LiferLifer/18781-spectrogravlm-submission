@@ -1,0 +1,20 @@
+{
+  "train-clean-100": {
+    "manifest": "/autodl-fs/data/18781-spectrogravlm/data/e4-original-blank-native/manifests/train-6400-eval-100-seed-2026/train-clean-100.jsonl",
+    "utterances": 6400,
+    "seconds": 81593.4499375,
+    "speakers": 251
+  },
+  "dev-clean": {
+    "manifest": "/autodl-fs/data/18781-spectrogravlm/data/e4-original-blank-native/manifests/train-6400-eval-100-seed-2026/dev-clean.jsonl",
+    "utterances": 100,
+    "seconds": 792.8000625,
+    "speakers": 40
+  },
+  "dev-other": {
+    "manifest": "/autodl-fs/data/18781-spectrogravlm/data/e4-original-blank-native/manifests/train-6400-eval-100-seed-2026/dev-other.jsonl",
+    "utterances": 100,
+    "seconds": 734.98,
+    "speakers": 33
+  }
+}

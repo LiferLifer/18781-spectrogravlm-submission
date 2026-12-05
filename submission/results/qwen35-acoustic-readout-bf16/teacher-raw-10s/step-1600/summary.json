@@ -1,0 +1,44 @@
+{
+  "train-clean-100/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-acoustic-readout-bf16/teacher-raw-10s/train-clean-100/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-acoustic-readout-bf16/teacher-raw-10s/train-clean-100/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 601,
+    "deletions": 1005,
+    "insertions": 566,
+    "reference_words": 4661,
+    "wer": 0.46599442179789746,
+    "inference_seconds": 36.28558382764459,
+    "generation_limit_hits": 4,
+    "generated_tokens": 6426
+  },
+  "dev-clean/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-acoustic-readout-bf16/teacher-raw-10s/dev-clean/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-acoustic-readout-bf16/teacher-raw-10s/dev-clean/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 1363,
+    "deletions": 1572,
+    "insertions": 190,
+    "reference_words": 11076,
+    "wer": 0.28214156735283497,
+    "inference_seconds": 66.62821274250746,
+    "generation_limit_hits": 0,
+    "generated_tokens": 15854
+  },
+  "dev-other/correct": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-acoustic-readout-bf16/teacher-raw-10s/dev-other/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-acoustic-readout-bf16/teacher-raw-10s/dev-other/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 1686,
+    "deletions": 1274,
+    "insertions": 252,
+    "reference_words": 9780,
+    "wer": 0.32842535787321064,
+    "inference_seconds": 61.08145568147302,
+    "generation_limit_hits": 0,
+    "generated_tokens": 14243
+  }
+}

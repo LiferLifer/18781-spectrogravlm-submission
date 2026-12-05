@@ -1,0 +1,49 @@
+{
+  "exported_at": "2026-11-12T11:03:53.520921+00:00",
+  "model_size": "4b",
+  "experiments": [
+    "E0"
+  ],
+  "complete": true,
+  "coverage": [
+    {
+      "experiment": "E0",
+      "split": "dev-clean",
+      "scored_utterances": 2703,
+      "expected_utterances": 2703,
+      "complete": true
+    },
+    {
+      "experiment": "E0",
+      "split": "dev-other",
+      "scored_utterances": 2864,
+      "expected_utterances": 2864,
+      "complete": true
+    },
+    {
+      "experiment": "E0",
+      "split": "test-clean",
+      "scored_utterances": 2620,
+      "expected_utterances": 2620,
+      "complete": true
+    },
+    {
+      "experiment": "E0",
+      "split": "test-other",
+      "scored_utterances": 2939,
+      "expected_utterances": 2939,
+      "complete": true
+    }
+  ],
+  "export_environment": {
+    "python": "3.13.16",
+    "packages": {
+      "torch": "2.9.1+cu128",
+      "transformers": "4.57.1",
+      "peft": "0.17.1",
+      "openai-whisper": "20250625"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA L4"
+  }
+}

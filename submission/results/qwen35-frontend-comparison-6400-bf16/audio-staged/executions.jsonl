@@ -1,0 +1,2 @@
+{"time": "2026-11-28T00:33:28.281265+00:00", "resume": null, "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}
+{"time": "2026-11-28T01:03:47.521085+00:00", "resume": "/root/autodl-tmp/asr-data/runs/qwen35-audio-staged-6400-bf16/audio-staged/checkpoints/checkpoint-800", "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}

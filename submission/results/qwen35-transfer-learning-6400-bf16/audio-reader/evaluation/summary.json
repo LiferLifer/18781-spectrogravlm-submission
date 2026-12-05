@@ -1,0 +1,44 @@
+{
+  "train-clean-100": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-transfer-learning-6400-bf16/audio-reader/evaluation/train-clean-100/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-transfer-learning-6400-bf16/audio-reader/evaluation/train-clean-100/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 128,
+    "substitutions": 71,
+    "deletions": 7,
+    "insertions": 11,
+    "reference_words": 4661,
+    "wer": 0.01909461488950869,
+    "inference_seconds": 30.827449064701796,
+    "generation_limit_hits": 0,
+    "generated_tokens": 7310
+  },
+  "dev-clean": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-transfer-learning-6400-bf16/audio-reader/evaluation/dev-clean/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-transfer-learning-6400-bf16/audio-reader/evaluation/dev-clean/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 716,
+    "deletions": 608,
+    "insertions": 91,
+    "reference_words": 11076,
+    "wer": 0.12775370169736366,
+    "inference_seconds": 81.33505348861217,
+    "generation_limit_hits": 0,
+    "generated_tokens": 17208
+  },
+  "dev-other": {
+    "reference_manifest": "/root/autodl-tmp/asr-data/runs/qwen35-transfer-learning-6400-bf16/audio-reader/evaluation/dev-other/reference.jsonl",
+    "predictions": "/root/autodl-tmp/asr-data/runs/qwen35-transfer-learning-6400-bf16/audio-reader/evaluation/dev-other/predictions.jsonl",
+    "normalizer": "whisper-en",
+    "utterances": 500,
+    "substitutions": 1117,
+    "deletions": 520,
+    "insertions": 150,
+    "reference_words": 9780,
+    "wer": 0.182719836400818,
+    "inference_seconds": 74.21510422602296,
+    "generation_limit_hits": 0,
+    "generated_tokens": 15202
+  }
+}

@@ -1,0 +1,3 @@
+{"time": "2026-11-30T00:36:55.591723+00:00", "resume": null, "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}
+{"time": "2026-11-30T01:13:38.351534+00:00", "resume": "/root/autodl-tmp/asr-data/runs/qwen35-representation-transfer-6400-bf16/T4H64/checkpoints/checkpoint-800", "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}
+{"time": "2026-11-30T02:31:51.541598+00:00", "resume": "/root/autodl-tmp/asr-data/runs/qwen35-representation-transfer-6400-bf16/T4H64/checkpoints/checkpoint-1600", "batch_size": 1, "gradient_accumulation": 8, "device": "cuda", "dtype": "bfloat16"}
